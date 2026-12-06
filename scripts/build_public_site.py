@@ -4,16 +4,21 @@ import argparse
 from html import escape
 from pathlib import Path
 import gzip
+import hashlib
 from io import BytesIO
 import json
+import os
 import re
 import shutil
+import tempfile
 import time
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / '_site'
+TACTICAL_VIDEO_LIMIT = 5_000_000_000
 PACKED_GAME_CATALOG = {
+    'data/splatoon-weapons.json',
     'data/shooter-game-media.json',
     'data/shooter-game-metrics.json',
     'data/steam-player-history.json',
@@ -122,18 +127,49 @@ def validate_game_update_notes(payload):
     return images
 
 
+def prepare_minecraft_classics(records):
+    ready = [record for record in records if record.get('publicationStatus') == 'ready']
+    seen = set()
+    for record in ready:
+        key = record['id']
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', key) or key in seen:
+            raise ValueError('Invalid or duplicate Minecraft classic: ' + key)
+        seen.add(key)
+        image = record['image']
+        path = 'assets/minecraft-classics/' + key + '.webp'
+        if image['path'] != path or not record['history'] or not record['sources']:
+            raise ValueError('Missing Minecraft cover or references: ' + key)
+        links = [image['sourceUrl'], image['originalUrl'], *(s['url'] for s in record['sources'] + record['history'])]
+        if any(urlsplit(url).scheme != 'https' or not urlsplit(url).hostname for url in links):
+            raise ValueError('Invalid Minecraft source: ' + key)
+        recording = record.get('recording') or {}
+        if (not all(isinstance(recording.get(field), str) and recording[field].strip()
+                    for field in ('url', 'author', 'caption'))
+                or not re.fullmatch(r'https://(?:www\.bilibili\.com/video/BV[A-Za-z0-9]{10}/|'
+                                    r'www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11})', recording['url'])):
+            raise ValueError('Invalid Minecraft gameplay recording: ' + key)
+        destination = OUTPUT / path
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ROOT / path, destination)
+    return ready
+
+
 def optimize_published_update_covers():
-    from PIL import Image
+    from PIL import Image, PngImagePlugin
 
     for path in (OUTPUT / 'assets/core-updates').glob('*.png'):
         original_size = path.stat().st_size
         if original_size < 1_000_000:
             continue
         with Image.open(path) as image:
-            if image.is_animated or image.info.keys() - {'icc_profile', 'transparency', 'dpi'}:
+            if image.is_animated or image.info.keys() - {'icc_profile', 'transparency', 'dpi', 'srgb'}:
                 continue
+            # Pillow needs the PNG rendering intent supplied as an explicit sRGB chunk.
+            metadata = PngImagePlugin.PngInfo()
+            if 'srgb' in image.info:
+                metadata.add(b'sRGB', bytes([image.info['srgb']]))
             result = BytesIO()
-            image.save(result, format='PNG', optimize=True, **image.info)
+            image.save(result, format='PNG', optimize=True, pnginfo=metadata, **image.info)
         if result.tell() < original_size:
             path.write_bytes(result.getvalue())
 
@@ -152,9 +188,13 @@ def write_site_metadata(site_url):
         f'  <meta property="og:url" content="{address}">\n'
     )
     html = html.replace('</head>', metadata + '</head>', 1)
-    html = html.replace(
+    for legacy_link in (
+        '<a href="https://shootergames.wiki/">shootergames.wiki</a>',
         '<a href="https://mfsngjc.github.io/gameplay-mode-intel/">mfsngjc.github.io</a>',
-        f'<a href="{address}">{escape(url.hostname)}</a>', 1)
+    ):
+        if legacy_link in html:
+            html = html.replace(legacy_link, f'<a href="{address}">{escape(url.hostname)}</a>', 1)
+            break
     index.write_text(html, encoding='utf-8')
     (OUTPUT / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -165,21 +205,119 @@ def write_site_metadata(site_url):
     )
 
 
-def main(site_url=None):
-    remove_output_with_retry()
+def install_tactical_hd(catalogue, pack, hd_catalogue):
+    """Install only matching reviewed excerpts, retaining newer catalogue edits."""
+    hd_items = {item['id']: item for item in hd_catalogue['items']}
+    fields = ('width', 'height', 'frameRate', 'durationSeconds', 'byteSize', 'sha256',
+              'posterSha256', 'encodedAt', 'baseSha256')
+    total = 0
+    matched = 0
+    destination = OUTPUT / 'assets/tactical-demos'
+    destination.mkdir(parents=True, exist_ok=True)
+    for item in catalogue['items']:
+        variants = {c['id']: c for c in hd_items.get(item['id'], {}).get('clips', [])}
+        for clip in item['clips']:
+            variant = variants.get(clip['id'])
+            media_root = ROOT
+            origin = variant.get('baseSource', variant) if variant else {}
+            if (variant and variant.get('baseSha256') == clip['sha256'] and
+                    all(variant[k] == clip[k] for k in ('path', 'posterPath')) and
+                    all(origin[k] == clip[k] for k in ('sourceUrl', 'sourceStartSeconds', 'sourceEndSeconds'))):
+                # A different recording has its own attribution, interval, poster time and review.
+                clip.update(variant if 'baseSource' in variant else {field: variant[field] for field in fields})
+                media_root = pack
+                matched += 1
+            total += clip['byteSize']
+            if total > TACTICAL_VIDEO_LIMIT:
+                raise ValueError('Tactical videos exceed the 5 GB media budget')
+            for key, checksum_key, extension in [('path', 'sha256', '.mp4'), ('posterPath', 'posterSha256', '-poster.jpg')]:
+                relative = clip[key]
+                if not re.fullmatch(r'assets/tactical-demos/[a-z0-9-]+' + re.escape(extension), relative):
+                    raise ValueError('Invalid tactical asset path: ' + relative)
+                source = (media_root / relative).resolve()
+                if source.parent != (media_root / 'assets/tactical-demos').resolve():
+                    raise ValueError('Tactical asset outside media folder: ' + relative)
+                if key == 'path' and source.stat().st_size != clip['byteSize']:
+                    raise ValueError('Incorrect tactical video size: ' + relative)
+                digest = hashlib.sha256()
+                with source.open('rb') as asset:
+                    for chunk in iter(lambda: asset.read(1024 * 1024), b''):
+                        digest.update(chunk)
+                if digest.hexdigest() != clip[checksum_key]:
+                    raise ValueError('Incorrect tactical asset checksum: ' + relative)
+                target = destination / Path(relative).name
+                # These checksum-verified assets are immutable; a local preview can share their bytes.
+                try:
+                    os.link(source, target)
+                except FileExistsError:
+                    raise ValueError('Duplicate tactical asset: ' + relative)
+                except OSError:
+                    shutil.copy2(source, target)
+    if not matched:
+        raise ValueError('The media pack does not match any current tactical excerpt')
+    catalogue['clipPolicy'].update(masteredClips=matched, videoBytes=total,
+                                   masteredAt=hd_catalogue['clipPolicy']['masteredAt'])
+    print(f'Tactical media: {matched} upgraded clips, {total:,} video bytes')
+    return total
+
+
+def install_splatoon_clips(catalogue, pack, other_video_bytes):
+    manifest_file = pack / 'data/splatoon-clips.json'
+    if not manifest_file.is_file():
+        return
+    manifest = json.loads(manifest_file.read_text(encoding='utf-8'))
+    files = {}
+    total = 0
+    for row in catalogue['items']:
+        demo = row.get('demo')
+        if not demo:
+            continue
+        video, start = demo['video'], demo['start']
+        key = f'{video}@{start}'
+        if key in files or key not in manifest:
+            continue
+        if not re.fullmatch(r'[A-Za-z0-9_-]{11}', video) or not isinstance(start, int) or start < 0:
+            raise ValueError('Invalid Splatoon clip reference: ' + key)
+        relative = f'assets/splatoon-demos/{video}-{start}.mp4'
+        asset = manifest[key]
+        source = (pack / relative).resolve()
+        if asset['path'] != relative or source.parent != (pack / 'assets/splatoon-demos').resolve():
+            raise ValueError('Invalid Splatoon media path: ' + key)
+        if source.stat().st_size != asset['bytes'] or hashlib.sha256(source.read_bytes()).hexdigest() != asset['sha256']:
+            raise ValueError('Invalid Splatoon clip checksum: ' + key)
+        total += asset['bytes']
+        if total + other_video_bytes > TACTICAL_VIDEO_LIMIT:
+            raise ValueError('Tactical videos exceed the 5 GB media budget')
+        target = OUTPUT / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            os.link(source, target)
+        except OSError:
+            shutil.copy2(source, target)
+        files[key] = relative
+    catalogue['clipFiles'] = files
+    print(f'Splatoon weapon media: {len(files)} local excerpts, {total:,} video bytes')
+
+
+def write_public_site(site_url, tactical_hd=None, hd_catalogue=None):
     OUTPUT.mkdir()
+    tactical_video_bytes = 0
     files = ['index.html', 'card-view.js', 'card-view.css', 'app.js', 'workspace.js', 'maps.js', 'styles.css', 'ugc.js', 'ugc.css',
-             'workspace.css', 'mode-library.css', 'catalogue-theme.css', 'catalogue-navigation.js', 'mode-library.js', 'game-catalog.js', 'steam-activity.js', 'data/shooter-games.json', 'data/shooter-game-media.json',
+             'workspace.css', 'mode-library.css', 'catalogue-theme.css', 'catalogue-navigation.js', 'editorial-paper.css', 'editorial-paper.js', 'mode-library.js', 'game-catalog.js', 'steam-activity.js', 'data/shooter-games.json', 'data/shooter-game-media.json',
              'data/shooter-game-metrics.json', 'data/steam-charts.json', 'data/steam-player-history.json',
              'data/shooter-game-updates-zh.json', 'timeline-players.js', 'data/timeline-player-history.json',
+             'minecraft-classics.js', 'minecraft-classics.css', 'data/minecraft-classics.json',
+             'heroes.js', 'heroes.css', 'data/heroes.json',
+             'br-missions.js', 'br-missions.css', 'data/br-missions.json',
              'tactical-items.css', 'tactical-items.js', 'item-demos.js', 'data/tactical-items.json',
+             'splatoon-weapons.js', 'data/splatoon-weapons.json',
              'gun-catalog.js', 'gun-viewer.js', 'gun-model-stage.js', 'gun-glb-viewer.js', 'gun-catalog.css',
              'data/gun-catalog.json', 'data/gun-catalog-valorant.json', 'data/gun-catalog-cod-mw4.json',
              'weapon-skins.js', 'weapon-skins.css', 'data/weapon-skins/manifest.json',
              'data/weapon-skins/valorant.json', 'data/weapon-skins/cs2.json', 'data/weapon-skins/delta-force.json',
              'data/weapon-skins/call-of-duty.json', 'data/weapon-skins/apex.json',
              'data/weapon-skins/cod-mobile.json', 'data/weapon-skins/cf-mobile.json', 'data/weapon-skins/cfhd.json',
-             'ff-patches.js', 'data/free-fire-patches.json', 'core-updates.js', 'data/core-updates.json', 'data/modes.json', 'data/maps.json',
+             'ff-patches.js', 'data/free-fire-patches.json', 'data/apex-patches.json', 'core-updates.js', 'data/core-updates.json', 'data/modes.json', 'data/maps.json',
              'assets/favicon.svg', 'assets/lucide-LICENSE']
     public_weapon_references = []
     for name in files:
@@ -188,6 +326,44 @@ def main(site_url=None):
         source = ROOT / name
         if source.suffix == '.json':
             payload = json.loads(source.read_text(encoding='utf-8'))
+            if name == 'data/tactical-items.json' and tactical_hd is not None:
+                tactical_video_bytes = install_tactical_hd(payload, tactical_hd, hd_catalogue)
+            if name == 'data/splatoon-weapons.json':
+                if tactical_hd:
+                    install_splatoon_clips(payload, tactical_hd, tactical_video_bytes)
+                extension = 'webp' if tactical_hd else 'avif'
+                payload['imageFormat'] = extension
+                art_root = ROOT / 'assets/splatoon-weapons'
+                for key in {row['image']['file'] for row in payload['items'] if row.get('image')}:
+                    if not re.fullmatch(r'[a-z0-9-]+', key):
+                        raise ValueError('Invalid Splatoon image name: ' + key)
+                    picture = OUTPUT / 'assets/splatoon-weapons' / (key + '.' + extension)
+                    picture.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(art_root / picture.name, picture)
+            if name == 'data/minecraft-classics.json':
+                payload = prepare_minecraft_classics(payload)
+            if name == 'data/heroes.json':
+                for hero in payload.get('heroes', []):
+                    portrait = hero.get('portrait', '')
+                    if portrait.startswith('assets/heroes/'):
+                        src_portrait = (ROOT / portrait).resolve()
+                        if src_portrait.parent.parent != (ROOT / 'assets/heroes').resolve() or not src_portrait.is_file():
+                            raise ValueError('Missing local hero portrait: ' + portrait)
+                        dst_portrait = OUTPUT / portrait
+                        dst_portrait.parent.mkdir(parents=True, exist_ok=True)
+                        shutil.copy2(src_portrait, dst_portrait)
+                    for ab in hero.get('abilities', []):
+                        vid = ab.get('videoUrl', '')
+                        if vid.startswith('assets/hero-skill-clips/'):
+                            src_vid = (ROOT / vid).resolve()
+                            if src_vid.parent != (ROOT / 'assets/hero-skill-clips').resolve() or not src_vid.is_file():
+                                raise ValueError('Missing local hero skill clip: ' + vid)
+                            dst_vid = OUTPUT / vid
+                            dst_vid.parent.mkdir(parents=True, exist_ok=True)
+                            try:
+                                os.link(src_vid, dst_vid)
+                            except OSError:
+                                shutil.copy2(src_vid, dst_vid)
             if name == 'data/shooter-game-media.json':
                 prepare_game_catalog_covers(payload)
             if name == 'data/shooter-game-updates-zh.json':
@@ -211,7 +387,7 @@ def main(site_url=None):
                 public_weapon_references.append(encoded)
                 destination.with_suffix('.json.gz').write_bytes(gzip.compress(encoded.encode('utf-8'), mtime=0))
                 continue
-            if name == 'data/modes.json':
+            if tactical_hd is None and name == 'data/modes.json':
                 other_references = '\n'.join((ROOT / file).read_text(encoding='utf-8')
                     for file in files if file != name and Path(file).suffix in {'.json', '.js', '.html', '.css'})
                 for mode in payload:
@@ -228,7 +404,7 @@ def main(site_url=None):
                         # Keep the untouched local archive; public covers may use verified official CDNs.
                         mode['imageUrl'] = original
                         mode['imageSource'] = mode.get('imageSource', '').replace('（本地归档）', '')
-            if name in {'data/modes.json', 'data/core-updates.json'}:
+            if tactical_hd is None and name in {'data/modes.json', 'data/core-updates.json'}:
                 for record in payload:
                     local_image = record.get('imageUrl', '')
                     original = record.get('imageAssetSourceUrl') or record.get('imageOriginalUrl', '')
@@ -356,13 +532,17 @@ def main(site_url=None):
     for name in ['assets/modes', 'assets/mode-official', 'assets/core-updates']:
         if (ROOT / name).exists():
             shutil.copytree(ROOT / name, OUTPUT / name, ignore=unused_covers)
-    optimize_published_update_covers()
+    if tactical_hd is None:
+        optimize_published_update_covers()
     shutil.copytree(ROOT / 'assets/tactical-items', OUTPUT / 'assets/tactical-items')
     if (ROOT / 'assets/weapon-skins').exists():
         shutil.copytree(ROOT / 'assets/weapon-skins', OUTPUT / 'assets/weapon-skins', ignore=unused_covers)
-    if (ROOT / 'assets/tactical-demos').exists():
+    if tactical_hd is None and (ROOT / 'assets/tactical-demos').exists():
         shutil.copytree(ROOT / 'assets/tactical-demos', OUTPUT / 'assets/tactical-demos')
     shutil.copytree(ROOT / 'assets/ff-patches', OUTPUT / 'assets/ff-patches')
+    if (ROOT / 'assets/apex-patches').exists():
+        shutil.copytree(ROOT / 'assets/apex-patches', OUTPUT / 'assets/apex-patches')
+    shutil.copytree(ROOT / 'assets/br-missions', OUTPUT / 'assets/br-missions')
     shutil.copytree(ROOT / 'docs/free-fire-patches', OUTPUT / 'docs/free-fire-patches')
     (OUTPUT / '.nojekyll').touch()
     if site_url:
@@ -370,13 +550,48 @@ def main(site_url=None):
     assert not (OUTPUT / 'data/research.json').exists()
     assert not (OUTPUT / 'local-only').exists()
     assert not (OUTPUT / 'data/ugc/catalog-cache').exists()
-    total_bytes = sum(path.stat().st_size for path in OUTPUT.rglob('*') if path.is_file())
-    if total_bytes > 1_000_000_000:
-        raise RuntimeError(f'Public site exceeds GitHub Pages 1 GB limit: {total_bytes} bytes')
-    print(f'Public site ready: {OUTPUT} ({total_bytes:,} bytes; catalog shards gzip-compressed)')
+    return sum(path.stat().st_size for path in OUTPUT.rglob('*') if path.is_file())
+
+
+def main(site_url=None, *, tactical_hd=None):
+    global OUTPUT
+    if tactical_hd is None:
+        OUTPUT = ROOT / '_site'
+        remove_output_with_retry()
+        total = write_public_site(site_url)
+    else:
+        target = ROOT / '_site-self-hosted'
+        pack = Path(tactical_hd).resolve()
+        if target.is_symlink() or target.resolve() != ROOT.resolve() / target.name or pack.is_relative_to(target.resolve()):
+            raise ValueError('Expected a project output directory outside the input media pack location')
+        if target.exists() and not target.is_dir():
+            raise ValueError('Expected a generated site directory: ' + str(target))
+        catalogue = json.loads((pack / 'data/tactical-items.json').read_text(encoding='utf-8'))
+        # Validate and build before switching the local preview to a new set of video hashes.
+        with tempfile.TemporaryDirectory(dir=ROOT, prefix='._site-self-hosted-') as scratch:
+            staged = Path(scratch) / 'site'
+            previous = Path(scratch) / 'previous'
+            OUTPUT = staged
+            try:
+                total = write_public_site(site_url, pack, catalogue)
+                if target.exists():
+                    target.rename(previous)
+                try:
+                    staged.rename(target)
+                except OSError:
+                    if previous.exists():
+                        previous.rename(target)
+                    raise
+            finally:
+                OUTPUT = target
+    print(f'Public site ready: {OUTPUT} ({total:,} bytes; catalog shards gzip-compressed)')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site-url', help='Canonical HTTPS directory URL for a custom deployment')
-    main(parser.parse_args().site_url)
+    parser.add_argument('--tactical-hd', nargs='?', type=Path,
+                        const=ROOT / 'local-only/item-demo-hd/release', metavar='PACK',
+                        help='Build _site-self-hosted using the HD tactical media pack (optional path)')
+    args = parser.parse_args()
+    main(args.site_url, tactical_hd=args.tactical_hd)

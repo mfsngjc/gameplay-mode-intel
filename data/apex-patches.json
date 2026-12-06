@@ -1,0 +1,895 @@
+[
+  {
+    "id": "apex-patch-marked-midseason-2026",
+    "articleId": "marked-midseason-2026",
+    "game": "Apex Legends",
+    "versionLabel": "Marked 赛季中期补丁",
+    "publishedDate": "2026-09-14",
+    "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes",
+    "sourceTitle": "Apex Legends: Marked Midseason Patch Notes",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "已整理本篇官方补丁中的大逃杀/排位、限时/外卡模式及传奇/武器/系统通用局内改动。",
+    "timingNote": "公告日期 2026-09-14；具体生效时间以官方补丁说明为准。",
+    "publicationStatus": "ready",
+    "sectionCount": 3,
+    "itemCount": 5,
+    "sections": [
+      {
+        "id": "apex-patch-marked-midseason-2026-01",
+        "lane": "br",
+        "category": "economy",
+        "title": "补给与治疗品",
+        "sourceHeading": "Loot & Attachments > Loot Spawning",
+        "scope": "permanent",
+        "timingNote": "Split 2 于 2026-09-15 开始。",
+        "scopeNote": "公开比赛与排位赛的物资循环。",
+        "items": [
+          "场景治疗品增加、弹药略减。",
+          "重置补给箱平均物品数提高，并增加治疗、弹药、生存槽物品和增幅器。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-marked-midseason-2026-img-marked"
+        ]
+      },
+      {
+        "id": "apex-patch-marked-midseason-2026-02",
+        "lane": "br",
+        "category": "economy",
+        "title": "重置补给箱",
+        "sourceHeading": "Loot & Attachments > Loot Spawning",
+        "scope": "permanent",
+        "timingNote": "Split 2 于 2026-09-15 开始。",
+        "scopeNote": "仅记录官方公布的补给箱规则。",
+        "items": [
+          "空箱概率显著降低。",
+          "无武器时开启首个补给箱，武器辅助可从全部基础武器中生成一把。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-marked-midseason-2026-img-marked"
+        ]
+      },
+      {
+        "id": "apex-patch-marked-midseason-2026-03",
+        "lane": "ltm",
+        "category": "rules",
+        "title": "外卡进化值结算",
+        "sourceHeading": "Wildcard > Wildcard Updates",
+        "scope": "permanent",
+        "timingNote": "Split 2 于 2026-09-15 开始。",
+        "scopeNote": "仅适用于外卡玩法。",
+        "items": [
+          "空手期间取得的进化值会计入之后装备的第一把武器。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-marked-midseason-2026-img-marked"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "Loot & Attachments"
+      },
+      {
+        "title": "Wildcard"
+      }
+    ],
+    "images": [
+      {
+        "id": "apex-patch-marked-midseason-2026-img-marked",
+        "imageUrl": "assets/apex-patches/marked-midseason-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/17lV0DGFzT04g9EaTi43XK/445ce65ba080313cb5ae9198c52232ff/ApexS30_SnapBack_3840x2160.jpg",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes",
+        "caption": "Marked 赛季中期官方主视觉",
+        "sourceHeading": "Marked Midseason Patch Notes",
+        "displayRole": "section",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "58a25161c426fc6d00a651336e1a6e05d792c6d9dd01228d431aa8ae2a362c11"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-cipher-game-updates-2026",
+    "articleId": "cipher-game-updates-2026",
+    "game": "Apex Legends",
+    "versionLabel": "破译天机：赛季玩法更新",
+    "publishedDate": "2026-10-29",
+    "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-game-updates",
+    "sourceTitle": "Apex Legends: Cipher Game Updates",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "已整理本篇官方补丁中的大逃杀/排位、限时/外卡模式及传奇/武器/系统通用局内改动。",
+    "timingNote": "公告日期 2026-10-29；具体生效时间以官方补丁说明为准。",
+    "publicationStatus": "ready",
+    "sectionCount": 3,
+    "itemCount": 3,
+    "sections": [
+      {
+        "id": "apex-patch-cipher-game-updates-2026-01",
+        "lane": "br",
+        "category": "rules",
+        "title": "排位英雄禁用",
+        "sourceHeading": "RANKED UPDATES",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "钻石及以上段位排位。",
+        "items": [
+          "选人前每名玩家有1个禁用提名，按提名份额随机确定2名禁用传奇。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-game-updates-2026-img-bans"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-game-updates-2026-02",
+        "lane": "br",
+        "category": "rules",
+        "title": "禁用补足规则",
+        "sourceHeading": "RANKED UPDATES",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "钻石及以上段位排位。",
+        "items": [
+          "若不足4个不同人选，从上周选率最高的传奇中补足；每个补入对象计1票。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-game-updates-2026-img-bans"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-game-updates-2026-03",
+        "lane": "br",
+        "category": "rules",
+        "title": "选人阶段",
+        "sourceHeading": "RANKED UPDATES",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "钻石及以上段位排位。",
+        "items": [
+          "禁用确定后，全场在其余传奇中选人。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-game-updates-2026-img-bans"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "RANKED UPDATES"
+      }
+    ],
+    "images": [
+      {
+        "id": "apex-patch-cipher-game-updates-2026-img-bans",
+        "imageUrl": "assets/apex-patches/cipher-bans-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/24wffkbrklZpvST96AqKBD/0675dbc5dbc98c100b3b1277da531434/APEX_Legends_S31_Screenshots_Launch_RankedUpdates_B_v03.png",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-game-updates",
+        "caption": "官方排位更新章节图",
+        "sourceHeading": "RANKED UPDATES",
+        "displayRole": "section",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "c28ef967cc8768862c3663588b1511085c666313e2fac493a2cd9f1ccf1038cc"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-31-designers-notes-2026",
+    "articleId": "31-designers-notes-2026",
+    "game": "Apex Legends",
+    "versionLabel": "31.0 设计师说明：破译天机",
+    "publishedDate": "2026-10-30",
+    "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/31-0-designers-notes",
+    "sourceTitle": "Apex Legends 31.0 Designer Notes",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "已整理本篇官方补丁中的大逃杀/排位、限时/外卡模式及传奇/武器/系统通用局内改动。",
+    "timingNote": "公告日期 2026-10-30；具体生效时间以官方补丁说明为准。",
+    "publicationStatus": "ready",
+    "sectionCount": 5,
+    "itemCount": 10,
+    "sections": [
+      {
+        "id": "apex-patch-31-designers-notes-2026-01",
+        "lane": "br",
+        "category": "map",
+        "title": "空投据点",
+        "sourceHeading": "NEW: STRONGHOLDS",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "第2圈收圈时投下1座据点；仅有1支存活队伍在占领区时推进，争夺时暂停。",
+          "完成后门和顶舱开启，存活队员各升1级，并提供1把空投武器、3把金武器、3个强化道具和2个腐化配件。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-31-designers-notes-2026-img-stronghold"
+        ]
+      },
+      {
+        "id": "apex-patch-31-designers-notes-2026-02",
+        "lane": "br",
+        "category": "character",
+        "title": "密客无人机",
+        "sourceHeading": "LEGEND BUFFS > Crypto",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "无人机电池为25秒，耗尽自动召回；扫描改为周围360度，不再扫描门和补给箱。",
+          "穿几何可见的标记持续8秒；升级可将标记延长到12秒或电池增加10秒。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-31-designers-notes-2026-img-crypto"
+        ]
+      },
+      {
+        "id": "apex-patch-31-designers-notes-2026-03",
+        "lane": "br",
+        "category": "weapon",
+        "title": "双持辅助手枪",
+        "sourceHeading": "INTRODUCING AKIMBO WINGMAN",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "拾取第二把辅助手枪即进入双持，按住扳机连续交替两连发。",
+          "基础伤害50→45；双持爆头倍率1.25倍（56伤害），弹匣容量翻倍。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-31-designers-notes-2026-img-stronghold"
+        ]
+      },
+      {
+        "id": "apex-patch-31-designers-notes-2026-04",
+        "lane": "br",
+        "category": "revive",
+        "title": "命脉升级",
+        "sourceHeading": "LEGEND BUFFS > Lifeline",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "滑翔时获得战术治疗；战术冷却减少10秒纳入基础能力。",
+          "3级新增复活护盾与终极技能冷却减少60秒两种升级。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-31-designers-notes-2026-img-crypto"
+        ]
+      },
+      {
+        "id": "apex-patch-31-designers-notes-2026-05",
+        "lane": "br",
+        "category": "character",
+        "title": "亡灵升级",
+        "sourceHeading": "LEGEND BUFFS > Revenant",
+        "scope": "permanent",
+        "timingNote": "第 31 赛季于 2026-11-03 上线。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "终极冷却减少30秒；激活期间击倒始终增加5秒。",
+          "新升级可使击倒延长终极10秒，或令战术跳跃落地发出4秒范围沉默。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-31-designers-notes-2026-img-crypto"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "NEW: STRONGHOLDS"
+      },
+      {
+        "title": "LEGEND BUFFS"
+      },
+      {
+        "title": "INTRODUCING AKIMBO WINGMAN"
+      }
+    ],
+    "images": [
+      {
+        "id": "apex-patch-31-designers-notes-2026-img-stronghold",
+        "imageUrl": "assets/apex-patches/cipher-stronghold-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/482Rux3799ydqBtyUnc8BK/fe4c7f2307c599a087331d52ef170a72/Apex_S31-Season_Strongholds-16x9.jpg",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/31-0-designers-notes",
+        "caption": "官方据点章节图",
+        "sourceHeading": "NEW: STRONGHOLDS",
+        "displayRole": "section",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "4ac39413d096246d3274d8ee68d52019e1d1152ee1e0d4f02d3691f92b7385bc"
+      },
+      {
+        "id": "apex-patch-31-designers-notes-2026-img-crypto",
+        "imageUrl": "assets/apex-patches/cipher-crypto-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/4JZSZYhNcauO6bysVQNEG7/e918ac130d826e30b96dbfc8295730e2/Apex_S31-Season_Crypto-Rewired-16x9.jpg",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/31-0-designers-notes",
+        "caption": "官方密客章节图",
+        "sourceHeading": "LEGEND BUFFS > Crypto",
+        "displayRole": "section",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "1130247452e62c982da1289bd8b7e4574b6da1abfe505dfe8a56536d6ce8d213"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-cipher-launch-2026",
+    "articleId": "cipher-launch-2026",
+    "game": "Apex Legends",
+    "versionLabel": "破译天机赛季上线补丁",
+    "publishedDate": "2026-11-02",
+    "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "sourceTitle": "Apex Legends: Cipher Patch Notes",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "已整理本篇官方补丁中的大逃杀/排位、限时/外卡模式及传奇/武器/系统通用局内改动。",
+    "timingNote": "公告日期 2026-11-02；具体生效时间以官方补丁说明为准。",
+    "publicationStatus": "ready",
+    "sectionCount": 6,
+    "itemCount": 7,
+    "sections": [
+      {
+        "id": "apex-patch-cipher-launch-2026-01",
+        "lane": "ltm",
+        "category": "rules",
+        "title": "外卡选秀",
+        "sourceHeading": "WILDCARD",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-02；以游戏内轮换为准。",
+        "scopeNote": "外卡玩法。",
+        "items": [
+          "第1、2、3回合开始时从 对局界面顶部选择外卡；模式移除复制器。官方明确将该发放规则转为长期方案。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-launch-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-launch-2026-02",
+        "lane": "br",
+        "category": "weapon",
+        "title": "空投武器轮换",
+        "sourceHeading": "WEAPONS & ATTACHMENTS > Care Package Rotation",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-02；以游戏内轮换为准。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "双持莫桑比克进空投，每颗弹丸17→18，弹着散布收紧，装填速度降低，备弹80（每把40，外卡110），处决配件每秒回复15护盾。L-STAR 回地面，伤害21→19，过热前发数28→22，初始储备168→88，恢复耗时22→18秒，移除 红线配件。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-launch-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-launch-2026-03",
+        "lane": "br",
+        "category": "weapon",
+        "title": "连发武器调整",
+        "sourceHeading": "WEAPONS & ATTACHMENTS > All Burst Fire Weapons",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-02；以游戏内轮换为准。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "猎兽冲锋枪、赫姆洛克、复仇女神和双持辅助手枪可在上一轮连发时预输入下一轮。赫姆洛克精英版移出所有模式，恢复单发与三连发，躯干21、爆头29；猎兽增加后坐并去掉选择射击配件，复仇女神提高垂直后坐。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-launch-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-launch-2026-04",
+        "lane": "br",
+        "category": "map",
+        "title": "夜间地图可读性",
+        "sourceHeading": "MAPS > E-District Night Adjustments",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-02；以游戏内轮换为准。",
+        "scopeNote": "E-District。",
+        "items": [
+          "电流区夜版提高深阴影亮度、增设局部光源及投影，降低招牌视觉噪声。地图部分共列99项体验修复，重点覆盖风暴点、奥林匹斯和世界边缘的碰撞、地形开口与非预期藏身位；全地图另有雾、曝光、照明和材质调整。 公告另列全地图封堵超过 35 处非预期藏身点，并修复超过 15 种可用变幻技能出界的情况。99 项为全轮换总计，EA 未逐条给出坐标。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-launch-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-launch-2026-05",
+        "lane": "br",
+        "category": "character",
+        "title": "罗芭冷却调整",
+        "sourceHeading": "LEGEND BUFFS > Loba",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-02；以游戏内轮换为准。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "战术手环的冷却为 30 秒，黑市精品店的冷却为 150 秒。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-launch-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-launch-2026-06",
+        "lane": "br",
+        "category": "weapon",
+        "title": "EVA-8 与和平捍卫者",
+        "sourceHeading": "WEAPONS & ATTACHMENTS",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-02；以游戏内轮换为准。",
+        "scopeNote": "大逃杀。",
+        "items": [
+          "移除双击扳机。EVA-8 的锁定辅助器换为干扰器弹药，解锁需要 375 点。",
+          "提高和平使者的射速。装上霰弹枪枪栓后，可同时加快上膛和射击循环。EA 未公布新旧射速数值。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-launch-2026-img-cipher"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "WILDCARD"
+      },
+      {
+        "title": "WEAPONS & ATTACHMENTS"
+      },
+      {
+        "title": "MAPS"
+      },
+      {
+        "title": "LEGEND BUFFS"
+      }
+    ],
+    "images": [
+      {
+        "id": "apex-patch-cipher-launch-2026-img-cipher",
+        "imageUrl": "assets/apex-patches/cipher-launch-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/17lV0DGFzT04g9EaTi43XK/445ce65ba080313cb5ae9198c52232ff/ApexS30_SnapBack_3840x2160.jpg",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "caption": "破译天机补丁官方版本配图",
+        "sourceHeading": "Cipher Patch Notes",
+        "displayRole": "section",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "632a8fb6442ccb3c370b8dad02f9b0a1bbabfe22710ced6de337c7b2a2133689"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-godzilla-event-2026",
+    "articleId": "godzilla-event-2026",
+    "game": "Apex Legends",
+    "versionLabel": "哥斯拉联动：外卡模式更新",
+    "publishedDate": "2026-11-05",
+    "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event",
+    "sourceTitle": "Apex Legends: Godzilla Event",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "已整理本篇官方补丁中的大逃杀/排位、限时/外卡模式及传奇/武器/系统通用局内改动。",
+    "timingNote": "公告日期 2026-11-05；具体生效时间以官方补丁说明为准。",
+    "publicationStatus": "ready",
+    "sectionCount": 3,
+    "itemCount": 3,
+    "sections": [
+      {
+        "id": "apex-patch-godzilla-event-2026-01",
+        "lane": "ltm",
+        "category": "event",
+        "title": "风暴点怪兽事件",
+        "sourceHeading": "SURVIVE THE MONSTER, OR BECOME A MONSTER",
+        "scope": "event_overlay",
+        "timingNote": "活动开放时间以官方活动页为准。",
+        "scopeNote": "哥斯拉攻击外卡活动。",
+        "items": [
+          "风暴点部分地点出现受损建筑与烧毁植被，部分地点受到哥斯拉热射线打击。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-godzilla-event-2026-img-storm"
+        ]
+      },
+      {
+        "id": "apex-patch-godzilla-event-2026-02",
+        "lane": "ltm",
+        "category": "weapon",
+        "title": "空投专属武器",
+        "sourceHeading": "Wildcard: Godzilla Attacks",
+        "scope": "event_overlay",
+        "timingNote": "活动开放时间以官方活动页为准。",
+        "scopeNote": "哥斯拉攻击外卡活动。",
+        "items": [
+          "在热射线命中前进入打击区可寻找空投；活动专注轻机枪的热射线命中后可追踪目标。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-godzilla-event-2026-img-drop"
+        ]
+      },
+      {
+        "id": "apex-patch-godzilla-event-2026-03",
+        "lane": "ltm",
+        "category": "rules",
+        "title": "活动范围",
+        "sourceHeading": "SURVIVE THE MONSTER, OR BECOME A MONSTER",
+        "scope": "event_overlay",
+        "timingNote": "活动开放时间以官方活动页为准。",
+        "scopeNote": "仅记录活动覆盖的外卡规则，不推定常驻大逃杀采用相同机制。",
+        "items": [
+          "该页将上述改动列入 Wildcard: Godzilla Attacks；其范围为活动叠加规则。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-godzilla-event-2026-img-storm"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "SURVIVE THE MONSTER, OR BECOME A MONSTER"
+      },
+      {
+        "title": "Wildcard: Godzilla Attacks"
+      }
+    ],
+    "images": [
+      {
+        "id": "apex-patch-godzilla-event-2026-img-storm",
+        "imageUrl": "assets/apex-patches/godzilla-storm-point-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/7xtdgWFQ0In6UBdbWJbMl1/ce3e776d5a08d738d752a98359ddc86a/APEX_Legends_S31_Screenshots_Hopscotch_3P-EnvironmentShot-SingedTrees_16x9.jpg",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event",
+        "caption": "哥斯拉活动官方风暴点章节图",
+        "sourceHeading": "Wildcard: Godzilla Attacks",
+        "displayRole": "section",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "8cdd3d701ebf45300ca878eb51f0ee0f454aafbeda5504e2caacc4f2dedd9b50"
+      },
+      {
+        "id": "apex-patch-godzilla-event-2026-img-drop",
+        "imageUrl": "assets/apex-patches/godzilla-devotion-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/7oclBGVeBsgAhs2dDCVVBl/83c4a196c3c2cb55f49f79aeabc5afa1/APEX_Legends_S31_Screenshots_Hopscotch_MonsterShards_16x9.jpg",
+        "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event",
+        "caption": "哥斯拉活动官方空投章节图",
+        "sourceHeading": "Wildcard: Godzilla Attacks",
+        "displayRole": "section",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "5d66c444b6e80a73d5d65b80b67fc8f378249c35d07a28f183b9c22bac686a6f"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-cipher-hotfix-1011-2026",
+    "articleId": "cipher-hotfix-1011-2026",
+    "game": "Apex Legends",
+    "versionLabel": "破译天机 11 月 10 日热修",
+    "publishedDate": "2026-11-10",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-1011/13863420",
+    "sourceTitle": "Apex Legends Latest Update — 10/11",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "已整理本篇官方补丁中的大逃杀/排位、限时/外卡模式及传奇/武器/系统通用局内改动。",
+    "timingNote": "公告日期 2026-11-10；具体生效时间以官方补丁说明为准。",
+    "publicationStatus": "ready",
+    "sectionCount": 3,
+    "itemCount": 3,
+    "sections": [
+      {
+        "id": "apex-patch-cipher-hotfix-1011-2026-01",
+        "lane": "br",
+        "category": "character",
+        "title": "密客无人机视线",
+        "sourceHeading": "Adjusted",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-10；以热修实际部署为准。",
+        "scopeNote": "通用局内修复。",
+        "items": [
+          "无人机的扫描可以穿过玻璃；无人机计时结束不再中断进行中的复活。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-hotfix-1011-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-hotfix-1011-2026-02",
+        "lane": "br",
+        "category": "economy",
+        "title": "世界尽头保险库",
+        "sourceHeading": "REMOVED > Loot Vaults",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-10；以热修实际部署为准。",
+        "scopeNote": "世界尽头。",
+        "items": [
+          "官方确认移除世界边缘战利品宝库，并说明其设计选择是把对局中期的高价值资源集中在空投据点。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-hotfix-1011-2026-img-cipher"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-hotfix-1011-2026-03",
+        "lane": "shared",
+        "category": "interface",
+        "title": "传奇反馈修复",
+        "sourceHeading": "FIXED",
+        "scope": "permanent",
+        "timingNote": "公告日期 2026-11-10；以热修实际部署为准。",
+        "scopeNote": "通用局内可读性与交互。",
+        "items": [
+          "修复使用密客战术无人机时的重复入场动画和小地图圈提示移动。幻象跳伞时部署的诱饵不再停在空中，麻雀的追踪镖不会错误阻挡投掷物伤害。修复处决镜头穿地形的画面涂抹及 PC 多种模式大招按键不显示。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "apex-patch-cipher-hotfix-1011-2026-img-cipher"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "Adjusted"
+      },
+      {
+        "title": "REMOVED"
+      },
+      {
+        "title": "FIXED"
+      }
+    ],
+    "images": [
+      {
+        "id": "apex-patch-cipher-hotfix-1011-2026-img-cipher",
+        "imageUrl": "assets/apex-patches/cipher-launch-2026.jpg",
+        "originalUrl": "https://drop-assets.ea.com/images/17lV0DGFzT04g9EaTi43XK/445ce65ba080313cb5ae9198c52232ff/ApexS30_SnapBack_3840x2160.jpg",
+        "sourcePageUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-1011/13863420",
+        "caption": "破译天机补丁官方版本配图",
+        "sourceHeading": "Adjusted / Removed / Fixed",
+        "displayRole": "section",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "632a8fb6442ccb3c370b8dad02f9b0a1bbabfe22710ced6de337c7b2a2133689"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-cipher-hotfix-1117-2026",
+    "articleId": "cipher-hotfix-1117-2026",
+    "game": "Apex Legends",
+    "versionLabel": "破译天机 11 月 17 日热修",
+    "publishedDate": "2026-11-17",
+    "sourceUrl": "https://store.steampowered.com/news/app/1172470/view/708914425087657818",
+    "sourceTitle": "Apex Legends: Latest Update 2026-11-17",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "通读本篇热修，记录局内变化。",
+    "timingNote": "当日公告确认所列调整。",
+    "publicationStatus": "ready",
+    "sectionCount": 1,
+    "itemCount": 1,
+    "sections": [
+      {
+        "id": "apex-patch-cipher-hotfix-1117-2026-01",
+        "lane": "ltm",
+        "category": "interface",
+        "title": "外卡画面",
+        "sourceHeading": "FIXED",
+        "scope": "unspecified",
+        "timingNote": "2026-11-17 官方确认修复或调整。",
+        "scopeNote": "",
+        "items": [
+          "修复装备 Drain Gain 外卡时画面模糊的问题。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "cipher-nov17-2026"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "FIXED"
+      }
+    ],
+    "images": [
+      {
+        "id": "cipher-nov17-2026",
+        "imageUrl": "assets/apex-patches/cipher-nov17-2026.jpg",
+        "originalUrl": "https://clan.fastly.steamstatic.com/images/38098458/b692c54cd69cfe61cf54a05d1f1762e0c7e27d90.jpg",
+        "sourcePageUrl": "https://steamcommunity.com/games/1172470/announcements/detail/708914425087657818?l=english",
+        "caption": "Respawn 在本次 Steam 热修公告中刊载的配图。",
+        "sourceHeading": "Apex Legends: Latest Update 11/17/2026",
+        "displayRole": "section",
+        "width": 800,
+        "height": 450,
+        "sha256": "8dcf25c46580552df982c8c08b89424b3ec48343bca751602e5cc88850c9160a"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-cipher-hotfix-1118-2026",
+    "articleId": "cipher-hotfix-1118-2026",
+    "game": "Apex Legends",
+    "versionLabel": "破译天机 11 月 18 日热修",
+    "publishedDate": "2026-11-18",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-18-11-2026/13885172",
+    "sourceTitle": "Apex Legends: Latest Update 2026-11-18",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "通读本篇热修，记录局内变化。",
+    "timingNote": "当日公告确认所列调整。",
+    "publicationStatus": "ready",
+    "sectionCount": 1,
+    "itemCount": 1,
+    "sections": [
+      {
+        "id": "apex-patch-cipher-hotfix-1118-2026-01",
+        "lane": "shared",
+        "category": "character",
+        "title": "传奇升级树",
+        "sourceHeading": "FIXED",
+        "scope": "unspecified",
+        "timingNote": "2026-11-18 官方确认修复或调整。",
+        "scopeNote": "",
+        "items": [
+          "纠正变幻、希尔和沃特森的升级项在升级树中的位置。公告未列出具体选项。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "cipher-nov18-2026"
+        ]
+      }
+    ],
+    "outside": [],
+    "sourceOutline": [
+      {
+        "title": "FIXED"
+      }
+    ],
+    "images": [
+      {
+        "id": "cipher-nov18-2026",
+        "imageUrl": "assets/apex-patches/cipher-nov18-2026.jpg",
+        "originalUrl": "https://clan.fastly.steamstatic.com/images/38098458/c52c1d115036fc56ac832bf9f3764e3d52e89aa3.jpg",
+        "sourcePageUrl": "https://steamcommunity.com/games/1172470/announcements/detail/680767470935474655?l=english",
+        "caption": "Respawn 在本次 Steam 热修公告中刊载的配图。",
+        "sourceHeading": "Apex Legends: Latest Update 11/16/2026",
+        "displayRole": "section",
+        "width": 800,
+        "height": 450,
+        "sha256": "e2a7812be02cd3c51d50f3ee29130add5ca73ca0f0fbbab563ed5d45434ebf04"
+      }
+    ]
+  },
+  {
+    "id": "apex-patch-cipher-hotfix-1125-2026",
+    "articleId": "cipher-hotfix-1125-2026",
+    "game": "Apex Legends",
+    "versionLabel": "破译天机 11 月 25 日热修",
+    "publishedDate": "2026-11-25",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
+    "sourceTitle": "Apex Legends: Latest Update 2026-11-25",
+    "reviewedAt": "2026-12-07",
+    "coverageStatus": "complete",
+    "coverageScope": "通读本篇热修，记录局内变化。",
+    "timingNote": "当日公告确认所列调整。",
+    "publicationStatus": "ready",
+    "sectionCount": 3,
+    "itemCount": 7,
+    "sections": [
+      {
+        "id": "apex-patch-cipher-hotfix-1125-2026-01",
+        "lane": "br",
+        "category": "map",
+        "title": "电流区夜版回归",
+        "sourceHeading": "MAP CHANGE",
+        "scope": "unspecified",
+        "timingNote": "2026-11-25 官方确认修复或调整。",
+        "scopeNote": "",
+        "items": [
+          "夜版重新进入地图轮换，提高基础曝光和环境亮度，色彩校正趋于中性。",
+          "雾密度约降 20%，雾亮度约降 40%，雾的绘制距离加倍。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "cipher-nov25-2026"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-hotfix-1125-2026-02",
+        "lane": "shared",
+        "category": "character",
+        "title": "密客无人机",
+        "sourceHeading": "ADJUSTED",
+        "scope": "unspecified",
+        "timingNote": "2026-11-25 官方确认修复或调整。",
+        "scopeNote": "",
+        "items": [
+          "部署并进入无人机从 2.2 秒缩短至 1.3 秒。",
+          "仅手动驾驶无人机时消耗电池。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "cipher-nov25-2026"
+        ]
+      },
+      {
+        "id": "apex-patch-cipher-hotfix-1125-2026-03",
+        "lane": "shared",
+        "category": "interface",
+        "title": "局内提示与修复",
+        "sourceHeading": "FIXED / ADDED",
+        "scope": "unspecified",
+        "timingNote": "2026-11-25 官方确认修复或调整。",
+        "scopeNote": "",
+        "items": [
+          "修复敌方血条不能关闭和 Goliath 状态播报重复的问题。",
+          "修复暴雷绝招 Breach 模式相关崩溃。",
+          "局内消息会告知有玩家因封禁被踢出。"
+        ],
+        "tables": [],
+        "imageIds": [
+          "cipher-nov25-2026"
+        ]
+      }
+    ],
+    "outside": [
+      {
+        "title": "大厅、赛后与外观修复",
+        "summary": "大厅按键提示重叠、赛后活动通行证进度显示、着色器编译及近战皮肤外观修复。",
+        "tables": []
+      }
+    ],
+    "sourceOutline": [
+      {
+        "title": "MAP CHANGE"
+      },
+      {
+        "title": "ADJUSTED"
+      },
+      {
+        "title": "FIXED / ADDED"
+      }
+    ],
+    "images": [
+      {
+        "id": "cipher-nov25-2026",
+        "imageUrl": "assets/apex-patches/cipher-nov25-2026.jpg",
+        "originalUrl": "https://clan.fastly.steamstatic.com/images/38098458/d30c9dd5791c5b5a87c6a46d781d327e32c4b000.jpg",
+        "sourcePageUrl": "https://steamcommunity.com/games/1172470/announcements/detail/680768104678031636?l=english",
+        "caption": "Respawn 在本次 Steam 热修公告中刊载的配图。",
+        "sourceHeading": "Apex Legends: Latest Update 11/25/2026",
+        "displayRole": "section",
+        "width": 800,
+        "height": 450,
+        "sha256": "f02b9cf96157deb2bc7b36010049a335c2ced5a85a65c321124a44106f0ae885"
+      }
+    ]
+  }
+]

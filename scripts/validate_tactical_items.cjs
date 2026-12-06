@@ -5,14 +5,19 @@ const path = require('node:path');
 const vm = require('node:vm');
 const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
+const siteIndex = process.argv.indexOf('--site-dir');
+const mediaRoot = siteIndex < 0 ? root : path.resolve(process.argv[siteIndex + 1]);
+const pictureRoot = fs.existsSync(path.join(mediaRoot, 'index.html')) ? mediaRoot : root;
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
-const catalogue = JSON.parse(read('data/tactical-items.json'));
+const catalogue = JSON.parse(fs.readFileSync(path.join(mediaRoot, 'data/tactical-items.json'), 'utf8'));
 const updates = JSON.parse(read('data/core-updates.json'));
 const modes = JSON.parse(read('data/modes.json'));
 const categories = new Set(catalogue.categories.map((entry) => entry.id));
 assert.ok(catalogue.items.length >= 136);
+if (mediaRoot === root) assert.ok(catalogue.items.filter(entry => entry.id.startsWith('splatoon-')).length >= 18);
 assert.equal(catalogue.clipPolicy.coverage, catalogue.items.length);
-assert.equal(categories.size, 14);
+assert.equal(categories.size, catalogue.categories.length, 'Unique functional categories');
+assert.ok(categories.size >= 14);
 const ids = new Set(modes.map((entry) => entry.id));
 const linked = new Set();
 const communityImageIds = new Set(['prop-o-matic', 'decoy', 'shadow-stone', 'nimbus-cloud-kintoun',
@@ -23,7 +28,15 @@ const communityHosts = new Set(['www.everyeye.it', 'fortnite.gs', 'www.pcgamer.c
 const communityAssetHosts = new Set(['images.everyeye.it', 'cdn.source.gs', 'cdn.mos.cms.futurecdn.net',
   'assets.reedpopcdn.com', 'staticg.sportskeeda.com', 'static.invenglobal.com', 'static1-us.millenium.gg']);
 
-const officialReferenceHosts = new Set(['www.fortnite.com', 'dev.epicgames.com', 'communities.epicgames.com']);
+const officialReferenceHosts = new Set(['www.fortnite.com', 'dev.epicgames.com', 'communities.epicgames.com',
+  'www.nintendo.com', 'www.nintendo.co.jp']);
+const nintendoImageFolders = new Map([
+  ['https://www.nintendo.co.jp/wiiu/agmj/customize/index.html', 'https://www.nintendo.co.jp/wiiu/agmj/customize/images/'],
+  ['https://www.nintendo.com/jp/switch/aab6a/customize/index.html', 'https://www.nintendo.com/jp/switch/aab6a/assets/images/'],
+  ['https://www.nintendo.com/hk/switch/av5ja/customize/index.html', 'https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/']
+]);
+const nintendoChannels = new Set(['UCTGrY8-f-oywn7QRTKyKllg', 'UCGIY_O-8vW4rfX98KlMkvRg', 'UCLl3d2fFXyh6V4A2hia25Kg']
+  .map(id => 'https://www.youtube.com/channel/' + id));
 const isEpicPressFile = url => url.hostname === 'epicgames.ent.box.com' &&
   /^\/s\/[a-z0-9]+\/file\/\d+$/.test(url.pathname);
 const clipPaths = new Set();
@@ -40,9 +53,17 @@ function validateClip(entry) {
       assert.equal(clip.sourceType, 'official');
       assert.equal(clip.sourceName, 'Epic Games');
       assert.equal(clip.footageKind, 'in_engine_demo');
+    } else if (source.hostname === 'x.com') {
+      assert.match(source.pathname, /^\/SplatoonJP\/status\/\d+$/);
+      assert.equal(clip.sourceChannelUrl, 'https://x.com/SplatoonJP');
+      assert.equal(clip.sourceType, 'official');
     } else {
       assert.equal(source.hostname, 'www.youtube.com');
       assert.match(source.searchParams.get('v'), /^[a-zA-Z0-9_-]{11}$/);
+      if (nintendoImageFolders.has(entry.image?.sourcePageUrl)) {
+        assert.equal(clip.sourceType === 'official', nintendoChannels.has(clip.sourceChannelUrl),
+          entry.id + ': distinguish Nintendo channels and community footage');
+      }
     }
     if (updates.some(u => (u.videos || []).some(v => v.url === clip.sourceUrl && v.sourceType === 'official'))) assert.equal(clip.sourceType, 'official', entry.id + ': preserve verified official source');
     assert.match(clip.sourcePublishedAt, /^\d{4}-\d{2}-\d{2}$/);
@@ -53,15 +74,23 @@ function validateClip(entry) {
     assert.ok(clip.sourceStartSeconds >= 0 && clip.sourceEndSeconds <= clip.sourceDurationSeconds + .5);
     assert.ok(clip.durationSeconds > 0 && clip.durationSeconds <= 20);
     if (!pressFootage) assert.ok(clip.durationSeconds >= 5);
-    assert.ok(Math.abs(clip.sourceEndSeconds - clip.sourceStartSeconds - clip.durationSeconds) < .02);
-    assert.equal(clip.width, 960); assert.equal(clip.height, 540); assert.equal(clip.frameRate, 24);
+    if (clip.baseSha256) {
+      assert.match(clip.baseSha256, /^[a-f0-9]{64}$/);
+      assert.ok(Number.isFinite(Date.parse(clip.encodedAt)));
+      for (const size of [clip.width, clip.height]) assert.ok(Number.isInteger(size) && size > 0 && size % 2 === 0);
+      assert.ok(clip.frameRate > 0 && clip.frameRate <= 60.01);
+    } else {
+      assert.equal(clip.width, 960); assert.equal(clip.height, 540); assert.equal(clip.frameRate, 24);
+    }
+    const tolerance = clip.baseSha256 ? 1 / clip.frameRate + .002 : .02;
+    assert.ok(Math.abs(clip.sourceEndSeconds - clip.sourceStartSeconds - clip.durationSeconds) < tolerance);
     assert.equal(clip.codec, 'h264'); assert.equal(clip.hasAudio, false);
     assert.ok(clip.posterTimeSeconds >= 0 && clip.posterTimeSeconds < clip.durationSeconds);
     assert.match(clip.path, /^assets\/tactical-demos\/[a-z0-9-]+\.mp4$/);
     assert.match(clip.posterPath, /^assets\/tactical-demos\/[a-z0-9-]+-poster\.jpg$/);
     for (const [file, digest] of [[clip.path, clip.sha256], [clip.posterPath, clip.posterSha256]]) {
       assert.ok(!clipPaths.has(file), 'One asset path per item: ' + file); clipPaths.add(file);
-      const bytes = fs.readFileSync(path.join(root, file));
+      const bytes = fs.readFileSync(path.join(mediaRoot, file));
       assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), digest, file + ': integrity');
       if (file.endsWith('.mp4')) {
         assert.equal(bytes.length, clip.byteSize); assert.ok(bytes.includes(Buffer.from('avc1')));
@@ -86,7 +115,7 @@ for (const entry of catalogue.items) {
   assert.ok(!ids.has(entry.id), 'Unique object ID: ' + entry.id); ids.add(entry.id);
   for (const key of ['name', 'englishName', 'game', 'mechanic', 'objectType', 'sourceUrl']) assert.ok(entry[key]?.trim(), entry.id + ': ' + key);
   assert.ok(categories.has(entry.category));
-  assert.ok(['equipment', 'vehicle', 'world', 'creative'].includes(entry.objectGroup));
+  assert.ok(['equipment', 'vehicle', 'world', 'creative', 'sub_weapon', 'special_weapon'].includes(entry.objectGroup));
   assert.equal(entry.publicationStatus, 'ready', 'Ready means catalogue inclusion, not completed research');
   assert.ok(['documented', 'catalogued'].includes(entry.researchStatus));
   const source = new URL(entry.sourceUrl);
@@ -112,6 +141,9 @@ for (const entry of catalogue.items) {
       assert.ok(Number.isFinite(picture.sourceFrameSeconds) &&
         picture.sourceFrameSeconds >= clip.sourceStartSeconds &&
         picture.sourceFrameSeconds < clip.sourceEndSeconds);
+    } else if (nintendoImageFolders.has(imageSource.href)) {
+      assert.ok(asset.href.startsWith(nintendoImageFolders.get(imageSource.href)) && asset.pathname.endsWith('.png'));
+      assert.match(picture.originalSha256, /^[0-9a-f]{64}$/);
     } else {
       assert.ok(['www.fortnite.com', 'dev.epicgames.com'].includes(imageSource.hostname));
       assert.ok(['cdn2.unrealengine.com', 'd1iv7db44yhgxn.cloudfront.net'].includes(asset.hostname));
@@ -124,9 +156,17 @@ for (const entry of catalogue.items) {
     assert.ok(picture.officialImageGap?.trim()); assert.ok(picture.officialSourcesChecked.length);
     for (const checked of picture.officialSourcesChecked) assert.ok(['www.fortnite.com', 'dev.epicgames.com'].includes(new URL(checked).hostname));
   }
-  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root, picture.path))).digest('hex'), picture.sha256,
-    entry.id + ': original image file integrity');
-  assert.equal(entry.researchStatus === 'documented', entry.coreUpdateIds.length > 0);
+  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(pictureRoot, picture.path))).digest('hex'), picture.sha256,
+    entry.id + ': image file integrity');
+  assert.equal(entry.researchStatus === 'documented', Boolean(entry.tacticalProfile || entry.coreUpdateIds.length));
+  if (entry.tacticalProfile) {
+    const profile = entry.tacticalProfile;
+    assert.equal(profile.englishName, entry.englishName);
+    for (const key of ['role', 'operation', 'effect', 'acquisition', 'limits']) assert.ok(profile[key]?.trim(), entry.id + ': ' + key);
+    assert.ok(Array.isArray(profile.parameters));
+    assert.ok(entry.evidenceLinks.some(link => link.url === entry.sourceUrl));
+    assert.ok(entry.scopeNote?.trim());
+  }
   assert.deepEqual(entry.legacyIds, entry.coreUpdateIds);
   for (const id of entry.coreUpdateIds) {
     assert.ok(!linked.has(id), 'No duplicate objects for one dossier'); linked.add(id);
@@ -146,7 +186,7 @@ function element(selector) {
   return dom.get(selector);
 }
 const context = vm.createContext({ assert, catalogue, updates, modes, URL, URLSearchParams,
-  document: { querySelector: element, querySelectorAll: () => [], baseURI: 'http://127.0.0.1:4173/index.html' },
+  document: { querySelector: element, querySelectorAll: () => [], addEventListener() {}, baseURI: 'http://127.0.0.1:4173/index.html' },
   localStorage: { getItem: () => '[]', setItem() {} }, location: { search: '' } });
 vm.runInContext(['item-demos.js', 'weapon-skins.js', 'core-updates.js', 'tactical-items.js', 'app.js', 'ff-patches.js'].map(read).join('\n') +
   '\n' + read('workspace.js').replace(/initWorkspace\(\);\s*$/, ''), context);
@@ -212,6 +252,55 @@ vm.runInContext(String.raw`
   readItemRoute(new URLSearchParams('category=bad&status=bad&object=bad&sort=bad'));
   assert.equal(itemArchive.category, 'all'); assert.equal(itemArchive.researchStatus, 'all'); assert.equal(itemArchive.objectGroup, 'all');
   resetItemFilters(); state.query = ''; state.gameFilter = 'all';
+  const dialogListeners = {};
+  let pauses = 0;
+  let stoppedFrames = 0;
+  const playButton = {hidden: true, matches: selector => selector === '[data-splatoon-play]'};
+  const demoDialog = { open: true, addEventListener(type, handler) { dialogListeners[type] = handler; },
+    querySelectorAll(selector) { return selector === '.splatoon-media iframe'
+      ? [{ previousElementSibling: playButton, remove() { stoppedFrames++; } }]
+      : [{ pause() { pauses++; } }]; } };
+  ItemDemos.bind(demoDialog);
+  dialogListeners.close();
+  assert.equal(pauses, 0, 'A delayed close from the previous item leaves the newly opened video playing');
+  assert.equal(stoppedFrames, 0);
+  demoDialog.open = false; dialogListeners.close();
+  assert.equal(pauses, 1, 'Closing the current detail pauses its video');
+  assert.equal(stoppedFrames, 1);
+  assert.equal(playButton.hidden, false, 'A stopped online video can be replayed');
+  const splatoon = itemArchive.entries.filter(entry => entry.id.startsWith('splatoon-'));
+  if (splatoon.length) {
+    const editions = new Set(splatoon.map(entry => entry.game));
+    assert.equal(editions.size, 3);
+    state.gameFilter = splatoonSeries;
+    assert.equal(getFilteredTacticalItems().length, splatoon.length);
+    renderTacticalItems();
+    const familyButtons = document.querySelector('#itemGameButtons').innerHTML;
+    assert.ok(familyButtons.includes(splatoonSeries) && !familyButtons.includes('喷射战士 2'));
+    assert.ok(document.querySelector('#itemEditionButtons').innerHTML.includes('全部代数'));
+    assert.equal(document.querySelector('#itemEditionField').hidden, false);
+    for (const game of editions) {
+      for (const [group, query] of [['sub_weapon', '斯普拉遁 副武器'], ['special_weapon', '喷射战士 大招']]) {
+        state.gameFilter = 'all'; readItemRoute(new URLSearchParams({game}));
+        assert.equal(state.gameFilter, splatoonSeries);
+        assert.equal(splatoonEditions[itemArchive.edition], game);
+        state.query = query; itemArchive.objectGroup = group;
+        const expected = splatoon.filter(entry => entry.game === game && entry.objectGroup === group);
+        assert.ok(expected.length >= 3);
+        assert.deepEqual(getFilteredTacticalItems().map(entry => entry.id), expected.map(entry => entry.id));
+        renderTacticalItems();
+        assert.ok(document.querySelector('#itemObjectSelect').innerHTML.includes(itemGroupLabels[group]));
+        const params = new URLSearchParams(itemHash(expected[0].id).split('?')[1]);
+        assert.equal(params.get('game'), splatoonSeries); assert.equal(splatoonEditions[params.get('edition')], game);
+        assert.equal(params.get('object'), group);
+        resetItemFilters(); readItemRoute(params); assert.equal(itemArchive.objectGroup, group);
+      }
+    }
+    state.query = 'Splatoon 3'; state.gameFilter = 'all'; resetItemFilters();
+    assert.ok(getFilteredTacticalItems().length >= 4);
+    assert.ok(getFilteredTacticalItems().every(entry => entry.game === '喷射战士 3'));
+    state.query = '';
+  }
   for (const entry of itemArchive.entries) {
     const md = modeToMarkdown(entry), html = tacticalItemDetail(entry), card = tacticalCard(entry);
     assert.ok(md.includes(entry.sourceUrl) && md.includes(entry.englishName));
@@ -225,6 +314,8 @@ vm.runInContext(String.raw`
     assert.ok(md.includes(imageLink) && md.includes(entry.image.caption));
     assert.match(card, /loading="lazy"/);
     assert.match(html, /<video [^>]*controls playsinline muted preload="none"/);
+    assert.ok(html.includes(entry.clips[0].width + ' × ' + entry.clips[0].height));
+    assert.ok(html.includes('?v=' + entry.clips[0].sha256.slice(0, 16)));
     assert.doesNotMatch(html, /<video [^>]*autoplay/);
     assert.ok(html.includes(entry.clips[0].path) && html.includes(entry.clips[0].posterPath));
     assert.ok(md.includes(entry.clips[0].path) && md.includes(entry.clips[0].sourceUrl));
@@ -233,6 +324,12 @@ vm.runInContext(String.raw`
     if (entry.researchStatus === 'catalogued') {
       assert.match(html, /详录待补/); assert.match(md, /待补资料/);
       assert.doesNotMatch(html + md, /官方图片与实机截图.*待/);
+    } else if (entry.tacticalProfile && !entry.coreUpdateIds.length) {
+      for (const text of [entry.tacticalProfile.operation, entry.tacticalProfile.effect, entry.tacticalProfile.limits, entry.scopeNote]) {
+        assert.ok(html.includes(text) && md.includes(text), entry.id + ': standalone edition mechanics');
+      }
+      assert.doesNotMatch(html + md, /详录待补|待补资料/);
+      assert.ok(html.includes(entry.image.assetSourceUrl));
     } else {
       const version = itemVersions(entry)[0];
       assert.ok(html.includes(version.videos[0].url.replace(/&/g, '&amp;')));

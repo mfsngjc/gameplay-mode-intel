@@ -6,6 +6,8 @@
 local-only/
 data/research.json
 _site/
+_site-self-hosted/
+._site-self-hosted-*/
 data/ugc/source-descriptions.json
 data/ugc/chinese-queue.json
 data/ugc/catalog-cache/

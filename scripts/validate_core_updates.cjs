@@ -18,14 +18,18 @@ const sourceHostsByGame = {
   'Free Fire': ['ff.garena.com'],
   '和平精英': ['gp.qq.com', 'apps.apple.com', 'www.taptap.cn'],
   'Apex Legends': ['www.ea.com', 'forums.ea.com', 'store.steampowered.com'],
-  '三角洲行动': ['df.qq.com', 'www.playdeltaforce.com', 'playdeltaforce.com', 'deltaforce.garena.com', 'store.steampowered.com', 'steamcommunity.com', 'steamstore-a.akamaihd.net']
+  '三角洲行动': ['df.qq.com', 'www.playdeltaforce.com', 'playdeltaforce.com', 'deltaforce.garena.com', 'store.steampowered.com', 'steamcommunity.com', 'steamstore-a.akamaihd.net'],
+  '守望先锋': ['overwatch.blizzard.com', 'ow.blizzard.cn', 'store.steampowered.com', 'steamcommunity.com'],
+  'Deadlock': ['store.steampowered.com', 'steamcommunity.com', 'www.playdeadlock.com', 'forums.playdeadlock.com'],
+  '无畏契约': ['playvalorant.com', 'www.playvalorant.com']
 };
 const categories = new Set(['map_poi', 'map_interactable', 'equipment', 'traversal',
   'economy_loot', 'revive_teamplay', 'combat_rules', 'in_match_usability']);
 const imageHosts = new Set(['cdn.wildflamestudio.com', 'drop-assets.ea.com', 'cdn2.unrealengine.com', 'cms-assets.unrealengine.com', 'web.df.garena.com', 'i.ytimg.com',
   'wstatic-prod-boc.krafton.com', 'shared.akamai.steamstatic.com', 'clan.akamai.steamstatic.com',
-  'clan.fastly.steamstatic.com', 'steamstore-a.akamaihd.net', 'game.gtimg.cn', 'static.gametalk.qq.com', 'gp.qq.com',
-  'freefiremobile-a.akamaihd.net', 'overseas-img.qq.com',
+  'clan.fastly.steamstatic.com', 'cdn.fastly.steamstatic.com', 'steamstore-a.akamaihd.net', 'game.gtimg.cn', 'static.gametalk.qq.com', 'gp.qq.com',
+  'freefiremobile-a.akamaihd.net', 'overseas-img.qq.com', 'cmsassets.rgpub.io', 'nie.res.netease.com',
+  'blz-contentstack-images.akamaized.net', 'bnetcmsus-a.akamaihd.net',
   'www.pubgmobile.com', 'pubgmobile.jp', 'www.pubgmobile.jp']);
 const brakkeshPublisherGuide = 'https://news.17173.com/content/11162026/001205869.shtml';
 const brakkeshPublisherImage = 'https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/IcIJaBbuhpFvsxl.png';
@@ -34,6 +38,11 @@ for (const record of updates) {
   assert.ok(!ids.has(record.id), 'Unique ID: ' + record.id); ids.add(record.id);
   assert.equal(record.contentKind, 'core_update');
   assert.equal(record.publicationStatus, 'ready');
+  assert.ok(Array.isArray(record.categories) && record.categories.length &&
+    record.categories.every((category) => categories.has(category)), record.id + ': registered core categories');
+  assert.ok(['addition', 'rework', 'tuning', 'qol', 'removal'].includes(record.changeType), record.id + ': change type');
+  assert.ok(['core', 'event_overlay', 'unknown'].includes(record.updateScope), record.id + ': update scope');
+  assert.ok(['permanent', 'limited', 'unspecified'].includes(record.duration), record.id + ': duration');
   assert.ok(record.sourceModeIds.every((id) => modes.some((m) => m.id === id)), 'Related modes exist');
   const isBrakkeshPublisherGuide = record.game === '三角洲行动' && record.sourceUrl === brakkeshPublisherGuide;
   assert.ok(sourceHostsByGame[record.game]?.includes(new URL(record.sourceUrl).hostname) ||
@@ -96,6 +105,9 @@ for (const record of updates) {
   if (record.imageScope === 'version') assert.match(record.imageSource, /版本配图，未展示本条/);
 }
 assert.equal(Object.values(coverageGames).reduce((sum, game) => sum + (game.recordCount || 0), 0), updates.length);
+for (const [game, entry] of Object.entries(coverageGames)) {
+  assert.equal(entry.recordCount || 0, updates.filter((record) => record.game === game).length, game + ': core ledger count mismatch');
+}
 assert.equal(evidence.recordCount, updates.length);
 const context = vm.createContext({ assert, updates, modes, catalogue,
   document: { querySelector: () => ({}), baseURI: 'http://127.0.0.1:4173/' },

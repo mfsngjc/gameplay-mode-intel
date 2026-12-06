@@ -2,22 +2,24 @@
 const siteName = document.title;
 const localMechanicsPreview = new URLSearchParams(location.search).get('preview') === 'mechanics';
 const viewMeta = {
-  home: ['首页', siteName, '', ''],
-  ugc: ['UGC 榜单', 'UGC 创作榜单', '查看四个社区的作品榜单、分类统计和收录目录。', '04 / 社区创作榜单'],
-  modes: ['玩法模式', '玩法模式', '收录模式案例与基础局内体验更新，按核心玩法、游戏和更新类别查找资料。', '01 / GAME MODES'],
-  games: ['游戏图鉴', '游戏图鉴', '按平台和玩法查找射击游戏，查看玩法、世界观和官方介绍。', 'GAME CATALOG'],
-  maps: ['地图', '地图', '收集射击游戏的地图资料，查看空间布局，保存底图并追溯官方来源。', '02 / MAP LIBRARY'],
-  items: ['主题道具', '主题与战术道具', '收集游戏内改变行动方式的道具、装备和场景交互物，按功能查找机制、视频与图片资料。', '03 / TACTICAL ITEMS'],
-  guns: ['枪械图鉴', '枪械图鉴', '浏览游戏枪械、外观和 3D 模型。', 'WEAPON CATALOG'],
-  skins: ['武器外观', '武器外观与检视', '收集枪械与近战皮肤的外观、炫彩和动作视频，保留原始来源，按游戏与武器查找。', '05 / WEAPON COSMETICS'],
-  mechanics: ['机制库预览', '地图机制与交互物', '本地预览区：先把局内交互、空间作用和设计观察放在一起试排，尚未发布到公开站点。', 'LOCAL PREVIEW · MECHANICS'],
-  collection: ['我的收藏', '我的研究收藏', '收藏值得继续研究的玩法、地图、主题道具与武器外观。', 'YOUR FIELDNOTES']
+  home: ['首页', siteName, 'ShooterGames.wiki', ''],
+  heroes: ['角色', '角色图鉴', '', '01 / GAME MODES · HEROES'],
+  missions: ['BR 局内任务', 'BR 局内任务', '', ''],
+  ugc: ['UGC 榜单', 'UGC 创作榜单', '', '04 / UGC'],
+  minecraft: ['MC 经典玩法', '我的世界经典玩法', '', ''],
+  modes: ['玩法模式', '玩法模式', '', '01 / GAME MODES'],
+  games: ['游戏图鉴', '游戏图鉴', '', 'GAME CATALOG'],
+  maps: ['地图', '地图', '', '02 / MAP LIBRARY'],
+  items: ['主题道具', '主题与战术道具', '', '03 / TACTICAL ITEMS'],
+  guns: ['枪械图鉴', '枪械图鉴', '', 'WEAPON CATALOG'],
+  skins: ['武器外观', '武器外观与检视', '', '05 / WEAPON COSMETICS'],
+  mechanics: ['机制库预览', '地图机制与交互物', '', 'LOCAL PREVIEW · MECHANICS'],
+  collection: ['我的收藏', '我的研究收藏', '', 'YOUR FIELDNOTES']
 };
 const modeViewMeta = {
-  library: viewMeta.modes,
-  patches: ['玩法模式', '版本详录', '按公告整理 BR、CS 及通用局内调整，保留具体数值、分期日期和官方配图。', '01 / GAME MODES · PATCH NOTES'],
-  activity: ['玩法模式', '玩法动态', '按日期查看模式与基础更新；同一版本的基础更新集中展示，并保留官方来源。', '01 / GAME MODES · DYNAMIC'],
-  timeline: ['玩法模式', '时间画板', '按游戏与核心玩法分轨，查看模式案例及基础更新的日期、版本和具体变化。', '01 / GAME MODES · TIMELINE']
+  theme: ['玩法模式', '主题玩法', '', '01 / GAME MODES · THEME'],
+  updates: ['玩法模式', '版本更新', '', '01 / GAME MODES · UPDATES'],
+  patches: ['玩法模式', '版本详录', '', '01 / GAME MODES · PATCH NOTES']
 };
 const kindLabels = { modes: '玩法模式', items: '主题道具', skins: '武器外观', mechanics: '玩法机制', levels: '关卡机制' };
 const gameplayDefinitions = [
@@ -41,7 +43,7 @@ function getEntryTags(entry) {
     ...(isCoreUpdate(entry) ? ['基础更新'] : []), ...(isLtmMode(entry) ? ['LTM · 限时模式'] : []), ...entry.type])];
 }
 
-const gameColors = { Fortnite: '#9683b4', PUBG: '#b7a06b', 'PUBG Mobile': '#6c8db4', 'Free Fire': '#d46d52', 'Apex Legends': '#b87770', '三角洲行动': '#7d9a7a', '和平精英': '#81a2b1' };
+const gameColors = { Fortnite: '#9683b4', PUBG: '#b7a06b', 'PUBG Mobile': '#6c8db4', 'Free Fire': '#d46d52', 'Apex Legends': '#b87770', '三角洲行动': '#7d9a7a', '和平精英': '#81a2b1', '守望先锋': '#d9823b', Deadlock: '#7b8c6e', '无畏契约': '#c9565d' };
 const topicDefs = [
   { id: 'respawn', label: '复活与容错', pattern: /复活|重生|返场|召回|reboot/i },
   { id: 'objective', label: '目标与胜负', pattern: /目标|占点|护送|撤离|胜利|计分|推车|夺旗/ },
@@ -135,8 +137,7 @@ function entryMatchesQuery(entry) {
   if (isWeaponSkin(entry)) return WeaponSkins.matchesQuery(entry);
   if (isTacticalItem(entry)) return itemMatchesQuery(entry);
   const text = [entry.modeName, entry.game, entry.oneLineRule, entry.mechanicChange,
-    ...globalRuleRows(entry.globalRules).map(rule => [rule.name, rule.english, rule.effect, rule.version, rule.released,
-      rule.announced, ...rule.updates.map(update => update.date + ' ' + update.detail)].join(' ')),
+    ...(entry.globalRules?.groups || []).flatMap(group => group.rules.map(rule => [rule.name, rule.english, rule.effect].join(' '))),
     entry.tempoImpact, entry.designObservation, entry.versionLabel, ...(entry.searchAliases || []), entry.tacticalProfile?.role, ...(entry.affectedModes || []), ...(entry.mapNames || []), getContentTypeLabel(entry), ...(entry.type || []),
     kindLabels[entry.kind], getGameplayLabel(entry), isLtmMode(entry) ? 'LTM 限时模式' : '', ...topicIds(entry).map((id) => topicDefs.find((item) => item.id === id)?.label || '')
   ].join(' ').toLocaleLowerCase();
@@ -156,6 +157,10 @@ function matchesLibraryEntry(entry, { ignoreGameplay = false, ignoreGame = false
     ['all', 'item'].includes(state.contentFilter) && state.updateCategory === 'all' &&
     (state.topic === 'all' || topicIds(entry).includes(state.topic)) && itemMatchesQuery(entry);
   if (kindLabels[state.view] && entry.kind !== state.view) return false;
+  if (state.view === 'modes') {
+    if (state.modeView === 'theme' && isCoreUpdate(entry)) return false;
+    if (state.modeView === 'updates' && !isCoreUpdate(entry)) return false;
+  }
   if (state.view === 'timeline' && entry.kind !== 'modes') return false;
   if (state.view === 'collection' && !state.collected.has(entry.id)) return false;
   if (!ignoreGame && state.gameFilter !== 'all' && entry.game !== state.gameFilter) return false;
@@ -183,7 +188,7 @@ function getFilteredEntries() {
 
 function getGames() {
   if (state.view === 'collection') return [...new Set(state.entries.map(entry => entry.game))];
-  if (state.view === 'items') return [...new Set(itemArchive.entries.map((entry) => entry.game))];
+  if (state.view === 'items') return [...new Set(itemArchive.entries.map((entry) => itemGameFamily(entry.game)))];
   const source = localMechanicsPreview && state.view === 'mechanics'
     ? state.entries.filter((entry) => entry.kind === 'mechanics')
     : state.modes;
@@ -212,15 +217,19 @@ function renderGameplayFilters() {
 }
 
 function workspaceHash(entryId) {
+  if (state.view === 'heroes' && typeof HeroesCatalog !== 'undefined') return HeroesCatalog.hash(entryId);
+  if (state.view === 'missions') return BRMissions.hash();
   if (state.view === 'games') return GameCatalog.hash(entryId);
   if (state.view === 'guns') return GunCatalog.hash(entryId);
   if (state.view === 'skins') return WeaponSkins.hash(entryId);
   if (state.view === 'ugc') return UGCMonitor.hash(state.query);
+  if (state.view === 'minecraft') return MinecraftClassics.hash(entryId);
   if (state.view === 'items') return itemHash(entryId);
   const params = new URLSearchParams();
   if (state.view === 'maps' && mapArchive.game !== 'all') params.set('mapGame', mapArchive.game);
   if (state.view === 'maps' && mapArchive.format !== 'all') params.set('mapFormat', mapArchive.format);
-  if (state.view === 'modes' && state.modeView !== 'library') params.set('view', state.modeView);
+  if (state.view === 'modes' && state.modeView !== 'theme') params.set('view', state.modeView);
+  if (state.view === 'modes' && ModeLibrary.isLibrary() && ModeLibrary.isWideLayout()) params.set('layout', ModeLibrary.getLayout());
   if (state.gameplayFilter !== 'all') params.set('gameplay', state.gameplayFilter);
   if (state.filter === 'ltm') params.set('tag', 'ltm');
   if (state.gameFilter !== 'all') params.set('game', state.gameFilter);
@@ -242,6 +251,7 @@ function syncFilterRoute() { history.replaceState(null, '', workspaceHash()); }
 function updateCounts() {
   const counts = Object.fromEntries(Object.keys(kindLabels).map((kind) => [kind, state.entries.filter((entry) => entry.kind === kind).length]));
   $('#navModeCount').textContent = workspaceDataReady.has('modes') ? counts.modes : '—';
+  if ($('#navHeroCount')) $('#navHeroCount').textContent = workspaceDataReady.has('heroes') && typeof HeroesCatalog !== 'undefined' ? HeroesCatalog.count() : '—';
   $('#navGameCatalogCount').textContent = workspaceDataReady.has('games') ? GameCatalog.count() : '—';
   $('#navMapCount').textContent = mapArchive.entries.length || '—';
   $('#navItemCount').textContent = workspaceDataReady.has('items') ? itemArchive.entries.length : '—';
@@ -250,15 +260,21 @@ function updateCounts() {
   $('#navMechanicsCount').textContent = counts.mechanics || '—';
   $('#navCollectedCount').textContent = state.entries.filter((entry) => state.collected.has(entry.id)).length + (mapArchive.mapCollected?.size || 0);
   if (state.view === 'ugc') {
-    $('#librarySummary').textContent = UGCMonitor.hasEntry() ? '作品资料' : UGCMonitor.isCatalog() ? '正在读取目录收录数' : '4 个平台 · 热榜 100 / 历史榜 200';
+    $('#librarySummary').textContent = UGCMonitor.hasEntry() ? '作品资料' : UGCMonitor.isCatalog() ? '' : '4 个平台 · 热榜 100 / 历史榜 200';
+  } else if (state.view === 'heroes') {
+    $('#librarySummary').textContent = workspaceDataReady.has('heroes') && typeof HeroesCatalog !== 'undefined' ? HeroesCatalog.gameCount() + ' 款游戏 · ' + HeroesCatalog.count() + ' 名角色' : '';
+  } else if (state.view === 'missions') {
+    $('#librarySummary').textContent = workspaceDataReady.has('missions') ? BRMissions.countLabel() : '';
+  } else if (state.view === 'minecraft') {
+    $('#librarySummary').textContent = workspaceDataReady.has('minecraft') ? MinecraftClassics.count() + ' 种玩法' : '';
   } else if (state.view === 'games') {
-    $('#librarySummary').textContent = workspaceDataReady.has('games') ? '收录 ' + GameCatalog.count() + ' 款游戏' : '正在读取图鉴';
+    $('#librarySummary').textContent = workspaceDataReady.has('games') ? '收录 ' + GameCatalog.count() + ' 款游戏' : '';
   } else if (state.view === 'maps') {
     $('#librarySummary').textContent = new Set(mapArchive.entries.map((entry) => entry.game)).size + ' 款游戏 · ' + mapArchive.entries.length + ' 张地图';
   } else if (state.view === 'items') {
     $('#librarySummary').textContent = itemArchive.entries.length + ' 项对象 · ' + itemArchive.categories.length + ' 个分类';
   } else if (state.view === 'guns') {
-    $('#librarySummary').textContent = workspaceDataReady.has('guns') ? '收录 ' + GunCatalog.countLabel() : '正在读取枪械图鉴';
+    $('#librarySummary').textContent = workspaceDataReady.has('guns') ? '收录 ' + GunCatalog.countLabel() : '';
   } else if (state.view === 'skins') {
     $('#librarySummary').textContent = WeaponSkins.games.length + ' 款游戏 · ' + WeaponSkins.count().toLocaleString('zh-CN') + ' 款武器外观';
   } else if (state.view === 'collection') {
@@ -319,6 +335,9 @@ function renderLibrary() {
     ? '本地预览区 · 战地六 REDSEC 局内交互物。内容暂不进入公开站点，也不参与定期更新；用于先验证机制库的信息结构和浏览体验。'
     : '以下卡片提炼自已有模式案例，属于设计分析。打开详情可查看原案例与来源。';
   const visible = entries.slice(0, state.limit);
+  modeGrid.hidden = false;
+  const resultsFooter = $('#librarySection .results-footer');
+  if (resultsFooter) resultsFooter.hidden = false;
   modeGrid.classList.toggle('small-view', getCardSize() === 'small');
   modeGrid.classList.remove('list-view');
   modeGrid.setAttribute('aria-busy', 'false');
@@ -376,10 +395,13 @@ function renderWorkspace({ pending = workspaceRoutePending, entryOnly = false } 
   document.body.classList.toggle('items-view', state.view === 'items');
   document.body.classList.toggle('skins-view', state.view === 'skins');
   document.body.classList.toggle('ugc-view', state.view === 'ugc');
+  document.body.classList.toggle('minecraft-view', state.view === 'minecraft');
+  document.body.classList.toggle('heroes-view', state.view === 'heroes');
+  document.body.classList.toggle('missions-view', state.view === 'missions');
   document.body.classList.toggle('collection-view', state.view === 'collection');
   document.body.classList.toggle('home-view', state.view === 'home');
   updateCounts();
-  const meta = state.view === 'modes' ? (modeViewMeta[state.modeView] || modeViewMeta.library) : (viewMeta[state.view] || viewMeta.modes);
+  const meta = state.view === 'modes' ? (modeViewMeta[state.modeView] || modeViewMeta.theme) : (viewMeta[state.view] || viewMeta.modes);
   $('#currentViewLabel').textContent = meta[0];
   $('#pageTitle').innerHTML = escapeHtml(meta[1]);
   $('#pageDescription').textContent = meta[2];
@@ -391,9 +413,10 @@ function renderWorkspace({ pending = workspaceRoutePending, entryOnly = false } 
     link.classList.toggle('is-active', active);
     if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
-  const library = ['mechanics', 'levels', 'collection'].includes(state.view) || (state.view === 'modes' && state.modeView === 'library');
-  const showActivity = state.view === 'modes' && state.modeView === 'activity';
-  const showTimeline = state.view === 'modes' && state.modeView === 'timeline';
+  const modeCatalog = state.view === 'modes' && ['theme', 'updates'].includes(state.modeView);
+  const library = ['mechanics', 'levels', 'collection'].includes(state.view) || modeCatalog;
+  const showActivity = modeCatalog && ModeLibrary.getLayout() === 'activity';
+  const showTimeline = modeCatalog && ModeLibrary.getLayout() === 'timeline';
   if (!pending) document.querySelectorAll('[data-mode-view]').forEach((button) => {
     const active = state.view === 'modes' && button.dataset.modeView === state.modeView;
     button.setAttribute('aria-selected', String(active));
@@ -406,20 +429,30 @@ function renderWorkspace({ pending = workspaceRoutePending, entryOnly = false } 
   $('#timelineSection').hidden = pending || !showTimeline;
   $('#gamesSection').hidden = pending || state.view !== 'games';
   $('#mapsSection').hidden = pending || entryOnly || state.view !== 'maps';
-  $('#itemsSection').hidden = pending || entryOnly || state.view !== 'items';
+  $('#itemsSection').hidden = pending || state.view !== 'items';
+  if (state.view !== 'items' && typeof closeItemViewer === 'function') closeItemViewer();
   $('#gunsSection').hidden = pending || state.view !== 'guns';
   if (state.view !== 'guns') GunCatalog.closeViewer();
+  if (state.view !== 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.closeViewer();
   $('#skinsSection').hidden = pending || state.view !== 'skins';
   $('#ugcSection').hidden = pending || state.view !== 'ugc';
+  $('#minecraftSection').hidden = pending || state.view !== 'minecraft';
+  if ($('#heroesSection')) $('#heroesSection').hidden = pending || state.view !== 'heroes';
+  $('#missionsSection').hidden = pending || state.view !== 'missions';
   $('#exportItemsMarkdown').hidden = state.view !== 'items';
   $('#exportSkinsMarkdown').hidden = state.view !== 'skins';
   $('#searchInput').placeholder = ({
     games: '搜索游戏、英文名、玩法…', maps: '搜索地图名、游戏…',
     guns: '搜索枪名、配件、外观…', skins: '搜索外观、武器名…', ugc: '搜索作品、作者、岛屿代码…',
-    items: '搜索道具名称或作用…', collection: '搜索我的收藏…', home: '搜索玩法、游戏，按 Enter 查看结果'
+    minecraft: '搜索 MC 玩法或名称…',
+    heroes: '搜索角色名、简称或技能…',
+    missions: '搜索任务、地图或奖励…',
+    items: '搜索道具名称或作用…', collection: '搜索我的收藏…', home: '搜索玩法、地图、游戏…'
   })[state.view] || '搜索玩法、游戏…';
   $('#patchesSection').hidden = pending || !(state.view === 'modes' && state.modeView === 'patches');
-  $('.export-menu').hidden = ['home', 'games', 'guns', 'maps', 'ugc'].includes(state.view) || (state.view === 'modes' && state.modeView === 'patches');
+  $('.export-menu').hidden = ['home', 'heroes', 'games', 'guns', 'maps', 'ugc', 'minecraft', 'missions'].includes(state.view) || (state.view === 'modes' && state.modeView === 'patches');
+  $('#exportOptions').hidden = true;
+  $('#exportToggle').setAttribute('aria-expanded', 'false');
   $('#routeStatus').hidden = !pending;
   if (pending) { $('#sharedFilters').hidden = true; return; }
   if (library) renderLibrary();
@@ -430,15 +463,19 @@ function renderWorkspace({ pending = workspaceRoutePending, entryOnly = false } 
   if (state.view === 'games') GameCatalog.render();
   if (state.view === 'guns') GunCatalog.render();
   if (state.view === 'maps' && !entryOnly) renderMapArchive();
-  if (state.view === 'items' && !entryOnly) renderTacticalItems();
+  if (state.view === 'items') renderTacticalItems();
   if (state.view === 'skins') WeaponSkins.render();
-  if (['home', 'games', 'guns', 'maps', 'items', 'skins', 'ugc'].includes(state.view)) $('#sharedFilters').hidden = true;
+  if (state.view === 'minecraft') MinecraftClassics.render();
+  if (state.view === 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.render();
+  if (state.view === 'missions') BRMissions.render();
+  if (['home', 'heroes', 'games', 'guns', 'maps', 'items', 'skins', 'ugc', 'minecraft', 'missions'].includes(state.view)) $('#sharedFilters').hidden = true;
   else renderSharedFilters();
   if (state.view === 'ugc') UGCMonitor.render(state.query);
 }
 
 function resetFilters() {
   GameCatalog.reset();
+  if (typeof HeroesCatalog !== 'undefined') HeroesCatalog.reset();
   resetItemFilters();
   WeaponSkins.reset();
   state.patchId = ''; state.patchLane = 'all'; state.patchCategory = 'all'; state.query = ''; state.topic = 'all'; state.filter = 'all'; state.gameFilter = 'all'; state.gameplayFilter = 'all'; state.contentFilter = 'all'; state.updateCategory = 'all'; state.activityLimit = 24; state.limit = 12;
@@ -463,6 +500,12 @@ function applyRoute() {
   let [route, query] = location.hash.slice(1).split('?');
   route ||= 'home';
   const routeParams = new URLSearchParams(query);
+  if (route === 'items' && !routeParams.has('game') && ['喷射战士', '喷射战士系列', 'splatoon'].includes((routeParams.get('q') || '').trim().toLowerCase())) {
+    routeParams.delete('q');
+    routeParams.set('game', splatoonSeries);
+    query = routeParams.toString();
+    history.replaceState(null, '', '#items?' + query);
+  }
   const legacyItem = resolveTacticalItem(routeParams.get('entry'));
   const legacyTopic = route === 'modes' && routeParams.get('game') === 'Fortnite' &&
     routeParams.get('content') === 'core_update' && routeParams.get('q') === '战术道具';
@@ -475,16 +518,36 @@ function applyRoute() {
     query = routeParams.toString();
     history.replaceState(null, '', '#items' + (query ? '?' + query : ''));
   }
-  // Former discovery, activity and timeline links now share the mode library.
-  const legacyModeView = route === 'activity' ? 'activity' : route === 'timeline' ? 'timeline' : null;
-  const requestedRoute = route === 'explore' || legacyModeView ? 'modes' : route;
+  // Former discovery, activity and timeline links now share the mode library tabs & layouts.
+  const legacyLayout = route === 'activity' ? 'activity' : route === 'timeline' ? 'timeline' : null;
+  const requestedRoute = route === 'explore' || legacyLayout ? 'modes' : route;
   const view = Object.hasOwn(viewMeta, requestedRoute) ? requestedRoute : 'modes';
   const canonicalRoute = view;
-  const requestedModeView = legacyModeView || routeParams.get('view');
-  const modeView = view === 'modes' && ['activity', 'timeline', 'patches'].includes(requestedModeView) ? requestedModeView : 'library';
-  if (route !== canonicalRoute || (view === 'modes' && routeParams.get('view') !== (modeView === 'library' ? null : modeView))) {
+  const rawViewParam = routeParams.get('view');
+  const rawLayoutParam = routeParams.get('layout');
+  let modeView = 'theme';
+  if (view === 'modes') {
+    if (['theme', 'updates', 'patches'].includes(rawViewParam)) {
+      modeView = rawViewParam;
+    } else if (rawViewParam === 'activity' || legacyLayout === 'activity') {
+      modeView = 'updates';
+      ModeLibrary.setLayout('activity');
+    } else if (rawViewParam === 'timeline' || legacyLayout === 'timeline') {
+      modeView = 'theme';
+      ModeLibrary.setLayout('timeline');
+    } else if (routeParams.get('content') === 'core_update') {
+      modeView = 'updates';
+    }
+    if (['text', 'large', 'small', 'activity', 'timeline'].includes(rawLayoutParam)) {
+      ModeLibrary.setLayout(rawLayoutParam);
+    }
+  }
+  if (route !== canonicalRoute || (view === 'modes' && rawViewParam && !['theme', 'updates', 'patches'].includes(rawViewParam))) {
     const nextParams = new URLSearchParams(routeParams);
-    if (view === 'modes' && modeView !== 'library') nextParams.set('view', modeView); else nextParams.delete('view');
+    if (view === 'modes' && modeView !== 'theme') nextParams.set('view', modeView); else nextParams.delete('view');
+    if (view === 'modes' && ['theme', 'updates'].includes(modeView) && ['activity', 'timeline'].includes(ModeLibrary.getLayout())) {
+      nextParams.set('layout', ModeLibrary.getLayout());
+    }
     history.replaceState(null, '', '#' + canonicalRoute + (nextParams.size ? '?' + nextParams.toString() : ''));
   }
   const contentChanged = state.view !== view || state.modeView !== modeView || state.patchId !== (routeParams.get('patch') || '');
@@ -503,14 +566,18 @@ function applyRoute() {
     mapArchive.game = Object.hasOwn(mapGameLabels, routeParams.get('mapGame')) ? routeParams.get('mapGame') : 'all';
     mapArchive.format = Object.hasOwn(mapFormatLabels, routeParams.get('mapFormat')) ? routeParams.get('mapFormat') : 'all';
   }
-  state.updateCategory = state.contentFilter === 'core_update' && Object.hasOwn(coreUpdateCategories, routeParams.get('category')) ? routeParams.get('category') : 'all';
+  state.updateCategory = (state.contentFilter === 'core_update' || (view === 'modes' && modeView === 'updates')) && Object.hasOwn(coreUpdateCategories, routeParams.get('category')) ? routeParams.get('category') : 'all';
   state.query = routeParams.get('q') || '';
   state.topic = topicDefs.some((t) => t.id === routeParams.get('topic')) ? routeParams.get('topic') : 'all';
   $('#searchInput').value = state.query; $('#topicSelect').value = state.topic;
-  if (view === 'modes' && modeView === 'timeline' && !routeParams.has('game') && state.gameFilter === 'all') state.gameFilter = getGames()[0] || 'all';
+  if (view === 'modes' && ['theme', 'updates'].includes(modeView) && ModeLibrary.getLayout() === 'timeline' && !routeParams.has('game') && state.gameFilter === 'all') {
+    const tabEntries = state.modes.filter(entry => modeView === 'updates' ? isCoreUpdate(entry) : !isCoreUpdate(entry));
+    state.gameFilter = tabEntries[0]?.game || getGames()[0] || 'all';
+  }
   state.gameplayFilter = currentGameplayDefinitions().some((item) => item.id === routeParams.get('gameplay')) ? routeParams.get('gameplay') : 'all';
   state.patchId = routeParams.get('patch') || '';
-  state.patchLane = Object.hasOwn(ffPatchLanes, routeParams.get('lane')) ? routeParams.get('lane') : 'all';
+  const requestedLane = routeParams.get('lane');
+  state.patchLane = (Object.hasOwn(ffPatchLanes, requestedLane) || Object.hasOwn(apexPatchLanes, requestedLane)) ? requestedLane : 'all';
   state.patchCategory = Object.hasOwn(ffPatchCategories, routeParams.get('pcategory')) ? routeParams.get('pcategory') : 'all';
   state.filter = routeParams.get('tag') === 'ltm' && view === 'modes' ? 'ltm' : 'all';
   if (view === 'games') GameCatalog.readRoute(routeParams);
@@ -518,23 +585,30 @@ function applyRoute() {
   if (view === 'items') readItemRoute(routeParams);
   if (view === 'skins') WeaponSkins.readRoute(routeParams);
   if (view === 'ugc') UGCMonitor.readRoute(routeParams);
+  if (view === 'minecraft') MinecraftClassics.readRoute(routeParams);
+  if (view === 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.readRoute(routeParams);
+  if (view === 'missions') BRMissions.readRoute(routeParams);
   $('#typeSelect').value = state.filter;
   setNavOpen(false);
   const requestedId = routeParams.get('entry');
   const hasItem = view === 'items' && itemArchive.entries.some(entry => entry.id === requestedId);
   const hasMap = view === 'maps' && mapArchive.entries.some(entry => entry.id === requestedId);
-  const detail = requestedId && (view === 'games' ? GameCatalog.find(requestedId) :
+  const detail = requestedId && view !== 'items' && (view === 'games' ? GameCatalog.find(requestedId) :
+    view === 'minecraft' ? MinecraftClassics.find(requestedId) :
     state.entries.find(entry => entry.id === requestedId && (entry.kind === view || view === 'collection')));
-  renderWorkspace({ entryOnly: hasItem || hasMap });
+  renderWorkspace();
   if (['skins', 'collection'].includes(view)) WeaponSkins.ensure();
   if (contentChanged) window.scrollTo({ top: 0, behavior: 'instant' });
   if (view === 'guns') GunCatalog.focusRoute();
+  if (view === 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.focusRoute();
+  if (view === 'items' && typeof focusItemRoute === 'function') focusItemRoute();
+  if (view === 'missions') BRMissions.focusRoute(routeParams.get('mission'));
   if (detail) showDetail(detail.id);
   else if (detailDialog.open) closeDetail(false);
   if (view === 'items') prepareItemList();
   const mapId = view === 'maps' ? requestedId : view === 'collection' ? routeParams.get('map') : null;
   if (mapId) showMapDetail(mapId, routeParams.get('mapView'));
-  if ((view === 'games' && requestedId && !detail) || (view === 'items' && requestedId && !hasItem) ||
+  if ((['games', 'minecraft'].includes(view) && requestedId && !detail) || (view === 'items' && requestedId && !hasItem) ||
       (view === 'maps' && requestedId && !hasMap && !mapArchive.error)) showToast('没有找到该条目');
 }
 
@@ -554,58 +628,30 @@ function showWorkspaceDetailDialog(trigger = document.activeElement) {
 
 function renderGlobalRules(book) {
   if (!book) return '';
-  const link = (label, url) => {
-    const href = safeUrl(url);
-    return href ? '<a href="' + escapeHtml(href) + '" target="_blank" rel="noopener noreferrer">' +
-      escapeHtml(label) + '</a>' : escapeHtml(label);
-  };
-  const date = (value, url) => '<time datetime="' + escapeHtml(value) + '">' + link(value, url) + '</time>';
-  const rules = globalRuleRows(book);
-  const rows = rules.map(rule => {
-    const changes = rule.updates.map(update =>
-      '<li>' + date(update.date, update.url) + ' ' + escapeHtml(update.detail) + '</li>').join('');
-    return '<tr><th scope="row" class="rule-name">' + escapeHtml(rule.name) +
-      '<span lang="en">' + escapeHtml(rule.english) + '</span></th>' +
-      '<td class="rule-effect"><span class="rule-mobile-label" aria-hidden="true">全场效果</span>' + escapeHtml(rule.effect) + '</td>' +
-      '<td class="rule-release">' + (rule.released ? date(rule.released) : '') +
-      link(rule.version, rule.versionUrl) + (rule.announced ? '<small>' + date(rule.announced) + ' 预告</small>' : '') + '</td>' +
-      '<td class="rule-updates' + (changes ? '' : ' rule-updates-empty') + '">' + (changes
-        ? '<span class="rule-mobile-label" aria-hidden="true">后续更新</span><ul>' + changes + '</ul>'
-        : '—') + '</td></tr>';
-  }).join('');
+  const link = (label, url) => '<a href="' + escapeHtml(safeUrl(url)) +
+    '" target="_blank" rel="noopener noreferrer">' + escapeHtml(label) + '</a>';
+  const groups = book.groups.map(group =>
+    '<section class="global-rule-group"><header><h4>' + escapeHtml(group.title) + '</h4>' +
+    link('Epic 版本说明', group.sourceUrl) + '</header><dl>' + group.rules.map(rule =>
+      '<div><dt>' + escapeHtml(rule.name) + ' <span lang="en">' + escapeHtml(rule.english) +
+      '</span></dt><dd>' + escapeHtml(rule.effect) + '</dd></div>').join('') + '</dl></section>').join('');
+  const count = book.groups.reduce((total, group) => total + group.rules.length, 0);
   return '<section class="detail-section global-rules" aria-labelledby="globalRulesTitle">' +
-    '<h3 id="globalRulesTitle">玩家可修改的全局规则 <small>' + rules.length + ' 项</small></h3>' +
-    '<p class="rule-table-key">热修按美东日期记录。「—」表示暂无单项更新记录。</p>' +
-    '<table class="global-rule-table" aria-labelledby="globalRulesTitle"><thead><tr>' +
-    '<th scope="col">规则名称</th><th scope="col">全场效果</th><th scope="col">首次开放</th><th scope="col">后续更新</th>' +
-    '</tr></thead><tbody>' + rows + '</tbody></table>' +
-    '<h4>赛季备注与来源</h4><p>' + escapeHtml(book.intro) + '</p><p>' + escapeHtml(book.note) +
-    '</p><p>' + escapeHtml(book.evidenceNote) + '</p><ul class="global-rule-sources">' + book.sources.map(source =>
+    '<h3 id="globalRulesTitle">玩家可修改的全局规则（' + count + ' 项）</h3><p>' + escapeHtml(book.intro) +
+    '</p><p>' + escapeHtml(book.note) + '</p>' + groups + '<p>' + escapeHtml(book.evidenceNote) +
+    '</p><ul class="global-rule-sources">' + book.sources.map(source =>
       '<li>' + link(source.label, source.url) + '</li>').join('') + '</ul></section>';
-}
-
-function renderModeIntro(entry, derived, cover) {
-  const timing = entry.globalRules?.endDate && entry.launchDate
-    ? '赛季时间　' + entry.launchDate + ' 至 ' + entry.globalRules.endDate
-    : derived ? '提炼日期：' + entry.createdAt : getModeTimingLabel(entry) + '：' + (entry.launchLabel || entry.date || entry.year);
-  const heading = '<div class="detail-kicker">' + kindLabels[entry.kind] + ' / ' + escapeHtml(entry.game) + '</div>' +
-    '<h2 id="detailTitle">' + escapeHtml(entry.modeName) + '</h2>' +
-    '<div class="detail-meta"><span>' + escapeHtml(timing) + '</span>' +
-    (entry.globalRules ? '' : '<span>' + (derived ? (entry.sourceModeIds?.length ? '基于库内案例 · 分析提炼' : '本地预览 · 尚未关联模式卡') : '保留来源与时间备注') + '</span>') + '</div>' +
-    '<div class="detail-taxonomy"><span>' + (derived ? '关联玩法' : '核心玩法') + '</span>' +
-    entryGameplayDefinitions(entry).map((d) => '<span class="gameplay-chip">' + escapeHtml(d.label) + '</span>').join('') +
-    (isLtmMode(entry) ? '<span class="ltm-chip">LTM · 限时模式</span>' : '') + '</div>' +
-    '<p class="detail-summary">' + escapeHtml(entry.oneLineRule) + '</p><div class="tag-row">' + entry.type.map((tag) => '<span class="tag">' + escapeHtml(tag) + '</span>').join('') + '</div>';
-  return entry.globalRules ? '<div class="rulebook-overview">' + cover + heading + '</div>' : heading;
 }
 
 function showDetail(id, trigger) {
   const gameDetail = state.view === 'games';
-  const entry = gameDetail ? GameCatalog.find(id) : state.entries.find((item) => item.id === id);
+  const minecraftDetail = state.view === 'minecraft';
+  const heroDetail = state.view === 'heroes' && typeof HeroesCatalog !== 'undefined';
+  const entry = heroDetail ? HeroesCatalog.find(id) : minecraftDetail ? MinecraftClassics.find(id) : gameDetail ? GameCatalog.find(id) : state.entries.find((item) => item.id === id);
   if (!entry) return;
   if (entry.kind === 'modes') recordModeView(entry.id);
   detailId = id;
-  setEntryTitle(gameDetail ? entry.name : entry.modeName);
+  setEntryTitle(gameDetail || minecraftDetail || heroDetail ? entry.name : entry.modeName);
   const closeLabel = state.view === 'items' ? '返回道具清单' : '关闭详情';
   $('#detailClose').setAttribute('aria-label', closeLabel);
   $('#detailClose').title = closeLabel;
@@ -614,13 +660,20 @@ function showDetail(id, trigger) {
     ? state.entries.filter((item) => item.sourceModeIds?.includes(id))
     : sourceIds.map((sourceId) => state.entries.find((item) => item.id === sourceId)).filter(Boolean);
   const imageUrl = safeUrl(entry.imageUrl);
-  const cover = imageUrl ? '<img class="detail-cover" src="' + escapeHtml(imageUrl) + '" alt="' + escapeHtml(entry.imageSource || '原案例配图') + '">' : '';
   const derived = entry.kind !== 'modes';
   if (typeof ItemDemos !== 'undefined') ItemDemos.stop(detailDialog);
+  if (typeof HeroesCatalog !== 'undefined') HeroesCatalog.stop(detailDialog);
   WeaponSkins.stop(detailDialog);
-  $('#detailContent').innerHTML = gameDetail ? GameCatalog.detail(entry) :
+  $('#detailContent').innerHTML = heroDetail ? HeroesCatalog.detail(entry) : minecraftDetail ? MinecraftClassics.detail(entry) : gameDetail ? GameCatalog.detail(entry) :
     isWeaponSkin(entry) ? WeaponSkins.detail(entry) : isTacticalItem(entry) ? tacticalItemDetail(entry) : isCoreUpdate(entry) ? coreUpdateDetail(entry) :
-    (entry.globalRules ? '' : cover) + '<div class="detail-inner">' + renderModeIntro(entry, derived, cover) +
+    (imageUrl ? '<img class="detail-cover" src="' + escapeHtml(imageUrl) + '" alt="' + escapeHtml(entry.imageSource || '原案例配图') + '">' : '') +
+    '<div class="detail-inner"><div class="detail-kicker">' + kindLabels[entry.kind] + ' / ' + escapeHtml(entry.game) + '</div>' +
+    '<h2 id="detailTitle">' + escapeHtml(entry.modeName) + '</h2>' +
+    '<div class="detail-meta"><span>' + (derived ? '提炼日期：' + entry.createdAt : getModeTimingLabel(entry) + '：' + (entry.launchLabel || entry.date || entry.year)) + '</span><span>' + (derived ? (entry.sourceModeIds?.length ? '基于库内案例 · 分析提炼' : '本地预览 · 尚未关联模式卡') : '保留来源与时间备注') + '</span></div>' +
+    '<div class="detail-taxonomy"><span>' + (derived ? '关联玩法' : '核心玩法') + '</span>' +
+    entryGameplayDefinitions(entry).map((d) => '<span class="gameplay-chip">' + escapeHtml(d.label) + '</span>').join('') +
+    (isLtmMode(entry) ? '<span class="ltm-chip">LTM · 限时模式</span>' : '') + '</div>' +
+    '<p class="detail-summary">' + escapeHtml(entry.oneLineRule) + '</p><div class="tag-row">' + entry.type.map((tag) => '<span class="tag">' + escapeHtml(tag) + '</span>').join('') + '</div>' +
     renderGlobalRules(entry.globalRules) +
     '<div class="detail-insight"><h3>设计观察</h3><p>' + escapeHtml(entry.designObservation) + '</p><small>' + (derived ? '分析提炼，不代表官方结论' : escapeHtml(getAiCommentator(entry))) + '</small></div>' +
     '<div class="detail-section"><h3>' + (derived ? (entry.sourceModeIds?.length ? '原案例的机制依据' : '交互流程') : '机制变化') + '</h3><p>' + escapeHtml(entry.mechanicChange) + '</p></div>' +
@@ -654,6 +707,7 @@ function openDetail(id, trigger) {
 
 function closeDetail(updateUrl = true) {
   if (typeof ItemDemos !== 'undefined') ItemDemos.stop(detailDialog);
+  if (typeof HeroesCatalog !== 'undefined') HeroesCatalog.stop(detailDialog);
   WeaponSkins.stop(detailDialog);
   if (state.view === 'games') GameCatalog.clearDetail();
   detailDialog.close(); detailId = null;
@@ -701,7 +755,7 @@ function bindWorkspaceEvents() {
     if (share) { copyEntryLink(share.dataset.shareName, share.dataset.shareHash); return; }
     const target = event.target.closest(
       '[data-action], [data-game], [data-gameplay], [data-mode-view], [data-reset-filters], [data-timeline-group], [data-load-activity], ' +
-      'button:is([data-mode-theme], [data-mode-layout], [data-mode-kind], [data-mode-update-group], [data-mode-group-back], [data-mode-recent-index])'
+      'button:is([data-mode-theme], [data-mode-layout], [data-mode-kind], [data-mode-update-group], [data-mode-group-back], [data-mode-recent-index], [data-mode-recent-toggle])'
     ) || ModeLibrary.clickTarget(event);
     if (!target) return;
     if (ModeLibrary.handleClick(target)) return;
@@ -719,7 +773,14 @@ function bindWorkspaceEvents() {
     }
     if (target.dataset.modeView) {
       state.modeView = target.dataset.modeView;
+      state.filter = 'all';
+      state.contentFilter = 'all';
+      state.updateCategory = 'all';
       state.limit = 12;
+      if (['theme', 'updates'].includes(state.modeView) && ModeLibrary.getLayout() === 'timeline' && state.gameFilter === 'all') {
+        const tabEntries = state.modes.filter(entry => state.modeView === 'updates' ? isCoreUpdate(entry) : !isCoreUpdate(entry));
+        state.gameFilter = tabEntries[0]?.game || getGames()[0] || 'all';
+      }
       syncFilterRoute();
       renderWorkspace();
       target.focus({ preventScroll: true });
@@ -741,8 +802,9 @@ function bindWorkspaceEvents() {
     if (['open-mode', 'open-item', 'open-skin'].includes(target.dataset.action)) openDetail(entry.id, target);
     if (target.dataset.action === 'collect') {
       const restoreId = entry.id;
-      const fromDetail = detailDialog.open;
+      const fromDetail = detailDialog.open || target.hasAttribute('data-item-inline-collect');
       toggleCollect(entry.id);
+      if (typeof syncItemInlineCollect === 'function') syncItemInlineCollect(entry.id);
       if (!fromDetail) {
         const button = [...document.querySelectorAll('#modeGrid [data-action="collect"], #itemGrid [data-action="collect"], #skinGrid [data-action="collect"]')].find((item) => item.dataset.id === restoreId);
         button?.focus({ preventScroll: true });
@@ -758,8 +820,10 @@ function bindWorkspaceEvents() {
     if (event.isComposing || state.view === 'home') return;
     if ($('#searchInput').value !== event.target.value) $('#searchInput').value = event.target.value;
     if (state.view === 'guns') GunCatalog.clearEntry();
+    if (state.view === 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.clearEntry();
+    if (state.view === 'items' && typeof clearItemEntry === 'function') clearItemEntry();
     state.query = event.target.value; state.limit = 12; itemArchive.limit = 24; WeaponSkins.archive.limit = 24; syncFilterRoute();
-    if (!['modes', 'mechanics', 'levels', 'collection', 'games', 'guns', 'maps', 'items', 'skins', 'ugc'].includes(state.view)) {
+    if (!['modes', 'heroes', 'mechanics', 'levels', 'collection', 'games', 'guns', 'maps', 'items', 'skins', 'ugc', 'minecraft', 'missions'].includes(state.view)) {
       state.view = 'modes'; state.gameFilter = 'all';
       history.replaceState(null, '', '#modes');
     }
@@ -932,7 +996,9 @@ function loadSteamPlayerHistory() {
 
 function ensureItems() {
   return loadWorkspaceData('items', async () => {
-    loadTacticalCatalogue(await workspaceJSON('data/tactical-items.json', '主题道具资料', false));
+    const [base, weapons] = await Promise.all([workspaceJSON('data/tactical-items.json', '主题道具资料', false),
+      gameCatalogSnapshot('data/splatoon-weapons.json', '喷射战士武器图鉴')]);
+    loadTacticalCatalogue(SplatoonWeapons.merge(base, weapons));
     state.entries.push(...itemArchive.entries);
   });
 }
@@ -1079,15 +1145,25 @@ async function loadHomeGameUpdates() {
   const list = $('#homeGameUpdates');
   if (!list.hidden) return;
   const status = $('#homeGameUpdatesStatus');
-  status.textContent = '正在读取近期玩法…';
+  if (status) { status.textContent = ''; status.hidden = true; }
   try {
     const modes = await loadModeRecords('low');
     loadHomeFeatured(modes);
-    const recent = modes.filter(mode => {
+    const candidates = modes.filter(mode => {
       if ((mode.publicationStatus && mode.publicationStatus !== 'ready') || mode.launchDateStatus === 'unverified') return false;
       const date = mode.launchDateStatus === 'scheduled' ? mode.scheduledLaunchDate : mode.launchDate;
       return /^\d{4}-\d{2}-\d{2}$/.test(date || '');
-    }).sort((a, b) => getDateSortValue(b) - getDateSortValue(a)).slice(0, 4);
+    }).sort((a, b) => getDateSortValue(b) - getDateSortValue(a));
+    // Prefer distinct preview images so consecutive feed cards look rich and scannable
+    const recent = [];
+    const seenImgs = new Set();
+    for (const mode of candidates) {
+      const img = safeUrl(mode.imageUrl || mode.imageOriginalUrl);
+      if (img && seenImgs.has(img)) continue;
+      if (img) seenImgs.add(img);
+      recent.push(mode);
+      if (recent.length >= 4) break;
+    }
     list.innerHTML = recent.map(mode => {
       const date = getModeDateValue(mode);
       const schedule = mode.launchDateStatus === 'scheduled';
@@ -1095,15 +1171,21 @@ async function loadHomeGameUpdates() {
       const timing = upcoming ? '预定开放' : schedule ? '开放待核实' : '上线';
       const dateLabel = (schedule && !upcoming ? '原定 ' : '') + date.replaceAll('-', '.');
       const href = '#modes?entry=' + encodeURIComponent(mode.id);
-      return `<li class="home-game-update">
-        <a href="${href}">${escapeHtml(mode.game)} · ${escapeHtml(mode.modeName)}</a>
-        <span class="home-update-timing"><time datetime="${date}">${dateLabel}</time> ${timing}</span>
-      </li>`;
+      const thumb = safeUrl(mode.imageUrl || mode.imageOriginalUrl);
+      const summary = String(mode.oneLineRule || mode.mechanicChange || '').replace(/\s+/g, ' ').trim();
+      return `<li><a class="home-feed-card" href="${href}">
+        ${thumb ? `<div class="home-feed-thumb"><img src="${escapeHtml(thumb)}" alt="${escapeHtml(mode.modeName)}" loading="lazy" decoding="async"></div>` : ''}
+        <div class="home-feed-body">
+          <div class="home-feed-meta"><span class="home-feed-tag">${escapeHtml(mode.game)}</span><time datetime="${date}">${dateLabel} ${timing}</time></div>
+          <h4>${escapeHtml(mode.modeName)}</h4>
+          ${summary ? `<p>${escapeHtml(summary)}</p>` : ''}
+        </div>
+      </a></li>`;
     }).join('');
-    status.textContent = recent.length ? '' : '暂无可展示的近期玩法。';
-    list.hidden = false;
+    if (status) status.hidden = true;
+    list.hidden = !recent.length;
   } catch {
-    status.textContent = '近期玩法暂时无法读取。';
+    if (status) status.hidden = true;
   }
 }
 
@@ -1142,9 +1224,9 @@ async function loadItemDetailVersions(entry) {
   host.innerHTML = tacticalItemVersionDetail(entry);
   try {
     await ensureCoreUpdates();
-    if (host.isConnected && detailDialog.open) host.innerHTML = tacticalItemVersionDetail(entry);
+    if (host.isConnected && (detailDialog.open || itemArchive.activeId === entry.id)) host.innerHTML = tacticalItemVersionDetail(entry);
   } catch {
-    if (!host.isConnected || !detailDialog.open) return;
+    if (!host.isConnected || (!detailDialog.open && itemArchive.activeId !== entry.id)) return;
     host.innerHTML = '<p class="item-detail-note" role="status">历史版本详录暂时无法读取。</p><button type="button" class="button">重试</button>';
     host.querySelector('button').addEventListener('click', () => loadItemDetailVersions(entry));
   }
@@ -1160,15 +1242,17 @@ async function copyDetailMarkdown(entry) {
 
 function ensureModes() {
   return loadWorkspaceData('modes', async () => {
-    const [modes, patches] = await Promise.all([
+    const [modes, patches, apexPatches] = await Promise.all([
       loadModeRecords(),
       workspaceJSON('data/free-fire-patches.json', '版本详录'),
+      workspaceJSON('data/apex-patches.json', 'Apex 版本详录').catch(() => []),
       ensureItems(), ensureCoreUpdates()
     ]);
     state.modes = modes.map(mode => ({ ...mode, kind: 'modes', type: Array.isArray(mode.type) ? mode.type : [], tags: Array.isArray(mode.tags) ? mode.tags : [] }));
     state.modes.push(...modeCoreUpdates());
     state.entries.unshift(...state.modes);
     state.ffPatches = patches.filter(patch => patch.publicationStatus === 'ready');
+    state.apexPatches = (Array.isArray(apexPatches) ? apexPatches : []).filter(patch => patch.publicationStatus === 'ready');
   });
 }
 
@@ -1199,8 +1283,10 @@ async function readRoute() {
   const requestedView = oldItemRoute ? 'items' : route || 'home';
   const view = Object.hasOwn(viewMeta, requestedView) && (requestedView !== 'mechanics' || localMechanicsPreview) ? requestedView : 'modes';
   if (route === 'mechanics' && !localMechanicsPreview) history.replaceState(null, '', '#modes');
-  const requestedModeView = ['activity', 'timeline'].includes(route) ? route : params.get('view');
-  const modeView = view === 'modes' && ['activity', 'timeline', 'patches'].includes(requestedModeView) ? requestedModeView : 'library';
+  const requestedModeView = params.get('view');
+  const modeView = view === 'modes' && ['theme', 'updates', 'patches'].includes(requestedModeView)
+    ? requestedModeView
+    : (view === 'modes' && (route === 'activity' || requestedModeView === 'activity' || params.get('content') === 'core_update') ? 'updates' : 'theme');
   setEntryTitle();
   closeOpenMap(false);
   if (detailDialog.open && (!id || id !== detailId)) closeDetail(false);
@@ -1240,6 +1326,15 @@ async function readRoute() {
       GunCatalog.setData(catalogues);
     });
     if (view === 'items') await ensureItems();
+    if (view === 'missions') await loadWorkspaceData('missions', async () => {
+      BRMissions.setData(await workspaceJSON('data/br-missions.json', 'BR 局内任务', false));
+    });
+    if (view === 'minecraft') await loadWorkspaceData('minecraft', async () => {
+      MinecraftClassics.setData(await workspaceJSON('data/minecraft-classics.json', 'MC 经典玩法'));
+    });
+    if (view === 'heroes' && typeof HeroesCatalog !== 'undefined') await loadWorkspaceData('heroes', async () => {
+      HeroesCatalog.setData(await workspaceJSON('data/heroes.json', '角色资料', false));
+    });
     if (view === 'modes') await ensureModes();
     if (view === 'mechanics') await ensureMechanics();
     if (view === 'maps') await loadMapArchive();
@@ -1265,6 +1360,9 @@ function initWorkspace() {
   bindWorkspaceEvents();
   CatalogueNavigation.bind();
   ModeLibrary.bind();
+  BRMissions.bind();
+  MinecraftClassics.bind();
+  if (typeof HeroesCatalog !== 'undefined') HeroesCatalog.bind();
   GameCatalog.bind();
   GunCatalog.bind();
   bindFFPatchEvents();

@@ -206,7 +206,7 @@ html:has(.workspace.archive-view) { scrollbar-gutter: stable; }
 }
 .home-recent-grid, .home-info-grid { display: grid; gap: 12px; }
 .home-shortcuts {
-  --shortcut-columns: 7;
+  --shortcut-columns: 8;
   --shortcut-gap: 12px;
   display: flex;
   flex-wrap: wrap;
@@ -553,25 +553,25 @@ html:has(.workspace.archive-view) { scrollbar-gutter: stable; }
 
 @supports (grid-template-rows: subgrid) {
   /* Share the image, label, title, copy, tags, and action tracks across a row of cards. */
-  .archive-view :is(#mapArchiveGrid, #itemGrid, #skinGrid) > article {
+  .archive-view :is(#mapArchiveGrid, #skinGrid) > article {
     display: grid; grid-row: span 7; grid-template-rows: subgrid; row-gap: 0;
   }
   .archive-view #skinGrid > article,
-  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #itemGrid) > article { grid-row: span 6; }
+  .archive-view[data-card-size="small"] #mapArchiveGrid > article { grid-row: span 6; }
   .archive-view[data-card-size="small"] #skinGrid > article { grid-row: span 5; }
-  .archive-view :is(#mapArchiveGrid, #itemGrid, #skinGrid) > article > :is(.map-card-info, .item-card-body, .weapon-card-body) {
+  .archive-view :is(#mapArchiveGrid, #skinGrid) > article > :is(.map-card-info, .weapon-card-body) {
     display: grid; grid-row: 2 / -1; grid-template-rows: subgrid;
   }
-  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #itemGrid, #skinGrid) > article > button { grid-column: 1; grid-row: 1 / -1; }
-  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #itemGrid, #skinGrid) > article > :is(.map-card-info, .item-card-body, .weapon-card-body) {
+  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #skinGrid) > article > button { grid-column: 1; grid-row: 1 / -1; }
+  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #skinGrid) > article > :is(.map-card-info, .weapon-card-body) {
     grid-column: 2; grid-row: 1 / -1;
   }
-  .archive-view :is(.map-card-info, .item-card-body, .weapon-card-body) > :is(.map-card-game, .item-card-top, .weapon-card-eyebrow) { grid-row: 1; }
-  .archive-view :is(.map-card-info, .item-card-body, .weapon-card-body) > h3 { grid-row: 2; }
-  .archive-view :is(.map-card-variant, .item-english, .weapon-card-english) { grid-row: 3; }
-  .archive-view :is(.map-card-description, .item-mechanic, .weapon-card-tags) { grid-row: 4; }
-  .archive-view :is(.map-card-facts, .item-card-tags) { grid-row: 5; }
-  .archive-view :is(.map-card-actions, .item-card-footer, .weapon-card-bottom) { grid-row: -2 / -1; margin-top: 0; }
+  .archive-view :is(.map-card-info, .weapon-card-body) > :is(.map-card-game, .weapon-card-eyebrow) { grid-row: 1; }
+  .archive-view :is(.map-card-info, .weapon-card-body) > h3 { grid-row: 2; }
+  .archive-view :is(.map-card-variant, .weapon-card-english) { grid-row: 3; }
+  .archive-view :is(.map-card-description, .weapon-card-tags) { grid-row: 4; }
+  .archive-view .map-card-facts { grid-row: 5; }
+  .archive-view :is(.map-card-actions, .weapon-card-bottom) { grid-row: -2 / -1; margin-top: 0; }
   .archive-view #skinGrid .weapon-card-tags { margin-top: 0; }
 }
 

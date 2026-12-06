@@ -16,6 +16,29 @@ const GameCatalog = (() => {
     loot: '刷装备', campaign: '剧情战役', adventure: '射击冒险',
     horror: '生存恐怖', vehicles: '载具射击', roguelite: '肉鸽闯关'
   };
+  const gameplayGroups = [
+    { id: 'all', label: '全部玩法', types: [] },
+    { id: 'competitive', label: '竞技对抗', types: ['team', 'tactical'] },
+    { id: 'hero', label: '英雄射击', types: ['hero'] },
+    { id: 'battle-royale', label: '大逃杀', types: ['battle-royale'] },
+    { id: 'extraction', label: '搜打撤', types: ['extraction'] },
+    { id: 'battlefield', label: '大战场', types: ['battlefield', 'vehicles'] },
+    { id: 'coop-pve', label: '合作 PvE', types: ['coop', 'loot', 'roguelite', 'survival'] },
+    { id: 'campaign', label: '剧情冒险', types: ['campaign', 'adventure', 'horror'] }
+  ];
+  const gameplayGroupMap = new Map(gameplayGroups.map(group => [group.id, group]));
+  function resolveGameplayGroup(id) {
+    if (!id || id === 'all') return 'all';
+    if (gameplayGroupMap.has(id)) return id;
+    const match = gameplayGroups.find(group => group.types.includes(id));
+    return match ? match.id : 'all';
+  }
+  function matchesGameplayGroup(game, groupId) {
+    if (!groupId || groupId === 'all') return true;
+    const group = gameplayGroupMap.get(groupId);
+    if (!group) return true;
+    return game.gameplayTypes.some(type => group.types.includes(type));
+  }
   const number = new Intl.NumberFormat('zh-CN');
   const dateTime = new Intl.DateTimeFormat('zh-CN', {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false
@@ -78,7 +101,7 @@ const GameCatalog = (() => {
     seriesForGame = new Map(Object.entries(series).flatMap(([id, group]) => group.games.map(game => [game, id])));
     renderedHash = '';
     renderedChart = '';
-    $('#gameCatalogDate').textContent = '平台核查于 ' + data.checkedAt;
+    $('#gameCatalogDate').textContent = '';
   }
 
   function familyFor(id) {
@@ -89,7 +112,7 @@ const GameCatalog = (() => {
     const requestedPlatform = params.get('platform');
     const requestedGameplay = params.get('gameplay');
     platform = Object.hasOwn(platforms, requestedPlatform) || Object.hasOwn(families, requestedPlatform) ? requestedPlatform : 'all';
-    gameplayType = Object.hasOwn(gameplay, requestedGameplay) ? requestedGameplay : 'all';
+    gameplayType = resolveGameplayGroup(requestedGameplay);
     const requestedChart = params.get('chart');
     const next = Object.hasOwn(steamCharts, requestedChart) ? requestedChart : 'players';
     const nextScope = params.get('scope') === 'shooters' ? 'shooters' : 'all';
@@ -229,7 +252,7 @@ const GameCatalog = (() => {
         '按图鉴已核实的 Steam 发行日期排序 · ' + rows.length + ' 款' :
         [scope, sampleCoverage, readTime].filter(Boolean).join(' · ');
     }
-    $('#steamChartMeta').textContent = meta + ' · Steam 累计评测（全部语言）';
+    $('#steamChartMeta').textContent = meta;
     $('#steamChartSource').innerHTML = top ? external('Steam Charts', top.source) :
       catalogReleases ? '' : external('Steam 原榜', board?.source);
     const source = $('#steamChartRows');
@@ -634,37 +657,31 @@ const GameCatalog = (() => {
     if (renderedHash === listHash) return;
     const platformIds = families[platform]?.platforms || [platform];
     const words = state.query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
-    const matches = games.filter(game => {
+    const matchesSearchAndPlatform = game => {
       if (platform !== 'all' && !game.platforms.some(id => platformIds.includes(id))) return false;
-      if (gameplayType !== 'all' && !game.gameplayTypes.includes(gameplayType)) return false;
       if (!words.length) return true;
       const searchable = [game.name, game.originalName, game.gameplay, game.setting, game.editionNote, game.story,
         series[seriesForGame.get(game.id)]?.name, ...game.platforms.map(id => platforms[id]),
         ...game.gameplayTypes.map(id => gameplay[id])].join(' ').toLocaleLowerCase();
       return words.every(word => searchable.includes(word));
-    });
-    const familyId = familyFor(platform) || 'all';
-    $('#gameCatalogPlatforms').querySelectorAll('button').forEach(button => {
-      const active = button.dataset.catalogPlatform === familyId;
-      button.setAttribute('aria-pressed', String(active));
-      if (button.hasAttribute('aria-controls')) button.setAttribute('aria-expanded', String(active));
-    });
-    const subfamily = families[familyId];
-    const showSubplatforms = subfamily?.platforms.length > 1;
-    const subplatforms = $('#gameCatalogSubplatforms');
-    if (subplatforms.dataset.family !== familyId) {
-      subplatforms.innerHTML = showSubplatforms ? [familyId, ...subfamily.platforms].map(id => {
-        const label = id === familyId ? '全部 ' + subfamily.name : platforms[id];
-        return '<button type="button" class="gameplay-filter" data-catalog-platform="' + id + '">' + escapeHtml(label) + '</button>';
-      }).join('') : '';
-      subplatforms.dataset.family = familyId;
+    };
+    const scopedByPlatform = games.filter(matchesSearchAndPlatform);
+    const matches = scopedByPlatform.filter(game => matchesGameplayGroup(game, gameplayType));
+
+    const gameplayHost = $('#gameCatalogGameplay');
+    if (gameplayHost) {
+      gameplayHost.innerHTML = gameplayGroups.map(group => {
+        const count = group.id === 'all'
+          ? scopedByPlatform.length
+          : scopedByPlatform.filter(game => matchesGameplayGroup(game, group.id)).length;
+        return '<button type="button" class="gameplay-filter" data-catalog-gameplay="' + escapeHtml(group.id) +
+          '" aria-pressed="' + (gameplayType === group.id) + '"><span>' + escapeHtml(group.label) +
+          '</span><small>' + count + '</small></button>';
+      }).join('');
     }
-    $('#gameCatalogSubplatformRow').hidden = !showSubplatforms;
-    subplatforms.querySelectorAll('button').forEach(button => {
-      button.setAttribute('aria-pressed', String(button.dataset.catalogPlatform === platform));
-    });
-    $('#gameCatalogGameplay').value = gameplayType;
-    $('#gameCatalogCount').textContent = '显示 ' + matches.length + ' / ' + games.length + ' 款';
+    const platformSelect = $('#gameCatalogPlatform');
+    if (platformSelect) platformSelect.value = platform;
+    $('#gameCatalogCount').textContent = matches.length + ' / ' + games.length + ' 款';
     $('#gameCatalogSort').value = sort;
     $('#gameCatalogDirection').value = direction;
     $('#gameCatalogDirection').hidden = sort === 'recommended';
@@ -706,37 +723,42 @@ const GameCatalog = (() => {
         openDetail(button.dataset.gameCatalogEntry);
       }
     });
-    const platformGroup = $('#gameCatalogPlatforms');
-    platformGroup.innerHTML = Object.entries({all:{name:'全部平台',platforms:[]}, ...families}).map(([id, family]) =>
-      '<button type="button" class="gameplay-filter" data-catalog-platform="' + id + '" aria-pressed="' + (id === 'all') + '"' +
-      (family.platforms.length > 1 ? ' aria-controls="gameCatalogSubplatformRow" aria-expanded="false"' : '') +
-      '>' + escapeHtml(family.name) + '</button>').join('');
-    const gameplayGroup = $('#gameCatalogGameplay');
-    gameplayGroup.innerHTML = Object.entries({all: '全部玩法', ...gameplay}).map(([id, label]) =>
-      '<option value="' + escapeHtml(id) + '">' + escapeHtml(label) + '</option>').join('');
+    const gameplayHost = $('#gameCatalogGameplay');
+    const platformSelect = $('#gameCatalogPlatform');
+    if (platformSelect) {
+      const familyOptions = Object.entries(families).map(([fid, family]) => {
+        if (family.platforms.length <= 1) {
+          return '<option value="' + escapeHtml(fid) + '">' + escapeHtml(family.name) + '</option>';
+        }
+        return '<optgroup label="' + escapeHtml(family.name) + '">' +
+          '<option value="' + escapeHtml(fid) + '">全部 ' + escapeHtml(family.name) + '</option>' +
+          family.platforms.map(pid =>
+            '<option value="' + escapeHtml(pid) + '">' + escapeHtml(platforms[pid]) + '</option>'
+          ).join('') +
+          '</optgroup>';
+      }).join('');
+      platformSelect.innerHTML = '<option value="all">全部平台</option>' + familyOptions;
+    }
 
     function applyFilters() {
       syncFilterRoute();
       render();
     }
 
-    function selectPlatform(event) {
-      const button = event.target.closest('[data-catalog-platform]');
+    gameplayHost?.addEventListener('click', event => {
+      const button = event.target.closest('[data-catalog-gameplay]');
       if (!button) return;
-      platform = button.dataset.catalogPlatform;
+      gameplayType = button.dataset.catalogGameplay;
       applyFilters();
-    }
-
-    platformGroup.addEventListener('click',selectPlatform);
-    $('#gameCatalogSubplatforms').addEventListener('click',selectPlatform);
-    gameplayGroup.addEventListener('change', event => {
-      gameplayType = event.target.value;
+    });
+    platformSelect?.addEventListener('change', event => {
+      platform = event.target.value;
       applyFilters();
     });
     $('#gameCatalogReset').addEventListener('click', () => {
       resetFilters();
       applyFilters();
-      gameplayGroup.focus({ preventScroll: true });
+      platformSelect?.focus({ preventScroll: true });
     });
     $('#gameCatalogSort').addEventListener('change', event => {
       sort = event.target.value;

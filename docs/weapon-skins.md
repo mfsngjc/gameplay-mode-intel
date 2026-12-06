@@ -6,6 +6,30 @@
 
 2026-11-16 从穿越火线手游官方稿件补入 14 款，另从 CFHD 社区资源和官方原稿补入 1,531 款外观。八款游戏共 11,859 款可浏览外观。CFHD 目录中的 220 款炫彩均可随母皮肤展示。
 
+## 2026-12-07 核查
+
+核查区间为 11 月 16 日至 12 月 7 日。以本轮开始时工作区内的快照为基线，按稳定 ID 比较。已有条目的变化包括图片、视频地址和复核信息，单纯刷新采集时间不计。八款游戏共新增 143 条、更新已有条目 611 条，可浏览 **12,002** 条。各游戏的核查来源和待补项见[覆盖记录](../data/weapon-skins/sync-coverage.json)。
+
+| 游戏 | 新增 ID | 已有条目变动 | 当前可浏览 |
+| --- | ---: | ---: | ---: |
+| 无畏契约 | 5 | 585 | 1,401 |
+| CS2 | 120 | 23 | 2,145 |
+| Apex Legends | 1 | 0 | 2,724 |
+| 使命召唤手游 | 1 | 0 | 3,886 |
+| 穿越火线手游 | 5 | 0 | 271 |
+| CFHD | 0 | 3 | 1,552 |
+| 三角洲行动 | 7 | 0 | 16 |
+| 使命召唤端游 | 4 | 0 | 7 |
+
+- **无畏契约**收录紫阙金琅系列 4 款枪皮和紫金苦无。13.11 客户端目录更新了 585 款既有外观的视频地址。RGX 战刀二级原片与上版的文件哈希相同，沿用此前的抽帧记录。[Riot 更新目录](https://playvalorant.com/en-us/news/game-updates/) · [Valorant-API](https://valorant-api.com/v1/version)
+- **CS2** 的 120 个新增 ID 对应 20 种刀型各 6 个涂装编号。它们与旧记录同刀型、同名，但涂装编号不同；实际发行日待核。另有 23 项更新了配图地址。[CSGO-API 中文目录](https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/zh-CN/skins.json)
+- **Apex Legends**补录哥斯拉活动的专注轻机枪 Dev-0.0。EA 正文提供单件图，11 月 25 日资源索引确认英文名。现有待图项仍为 347 个。冬日特快公告日期为 12 月 3 日，活动自 12 月 8 日起。[EA 哥斯拉活动](https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event) · [Dev-0.0 资源条目](https://apex.source.gs/cosmetics/weapon-skins/dev-0-0/) · [冬日特快](https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event)
+- **使命召唤手游**新增 Signal 50 · Exobotanica，使用官方宣传片封面并关联原片。DR-H · Command Console 的活动正文配图只显示联动标识，单件图待补。第 11 赛季将于太平洋时间 12 月 9 日开放。[七周年公告](https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary) · [官方宣传片](https://www.youtube.com/watch?v=FeLKfO_6p84) · [第 11 赛季公告](https://www.callofduty.com/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland)
+- **穿越火线手游**从周年福利日历补入 M4A1-雷神-新生、81式-雷神、MK5-红魔、COP 357-小白龙和返场的王者之尊。详情注明各自在合照中的位置。GLOCK-雷神-新生和万钧在日历中只标了 12 月。[周年福利日历](https://www.taptap.cn/moment/870013664575358128) · [上线活动说明](https://www.taptap.cn/moment/876252397679151391)
+- **CFHD**为 AK-47 火线精英、VECTOR 黑曜和 MK12 黑曜换用官方活动图，沿用已有 ID。重新核对 18 个缺图 ID，14 项仍指向原型图，3 项仍共图，EVO3A1 神翼使徒仍返回 404。暖冬聚宝盆的 FAMAS 饼干人、汤姆逊冲锋枪圣诞雪人和 MG3 饼干人分别要累计登录 10、16、20 天，到 12 月 7 日尚未达到领取天数。[CFHD 官方稿件](https://news.17173.com/content/12022026/223208100.shtml) · [数据中心](https://www.crossfirehd.com/weapons.html)
+- **三角洲行动**补入 Garena 服 Night Beacon 和 Turbo Punk 各三款，以及《合金装备 Δ》联动 SR-3M。两张系列图按枪在图中的位置标注。S12K 和 MCX LT 的公告主图以干员为主，DFI 联动 AKM 的英文公告另有日期误植，均保留为候选。[11 月 20 日公告](https://deltaforce.garena.com/en/news/announcement/7Q5Y6K) · [11 月 26 日公告](https://deltaforce.garena.com/en/news/announcement/JKATJ5) · [12 月 3 日公告](https://deltaforce.garena.com/en/news/announcement/8QP3VB)
+- **使命召唤端游**按动视商店的单件物品编号及原图收录 Dark Drifter、Deep Dweller、Sleighmaker 和 Coal Justice。两款活动通行证蓝图 Fire Warning 和 Blixem 已有文字依据，外观卡仍待对应的单件图。[False Light](https://www.callofduty.com/en/store/bundles/7778) · [Mrs. Klaus](https://www.callofduty.com/en/store/bundles/7787) · [季中公告](https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement)
+
 ## 11 月 3 日可浏览资料基线
 
 | 游戏 | 目录 | 枪械 | 刀与近战 | 含视频 | 含动图 |
@@ -78,7 +102,7 @@ MP4 提供原生控制、半速、重播和循环。B 站 / YouTube 点击后才
 
 `python scripts/build_public_site.py` 以明确白名单打包八款游戏的 ready 目录、索引、前端模块和实际引用的配图。公开目录 gzip 压缩，清除本地历史快照和待补炫彩；原始采集缓存、执行日志及其他本地研究不进入构建。浏览器按索引选择 `.json.gz` 并解压，本地开发可直接读取普通 JSON。
 
-发布沿用本项目 GitHub Pages 工作流。独立发布工作区以远程最新版本为基线，只合入武器外观功能；原工作区其他未发布的模式、地图和 UGC 研究继续保留。容量检查限 1 GB；大封面可引用已有明确官方 CDN，本地原图和 FF 全部正文档案保留。
+GitHub Pages 工作流上传普通构建产物，自托管新站使用独立构建目录。独立发布工作区以远程最新版本为基线，只合入武器外观功能；原工作区其他未发布的模式、地图和 UGC 研究继续保留。构建报告实际容量。大封面可引用已核实的官方 CDN，本地保留原图和 FF 全部正文档案。
 
 ## 更新与验证
 

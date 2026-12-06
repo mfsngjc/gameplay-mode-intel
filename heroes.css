@@ -1,0 +1,1130 @@
+/* Minimalist visual Hero Roster & Unified Tactical Skill Showcase (#heroes). */
+.workspace.archive-view.heroes-view {
+  --wiki-banner: url("assets/maps/official-galleries/bf6-area-51-2026-11-01.jpg");
+}
+
+.editorial-paper.heroes-view .page-intro {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+}
+
+.heroes-view #pageDescription:empty {
+  display: none;
+}
+
+/* ==================== INLINE TOP DETAIL DRAWER TRANSITION ==================== */
+.hero-detail-drawer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  margin-bottom: 0;
+  transition:
+    grid-template-rows 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 260ms ease,
+    margin-bottom 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-detail-drawer[hidden] {
+  display: none;
+}
+
+.hero-detail-drawer.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-bottom: 24px;
+}
+
+.hero-detail-drawer-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.hero-detail-drawer .hero-skill-page {
+  transform: translateY(-14px) scale(0.992);
+  transform-origin: top center;
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-detail-drawer.is-open .hero-skill-page {
+  transform: translateY(0) scale(1);
+}
+
+@keyframes heroDetailSwap {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-skill-page.is-switching > .hero-dossier-banner,
+.hero-skill-page.is-switching > .hero-abilities-stage,
+.hero-skill-page.is-switching > .hero-blueprint-section {
+  animation: heroDetailSwap 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-detail-drawer,
+  .hero-detail-drawer .hero-skill-page {
+    transition: none;
+  }
+  .hero-skill-page.is-switching > .hero-dossier-banner,
+  .hero-skill-page.is-switching > .hero-abilities-stage,
+  .hero-skill-page.is-switching > .hero-blueprint-section {
+    animation: none;
+  }
+}
+
+.mode-view-hero-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  margin-inline-start: auto;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.mode-view-hero-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.editorial-paper .mode-view-hero-link {
+  display: none;
+}
+
+.heroes-catalog {
+  container-type: inline-size;
+  color: var(--ink);
+}
+
+/* ==================== CLEAN VISUAL ROSTER LIST VIEW ==================== */
+.heroes-filter-panel {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.heroes-filter-panel .catalogue-filter-row {
+  margin: 0;
+  padding: 6px 10px;
+}
+
+.heroes-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+
+.heroes-status-bar {
+  display: none !important;
+}
+
+.hero-game-section {
+  margin-top: 24px;
+}
+
+.hero-game-section:first-child {
+  margin-top: 0;
+}
+
+.hero-game-header {
+  min-height: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 0 0 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-game-header h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero-game-header h2 small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Compact mode ("小图"): crisp 4-column avatar + name + role chip (zero paragraph clutter) */
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 216px), 1fr));
+  gap: 8px;
+}
+
+/* Large mode ("大图"): 6-column visual portrait roster cards */
+.heroes-view[data-card-size="large"] .hero-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: 12px;
+}
+
+.hero-card {
+  min-width: 0;
+}
+
+.hero-card-link {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  align-items: center;
+  gap: 11px;
+  height: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 140ms ease, transform 140ms ease;
+}
+
+.hero-card-link:is(:hover, :focus-visible) {
+  border-color: var(--accent);
+}
+
+.hero-card-link:is(:hover, :focus-visible) .hero-card-name {
+  color: var(--accent);
+}
+
+.hero-card-link.is-active {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.hero-card-link.is-active .hero-card-name {
+  color: var(--accent);
+}
+
+.heroes-view[data-card-size="large"] .hero-card-link {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+}
+
+.hero-portrait-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: linear-gradient(155deg, #1f312d, #141c1a);
+  border: 1px solid var(--line);
+}
+
+.heroes-view[data-card-size="large"] .hero-portrait-frame {
+  aspect-ratio: 4 / 4.3;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 12%;
+  transition: transform 200ms ease;
+}
+
+.heroes-view[data-card-size="large"] .hero-card-link:hover .hero-portrait-frame img {
+  transform: scale(1.03);
+}
+
+.hero-portrait-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 6px;
+  color: #d7e6e1;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.hero-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  width: 100%;
+}
+
+.heroes-view[data-card-size="large"] .hero-card-body {
+  padding: 8px 10px 9px;
+}
+
+.hero-card-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+}
+
+.hero-card-name {
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-role-badge {
+  flex: none;
+  padding: 1px 5px;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.hero-card-en {
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.heroes-empty {
+  padding: 36px 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-align: center;
+  color: var(--muted);
+}
+
+.heroes-empty h3 {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 16px;
+}
+
+/* ==================== UNIFIED TACTICAL BLUEPRINT SKILL PAGE ==================== */
+.hero-skill-page {
+  --bp-bg: #ece8e1;
+  --bp-surface: #f4f1eb;
+  --bp-ink: #0f1923;
+  --bp-copy: #666b70;
+  --bp-muted: #8b8f92;
+  --bp-line: rgba(15, 25, 35, 0.13);
+  --bp-box-idle: rgba(15, 25, 35, 0.20);
+  --bp-box-hover: rgba(15, 25, 35, 0.56);
+  --bp-offset: #8c9c95;
+  --bp-left-rail: clamp(18px, 2.8vw, 34px);
+  --bp-right-axis: 72.5%;
+
+  position: relative;
+  background: var(--bp-bg);
+  border: 1px solid var(--bp-line);
+  color: var(--bp-ink);
+  overflow: hidden;
+}
+
+.workspace[data-mode-theme="night"] .hero-skill-page {
+  --bp-bg: #151817;
+  --bp-surface: #1c201f;
+  --bp-ink: #ece8e1;
+  --bp-copy: #aeb4b2;
+  --bp-muted: #7a817f;
+  --bp-line: rgba(236, 232, 225, 0.11);
+  --bp-box-idle: rgba(236, 232, 225, 0.22);
+  --bp-box-hover: rgba(236, 232, 225, 0.58);
+  --bp-offset: #384f48;
+}
+
+.hero-skill-page::before,
+.hero-skill-page::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--bp-line);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-skill-page::before {
+  left: var(--bp-left-rail);
+}
+
+.hero-skill-page::after {
+  left: var(--bp-right-axis);
+}
+
+/* Slim Top Utility Bar */
+.hero-page-topbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 11px clamp(20px, 3.2vw, 44px) 11px calc(var(--bp-left-rail) + 22px);
+  border-bottom: 1px solid var(--bp-line);
+  font-size: 13px;
+}
+
+.hero-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--bp-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-back-link:hover {
+  color: var(--accent);
+}
+
+.hero-topbar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-sibling-link,
+.hero-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  padding: 3px 9px;
+  border: 1px solid var(--bp-box-idle);
+  background: var(--bp-bg);
+  color: var(--bp-ink);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.hero-sibling-link:hover,
+.hero-action-btn:hover {
+  border-color: var(--bp-ink);
+  background: var(--bp-surface);
+}
+
+/* Minimalist Hero Identity Header (Portrait + Role + Name Only — No Wall of Bio Text) */
+.hero-dossier-banner {
+  min-height: 0;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 16px clamp(20px, 3.5vw, 52px) 16px calc(var(--bp-left-rail) + clamp(18px, 2.5vw, 36px));
+  border-bottom: 1px solid var(--bp-line);
+}
+
+.hero-dossier-portrait {
+  position: relative;
+  width: 72px;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(155deg, #21322e, #121917);
+  border: 1px solid var(--bp-box-idle);
+}
+
+.hero-dossier-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 12%;
+}
+
+.hero-dossier-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 4px;
+  color: var(--bp-muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.hero-dossier-role-tag {
+  padding: 1px 7px;
+  border: 1px solid var(--bp-ink);
+  color: var(--bp-ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.hero-dossier-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+
+.hero-dossier-title-row h2 {
+  margin: 0;
+  color: var(--bp-ink);
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 850;
+  line-height: 1.2;
+}
+
+.hero-dossier-callsign {
+  color: var(--bp-muted);
+  font-size: clamp(13px, 1.3vw, 16px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-dossier-trait {
+  margin: 5px 0 0;
+  color: var(--bp-copy);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+/* ==================== CORE 专属技能 SHOWCASE ==================== */
+.hero-abilities-stage {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(290px, 41%) minmax(0, 59%);
+  align-items: start;
+  column-gap: clamp(24px, 3.5vw, 48px);
+  padding: clamp(38px, 4.6vw, 60px) clamp(24px, 4.5vw, 64px) clamp(50px, 5.4vw, 74px) calc(var(--bp-left-rail) + clamp(18px, 2.5vw, 36px));
+}
+
+.hero-abilities-stage.is-wide-stage {
+  grid-template-columns: minmax(250px, 34%) minmax(0, 66%);
+}
+
+.hero-bp-mark {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-bp-dots-quad {
+  top: 24px;
+  left: calc(var(--bp-right-axis) - 62px);
+  width: 11px;
+  height: 9px;
+  background-image: radial-gradient(circle, var(--bp-muted) 1.1px, transparent 1.2px);
+  background-size: 7px 6px;
+}
+
+.hero-bp-dots-pair {
+  top: 24px;
+  left: calc(var(--bp-right-axis) + 128px);
+  width: 3px;
+  height: 9px;
+  background-image: radial-gradient(circle, var(--bp-muted) 1.1px, transparent 1.2px);
+  background-size: 3px 6px;
+}
+
+.hero-bp-dash-right {
+  top: 56%;
+  right: clamp(12px, 2vw, 28px);
+  width: 8px;
+  height: 2px;
+  background: var(--bp-muted);
+}
+
+.hero-bp-dash-bottom {
+  bottom: 16px;
+  left: var(--bp-right-axis);
+  transform: translateX(-4px);
+  width: 8px;
+  height: 2px;
+  background: var(--bp-muted);
+}
+
+.hero-fiducial-box {
+  position: absolute;
+  top: calc(clamp(38px, 4.6vw, 60px) - 28px);
+  left: var(--bp-right-axis);
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--bp-box-idle);
+  border-bottom: 0;
+  background: var(--bp-bg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-fiducial-box svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: var(--bp-ink);
+}
+
+.hero-skill-info-col {
+  position: relative;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.hero-stage-heading {
+  margin: 0 0 clamp(28px, 3.4vw, 40px);
+  color: var(--bp-ink);
+  font-size: clamp(26px, 2.5vw, 33px);
+  font-weight: 850;
+  line-height: 1.2;
+}
+
+.hero-skill-indented {
+  padding-inline-start: clamp(22px, 3.8vw, 54px);
+}
+
+.hero-skill-tabs-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-skill-tabs-track::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: calc(-1 * (clamp(18px, 2.5vw, 36px) + clamp(22px, 3.8vw, 54px)));
+  width: 140vw;
+  height: 1px;
+  background: var(--bp-line);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-skill-tabs {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero-skill-tabs[data-many="true"] {
+  gap: 9px;
+}
+
+.hero-skill-tab {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  padding: 11px;
+  border: 1px solid var(--bp-box-idle);
+  border-radius: 0;
+  background: var(--bp-bg);
+  color: var(--bp-ink);
+  cursor: pointer;
+  transition: border-color 140ms ease;
+}
+
+.hero-skill-tabs[data-many="true"] .hero-skill-tab {
+  width: 50px;
+  height: 50px;
+  padding: 9px;
+}
+
+.hero-skill-tab img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(0) opacity(0.35);
+  transition: filter 140ms ease;
+}
+
+.workspace[data-mode-theme="night"] .hero-skill-tab img {
+  filter: brightness(0) invert(1) opacity(0.36);
+}
+
+.hero-skill-tab svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: var(--bp-ink);
+  opacity: 0.36;
+  transition: opacity 140ms ease;
+}
+
+.hero-skill-tab:hover {
+  border-color: var(--bp-box-hover);
+}
+
+.hero-skill-tab:hover img {
+  filter: brightness(0) opacity(0.68);
+}
+
+.workspace[data-mode-theme="night"] .hero-skill-tab:hover img {
+  filter: brightness(0) invert(1) opacity(0.70);
+}
+
+.hero-skill-tab:hover svg {
+  opacity: 0.68;
+}
+
+.hero-skill-tab[aria-selected="true"] {
+  border-color: var(--bp-ink);
+  box-shadow: inset 0 0 0 0.5px var(--bp-ink);
+}
+
+.hero-skill-tab[aria-selected="true"] img {
+  filter: brightness(0) opacity(0.94);
+}
+
+.workspace[data-mode-theme="night"] .hero-skill-tab[aria-selected="true"] img {
+  filter: brightness(0) invert(1) opacity(0.96);
+}
+
+.hero-skill-tab[aria-selected="true"] svg {
+  opacity: 0.94;
+}
+
+.hero-active-skill-copy {
+  margin-top: clamp(26px, 3vw, 36px);
+}
+
+.hero-active-skill-title {
+  margin: 0;
+  color: var(--bp-ink);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.hero-active-skill-desc {
+  position: relative;
+  margin: 13px 0 0 13px;
+  max-width: 35ch;
+  color: var(--bp-copy);
+  font-size: 14px;
+  line-height: 1.78;
+}
+
+.hero-active-skill-desc::before {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: 0.68em;
+  width: 4px;
+  height: 4px;
+  background: var(--bp-muted);
+}
+
+/* Right Column: 16:9 Tactical Video Stage + Sage Offset Bar */
+.hero-skill-media-col {
+  position: relative;
+  min-width: 0;
+  z-index: 2;
+}
+
+.hero-skill-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #101514;
+  box-shadow: 0 12px 32px rgba(15, 25, 35, 0.10);
+}
+
+.hero-skill-video-frame::after {
+  content: "";
+  position: absolute;
+  left: 26px;
+  right: 0;
+  bottom: -16px;
+  height: 16px;
+  background: var(--bp-offset);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero-stage-viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101514;
+}
+
+.hero-video-status {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: #f4f6f6;
+}
+
+.hero-stage-viewport video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+  background: #101514;
+}
+
+.hero-custom-player {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #0e1312;
+}
+
+.hero-custom-player video {
+  cursor: pointer;
+}
+
+.hero-player-hud {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 18px 14px 9px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0.36) 65%, transparent 100%);
+  color: #f4f6f6;
+  user-select: none;
+}
+
+.hero-player-progress {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  margin-bottom: 9px;
+  background: rgba(255, 255, 255, 0.32);
+  cursor: pointer;
+}
+
+.hero-player-progress:hover {
+  height: 5px;
+  margin-bottom: 8px;
+}
+
+.hero-player-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #ffffff;
+  pointer-events: none;
+}
+
+.hero-player-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-player-left,
+.hero-player-right {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.hero-hud-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  border: 0;
+  background: transparent;
+  color: #f4f6f6;
+  cursor: pointer;
+  opacity: 0.90;
+}
+
+.hero-hud-btn:hover {
+  opacity: 1;
+}
+
+.hero-hud-btn svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.hero-hud-pill {
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.68);
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.28);
+  color: #f4f6f6;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.hero-hud-pill:hover {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.hero-hud-pill-static {
+  cursor: default;
+}
+
+.hero-hud-time {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 11.5px;
+}
+
+/* ==================== COMPACT LOWER SECTIONS ==================== */
+.hero-blueprint-section {
+  position: relative;
+  z-index: 2;
+  padding: 22px clamp(24px, 4.5vw, 64px) 28px calc(var(--bp-left-rail) + clamp(18px, 2.5vw, 36px));
+  border-top: 1px solid var(--bp-line);
+}
+
+.hero-blueprint-section h3 {
+  margin: 0 0 14px;
+  color: var(--bp-ink);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.hero-perks-disclosure summary {
+  cursor: pointer;
+  color: var(--bp-muted);
+  font-size: 13px;
+  font-weight: 650;
+  user-select: none;
+}
+
+.hero-perks-disclosure summary:hover {
+  color: var(--bp-ink);
+}
+
+.hero-perks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.hero-perk-card {
+  padding: 10px 12px;
+  border: 1px solid var(--bp-box-idle);
+  background: var(--bp-surface);
+}
+
+.hero-perk-tier {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--bp-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.hero-perk-card strong {
+  display: block;
+  color: var(--bp-ink);
+  font-size: 13.5px;
+}
+
+.hero-perk-card p {
+  margin: 4px 0 0;
+  color: var(--bp-copy);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.hero-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.hero-video-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--bp-box-idle);
+  background: var(--bp-surface);
+}
+
+.hero-video-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #121817;
+}
+
+.hero-video-stage iframe,
+.hero-video-stage video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #121817;
+}
+
+.hero-video-poster {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: linear-gradient(145deg, #1b2a27, #111716);
+  color: #eef6f3;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.hero-video-poster img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.86;
+}
+
+.hero-video-play {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  background: rgba(15, 23, 21, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #f4faf8;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.hero-video-play svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.hero-video-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+}
+
+.hero-video-title {
+  color: var(--bp-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-video-meta a {
+  flex: none;
+  color: var(--bp-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero-video-meta a:hover {
+  color: var(--bp-ink);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@container (max-width: 900px) {
+  .hero-abilities-stage {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 28px;
+  }
+  .hero-skill-indented {
+    padding-inline-start: 0;
+  }
+  .hero-skill-tabs-track::before {
+    left: calc(-1 * clamp(18px, 2.5vw, 36px));
+  }
+  .hero-active-skill-desc {
+    max-width: 56ch;
+  }
+  .hero-fiducial-box {
+    display: none;
+  }
+}
+
+@container (max-width: 640px) {
+  .heroes-toolbar-right {
+    margin-inline-start: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-skill-page {
+    --bp-left-rail: 12px;
+  }
+  .hero-skill-page::after,
+  .hero-bp-mark {
+    display: none;
+  }
+  .hero-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .heroes-view[data-card-size="large"] .hero-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .hero-dossier-banner {
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px 16px 14px 22px;
+  }
+  .hero-dossier-portrait {
+    width: 58px;
+  }
+  .hero-abilities-stage,
+  .hero-blueprint-section {
+    padding-inline: 22px 16px;
+  }
+  .hero-skill-tab,
+  .hero-skill-tabs[data-many="true"] .hero-skill-tab {
+    width: 46px;
+    height: 46px;
+    padding: 8px;
+  }
+  .hero-skill-video-frame::after {
+    left: 16px;
+    bottom: -10px;
+    height: 10px;
+  }
+}

@@ -414,16 +414,56 @@ def catalog_steam_boards(folder):
                     rows=items, captured=catalog['lastSuccessfulAt'])
 
 
-def enrich_cs2_intros(folder, boards, translations):
-    supplemental = read_json(folder / 'cs2-source-board-intros.json', {}).get('entries', {})
-    catalog = read_json(folder / 'catalog-cache/cs2.json', {}).get('entries', {})
+def enrich_translations(folder, platform, boards, translations):
+    """Use verified work identities, including Roblox's separate place and universe IDs."""
+    catalog = read_json(folder / f'catalog-cache/{platform}.json', {}).get('entries', {})
+    supplemental = read_json(folder / 'source-board-chinese.json', {}).get('platforms', {}).get(platform, {})
+    texts = {}
+    for key, entry in catalog.items():
+        if entry.get('translationStatus') != 'reviewed':
+            continue
+        value = (entry.get('titleZh'), entry.get('introZh'))
+        if platform == 'roblox':
+            if entry.get('identityStatus') != 'verified' or not entry.get('canonicalId'):
+                continue
+            texts['universe:' + entry['canonicalId']] = value
+            for place in [entry.get('placeId'), *(entry.get('sourceIds') or [])]:
+                if place:
+                    texts['place:' + place] = value
+        else:
+            texts[key] = value
+    if platform == 'cs2':
+        for identifier, intro in read_json(folder / 'cs2-source-board-intros.json', {}).get('entries', {}).items():
+            key = 'cs2:' + identifier
+            texts[key] = (texts.get(key, (None, None))[0], intro)
+    reviews = [(key, item) for key, item in translations.items() if key.startswith(platform + ':')]
+    for key, entry in sorted(reviews, key=lambda pair: pair[1].get('reviewedAt', '')):
+        if platform == 'roblox':
+            keys = ['universe:' + entry['canonicalId']]
+            for url in entry.get('sources', []):
+                place = re.match(r'https://(?:www\.)?roblox\.com/games/(\d+)(?:[/?#]|$)', url)
+                if place:
+                    keys.append('place:' + place[1])
+        else:
+            keys = [key]
+        for identifier in keys:
+            old_title, old_intro = texts.get(identifier, (None, None))
+            texts[identifier] = (entry.get('title') or old_title, entry.get('intro') or old_intro)
     for board in boards:
+        namespace = platform
+        if platform == 'roblox':
+            namespace = 'place' if board['id'].startswith('rolimons-') else 'universe'
         for record in board['rows']:
-            key = 'cs2:' + record['id']
-            intro = translations.get(key, {}).get('intro') or supplemental.get(record['id'])
-            catalog_entry = catalog.get(key, {})
-            if not intro and catalog_entry.get('translationStatus') == 'reviewed':
-                intro = catalog_entry.get('introZh')
+            title, intro = texts.get(namespace + ':' + record['id'], (None, None))
+            note = supplemental.get(namespace + ':' + record['id'], {})
+            if record.get('title') in note.get('originalTitles', []):
+                if not title or not re.search(r'[\u3400-\u9fff]', title):
+                    title = note['titleZh']
+                if note.get('introZh') and (not intro or intro.startswith('资料不足')):
+                    intro = note['introZh']
+                    record['zhSourceUrl'] = note['sourceUrl']
+            if title:
+                record['titleZh'] = title
             if intro:
                 record['introZh'] = intro
 
@@ -435,8 +475,7 @@ def enrich(folder, platform, boards):
     known_categories = read_json(folder / 'board-categories.json', {}).get('platforms', {}).get(platform, {})
     labels = known_categories.get('labels', CATEGORIES[platform])
     id_categories = known_categories.get('entries', {})
-    if platform == 'cs2':
-        enrich_cs2_intros(folder, boards, translations)
+    enrich_translations(folder, platform, boards, translations)
     for item in boards:
         if item['source'] == 'StatRoblox':
             item['columns'] = [column for column in item['columns'] if column['id'] != 'revenue']
@@ -452,9 +491,6 @@ def enrich(folder, platform, boards):
             if not primary or (platform == 'cs2' and primary == 'unclassified'):
                 primary = classify(platform, {**record, 'categories': record['tags']}, source)
             record['category'] = labels.get(primary) or '待分类'
-            zh = translations.get(key)
-            if zh:
-                record['titleZh'] = zh['title']
     return boards
 
 

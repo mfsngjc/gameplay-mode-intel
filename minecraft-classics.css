@@ -1,0 +1,115 @@
+.workspace.archive-view.minecraft-view {
+  --wiki-banner: url("assets/minecraft-classics/skywars.webp");
+}
+
+.mc-classics {
+  container-type: inline-size;
+  color: var(--ink);
+}
+.mc-classics .catalogue-filter-row { margin: 0; }
+.mc-classics .card-size-switch { margin-inline-start: auto; }
+#ugcMinecraftClassics { color: var(--accent); font-size: 13px; }
+.mc-group { margin-top: 30px; }
+.mc-group > h2, .mc-empty h2 {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-size: 19px;
+  line-height: 1.4;
+}
+.mc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.mc-featured .mc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mc-card { min-width: 0; }
+.mc-card-link {
+  display: grid;
+  grid-template-columns: clamp(92px, 10cqw, 135px) minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+  height: 100%;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+}
+.mc-card-link:is(:hover, :focus-visible) { border-color: var(--accent); }
+.mc-card-link:is(:hover, :focus-visible) h3 { color: var(--accent); }
+.mc-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--mode-cover);
+}
+.mc-card h3 { margin: 0; color: var(--ink); font-size: 17px; line-height: 1.4; }
+.mc-card-copy { min-width: 0; }
+.mc-original { color: var(--muted); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.mc-card p { margin: 7px 0 0; color: var(--mode-copy); font-size: 14px; line-height: 1.65; }
+.mc-featured .mc-card-link { display: flex; flex-direction: column; gap: 0; padding: 0; }
+.mc-featured .mc-card-image { aspect-ratio: 16 / 9; }
+.mc-featured .mc-card-copy { padding: 14px 16px 17px; }
+.mc-featured h3 { font-size: clamp(18px, 2.2cqw, 23px); }
+.mc-opening {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+}
+.mc-empty { padding: 40px 16px; text-align: center; }
+.mc-detail .mc-original { margin: 3px 0 0; font-size: 15px; }
+.mc-detail .detail-section ul { margin: 0; padding-left: 1.25em; }
+.mc-detail .detail-section li { color: var(--mode-copy); font-size: 14px; line-height: 1.8; }
+.mc-detail .detail-section li + li { margin-top: 6px; }
+.mc-detail a { color: var(--accent); text-underline-offset: 3px; }
+.mc-history { margin: 0; padding: 0; list-style: none; }
+.mc-history li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; }
+.mc-history time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.mc-sources { display: flex; flex-wrap: wrap; gap: 7px 16px; font-size: 14px; }
+.mc-figure { margin: 0 0 22px; }
+.mc-figure img { display: block; width: 100%; height: auto; max-height: 350px; object-fit: contain; background: var(--mode-cover); }
+.mc-figure figcaption { margin-top: 7px; color: var(--muted); font-size: 12px; }
+.mc-recording p { margin: 0 0 10px; }
+.mc-recording iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #121212; }
+.mc-recording .mc-credit { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+
+.minecraft-view[data-card-size="small"] .mc-group:not(.mc-featured) .mc-card-image { aspect-ratio: auto; }
+.minecraft-view[data-card-size="small"] .mc-featured .mc-card-image { max-height: 148px; object-position: center 65%; }
+.minecraft-view[data-card-size="large"] .mc-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+}
+.minecraft-view[data-card-size="large"] .mc-card-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+.minecraft-view[data-card-size="large"] .mc-card-image { aspect-ratio: 16 / 9; }
+.minecraft-view[data-card-size="large"] .mc-card-copy { padding: 14px 16px 17px; }
+
+@container (max-width: 700px) {
+  .mc-grid { grid-template-columns: minmax(0, 1fr); }
+  .mc-featured .mc-grid { gap: 8px; }
+  .mc-featured .mc-card-copy { padding: 10px; }
+}
+@container (max-width: 560px) {
+  .mc-classics .card-size-switch { margin-inline-start: 0; }
+  .mc-group { margin-top: 22px; }
+  .mc-featured .mc-grid { grid-template-columns: minmax(0, 1fr); }
+  .mc-card-link, .mc-featured .mc-card-link {
+    display: grid;
+    grid-template-columns: minmax(75px, 27%) minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+    padding: 12px;
+  }
+  .mc-featured .mc-card-image { aspect-ratio: 1; }
+  .mc-featured .mc-card-copy { padding: 0; }
+  .mc-opening { margin-bottom: 3px; }
+}
+@media (max-width: 480px) {
+  .mc-history li { grid-template-columns: 1fr; gap: 0; }
+}

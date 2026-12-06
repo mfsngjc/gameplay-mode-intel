@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "bed-wars",
+    "publicationStatus": "ready",
+    "name": "起床战争",
+    "originalName": "Bed Wars",
+    "category": "team",
+    "scope": "Hypixel · Java 版",
+    "opening": "基地里有一张床",
+    "summary": "床在，阵亡的队友就能回来。想让对手彻底出局，得先打进对方基地，把床拆掉。",
+    "rules": [
+      "队伍从各自的岛出发。铁、金、钻石和绿宝石可以拿到商店，换成搭桥用的方块、装备或队伍升级。",
+      "玩家可以用方块包住床。床被拆后，存活的队员还能继续战斗，下次阵亡才会出局。淘汰其余队伍的一方获胜。"
+    ],
+    "history": [
+      {
+        "date": "2012-12-05",
+        "text": "Xisuma 发布对战地图《Rush》。玩家已经可以用物资换方块，架桥突入敌方基地，拆床后淘汰对手。",
+        "url": "https://www.planetminecraft.com/project/rush-pvp-bed-wars/"
+      },
+      {
+        "date": "2017-01-19",
+        "text": "Hypixel 原型大厅开放测试，首批玩法里已有 Bed Wars。",
+        "url": "https://hypixel.net/threads/the-prototype-lobby-ptl-is-now-live-help-us-playtest-cool-new-stuff.958732/"
+      },
+      {
+        "date": "2017-06-29",
+        "text": "Hypixel 发布 1.0 正式版，起床战争有了独立大厅。",
+        "url": "https://hypixel.net/threads/bed-wars-v1-0-is-live-play-the-full-release-now.1193624/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 游戏规则",
+        "url": "https://hypixel.net/play/"
+      }
+    ],
+    "keywords": [
+      "床战",
+      "床战争",
+      "Bedwars",
+      "护床",
+      "拆床",
+      "重生"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/bed-wars.webp",
+      "label": "Hypixel 1.0 发布公告封面",
+      "sourceUrl": "https://hypixel.net/threads/bed-wars-v1-0-is-live-play-the-full-release-now.1193624/",
+      "originalUrl": "https://staticassets.hypixel.net/news/5954114b2449d.BedwarsBanner2.png"
+    },
+    "recording": {
+      "url": "https://www.bilibili.com/video/BV13Pjp6oELF/",
+      "author": "竹丿弔",
+      "caption": "Hypixel 床战对局。留意床被拆后，守方下一次阵亡会发生什么。"
+    }
+  },
+  {
+    "id": "skywars",
+    "publicationStatus": "ready",
+    "name": "空岛战争",
+    "originalName": "SkyWars",
+    "category": "survival",
+    "scope": "Hypixel · Java 版",
+    "opening": "每队出生在一座浮岛",
+    "summary": "每人或每队从一座浮岛开箱起步。搭桥去邻岛或中岛争物资，把对手击落虚空也能取胜。",
+    "rules": [
+      "岛与岛之间隔着虚空。留在出生岛可以先整理装备，提早架桥则有机会抢到中岛的箱子。",
+      "普通对局里每人只有一条命。最后留在场上的玩家或队伍获胜，桥面和岛边都是容易被击落的位置。"
+    ],
+    "history": [
+      {
+        "date": "2015-06-14",
+        "text": "Hypixel 宣布全服开放 SkyWars，当时已有单人、组队及不同物资强度的玩法。",
+        "url": "https://hypixel.net/threads/new-game-skywars.340926/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 游戏规则",
+        "url": "https://hypixel.net/play/"
+      },
+      {
+        "label": "Hypixel 的出生岛与中岛物资调整",
+        "url": "https://hypixel.net/threads/skywars-update-introducing-the-laboratory.1244891/"
+      }
+    ],
+    "keywords": [
+      "Sky Wars",
+      "空岛大战",
+      "吃鸡",
+      "大逃杀",
+      "一条命",
+      "搜箱",
+      "搭桥",
+      "最后生还"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/skywars.webp",
+      "label": "Hypixel 空岛战争场景图",
+      "sourceUrl": "https://hypixel.net/play/",
+      "originalUrl": "https://hypixel.net/styles/hypixel-uix/hypixel/game-screenshots/Skywars-1.png"
+    },
+    "recording": {
+      "url": "https://www.bilibili.com/video/BV1sr4y1E7eW/",
+      "author": "Tan90Plays",
+      "caption": "Hypixel 空岛战争实况，从邻岛之间的交锋看玩家怎样争夺落脚点。"
+    }
+  },
+  {
+    "id": "survival-games",
+    "publicationStatus": "ready",
+    "name": "饥饿游戏（生存游戏）",
+    "originalName": "Survival Games / Hunger Games",
+    "category": "survival",
+    "scope": "MCGamer 历史服 · Java 版 / The Hive · 基岩版",
+    "opening": "大家围着中央补给点",
+    "summary": "所有人围在中央补给点。倒数结束，可以冲上去抢箱，也可以先跑进树林，在地图边缘找装备。",
+    "rules": [
+      "MCGamer 经典单人局有 24 人。食物、护甲和武器分散在地图的箱子里，场上剩 3 人时进入决战，最后一人获胜。",
+      "The Hive 基岩版也是 24 人搜集物资，但其玩法页把决战门槛写为剩 4 人。Hypixel 的「闪电饥饿游戏」还有另一条规则，开局 5 分钟后可以找闪电之星发动特殊能力。"
+    ],
+    "history": [
+      {
+        "date": "2012-04-10",
+        "text": "MCGamer 创办人在年终回顾中记下服务器开放测试的日期。",
+        "url": "https://mcgamer.net/threads/2013-and-what-to-expect-at-mcsg.23311/"
+      },
+      {
+        "date": "2019-06-16",
+        "text": "The Hive 发布基岩版测试公告，回顾了自家 2013 年 Java 版的生存游戏。",
+        "url": "https://www.playhive.com/2019/06/15/survival-games-bedrock-edition/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MCGamer 经典规则",
+        "url": "https://mcgamer.net/games/mcsg/"
+      },
+      {
+        "label": "The Hive 基岩版规则",
+        "url": "https://playhive.com/game/sg"
+      },
+      {
+        "label": "Hypixel 闪电饥饿游戏规则",
+        "url": "https://hypixel.net/play/"
+      }
+    ],
+    "keywords": [
+      "SG",
+      "MCSG",
+      "Hunger Games",
+      "Blitz Survival Games",
+      "闪电饥饿游戏",
+      "饥饿战争",
+      "吃鸡",
+      "大逃杀",
+      "搜箱",
+      "跑图",
+      "最后生还"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/survival-games.webp",
+      "label": "The Hive 基岩版生存游戏决战场景",
+      "sourceUrl": "https://www.playhive.com/2019/06/15/survival-games-bedrock-edition/",
+      "originalUrl": "https://playhive.com/content/images/2019/06/fighting.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=ILbPJepbhfY",
+      "author": "Extra Evident",
+      "caption": "The Hive 生存游戏的连续对局，可以看到同一套搜箱、生存规则在多场比赛中的表现。"
+    }
+  },
+  {
+    "id": "uhc",
+    "publicationStatus": "ready",
+    "name": "极限生存挑战",
+    "originalName": "Ultra Hardcore / UHC Champions",
+    "category": "survival",
+    "scope": "Hypixel · Java 版",
+    "summary": "先采矿、合成装备，再随着边界收缩与其他队伍交手。受伤后吃饱也不会自动回血。",
+    "rules": [
+      "Hypixel 的 UHC Champions 允许用金苹果、药水或阵亡玩家的头颅治疗，另有专用合成配方。下矿时摔掉的血量也要花资源补。",
+      "2014 年发布版的上限为 111 人，每队 3 人。世界边界逐步收缩，末段将幸存队伍送入决战场，最后存活的一队获胜。"
+    ],
+    "history": [
+      {
+        "date": "2012-08-13",
+        "text": "Mindcrack 参赛者 BdoubleO100 发布第八季 UHC 录像，说明这一版要靠金苹果或治疗药水回血。",
+        "url": "https://www.youtube.com/watch?v=_BxDrJvR8L4"
+      },
+      {
+        "date": "2014-12-20",
+        "text": "Hypixel 发布 UHC Champions，并列出三人队、收缩边界和决战场的规则。",
+        "url": "https://hypixel.net/threads/uhc-champions.226453/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 的生命恢复规则",
+        "url": "https://hypixel.net/play/"
+      }
+    ],
+    "keywords": [
+      "UHC",
+      "超极限生存",
+      "极限生存",
+      "吃鸡",
+      "大逃杀",
+      "缩圈",
+      "不回血",
+      "最后生还"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/uhc.webp",
+      "label": "Hypixel 极限生存挑战场景图",
+      "sourceUrl": "https://hypixel.net/play/",
+      "originalUrl": "https://hypixel.net/styles/hypixel-uix/hypixel/game-screenshots/UHC-1.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=vEiGn7jmL8A",
+      "author": "Matteksw",
+      "caption": "Hypixel UHC 单人局的实战讲解，重点看玩家如何安排前期采集和交战前的准备。"
+    }
+  },
+  {
+    "id": "battle-royale",
+    "publicationStatus": "ready",
+    "name": "大逃杀（骑龙空降）",
+    "originalName": "Battle Royale",
+    "category": "survival",
+    "scope": "Hypixel · Java 版历史原型",
+    "summary": "玩家乘龙飞进地图，自选落点跳伞，进房屋开箱搜装，争取成为最后活着的人或队伍。",
+    "rules": [
+      "v0.1 的房屋宝箱既能开出弓、剑，也能开出火球、搭桥蛋和弹射装置。搭桥蛋会在投掷途中铺出一条路，可用来跨越地形。",
+      "玩家从同一条空中航线选择落点，搜到装备后争取活到终局。单人局取最后一人，组队局取最后一队。"
+    ],
+    "history": [
+      {
+        "date": "2018-01-08",
+        "text": "v0.1 在 Hypixel 原型大厅向所有玩家开放测试。",
+        "url": "https://hypixel.net/threads/hypixel-battle-royale-v0-1-is-live-to-test-for-all-players.1503988/"
+      },
+      {
+        "date": "2018-09-06",
+        "text": "团队宣布停止开发，并决定将该原型移出大厅。",
+        "url": "https://hypixel.net/threads/battle-royale-development-update.1816006/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel v0.1 玩法说明",
+        "url": "https://hypixel.net/threads/hypixel-battle-royale-v0-1-is-live-to-test-for-all-players.1503988/"
+      }
+    ],
+    "keywords": [
+      "吃鸡",
+      "绝地求生",
+      "大逃杀",
+      "空投",
+      "空降",
+      "龙背",
+      "乘龙",
+      "跳伞",
+      "最后生还"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/battle-royale.webp",
+      "label": "Hypixel 大逃杀公开测试公告实机图",
+      "sourceUrl": "https://hypixel.net/threads/hypixel-battle-royale-v0-1-is-live-to-test-for-all-players.1503988/",
+      "originalUrl": "https://staticassets.hypixel.net/news/5a54293052f1e.DSt1i6VX4AAmnzs.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=mHiWXuhjYdo",
+      "author": "HydroxWolf",
+      "caption": "Hypixel 大逃杀原型开放时的玩家实况，保留了当年版本的对局画面。"
+    }
+  },
+  {
+    "id": "egg-wars",
+    "publicationStatus": "ready",
+    "name": "龙蛋战争",
+    "originalName": "EggWars",
+    "category": "team",
+    "scope": "CubeCraft · Java 版初版",
+    "summary": "基地的龙蛋决定队员能否复活。守住蛋、升级资源生成器，再去其他岛打掉对手的蛋。",
+    "rules": [
+      "各岛的生成器不断产出可用于交易的资源。资源可以花在村民商店，也可以用来升级生成器，加快之后的产出。",
+      "即使蛋被击碎，仍在场的队员也能继续战斗。失去龙蛋的一队全部阵亡后才出局，最后留下的队伍取胜。"
+    ],
+    "history": [
+      {
+        "date": "2015-06-20",
+        "text": "CubeCraft 发布 EggWars，公告同时介绍了复活条件、生成器、村民商店和首批地图。",
+        "url": "https://www.cubecraft.net/threads/eggwars.37883/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CubeCraft 首发玩法说明",
+        "url": "https://www.cubecraft.net/threads/eggwars.37883/"
+      }
+    ],
+    "keywords": [
+      "蛋战",
+      "守蛋",
+      "护蛋战争",
+      "龙蛋",
+      "Egg Wars",
+      "拆蛋"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/egg-wars.webp",
+      "label": "CubeCraft 首发公告地图配图",
+      "sourceUrl": "https://www.cubecraft.net/threads/eggwars.37883/",
+      "originalUrl": "https://www.cubecraft.net/attachments/2015-06-19_00-13-21-png.45157/"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=KTxSSJCNzsY",
+      "author": "TD TSUN",
+      "caption": "《破蛋戰略》第九期的龙蛋战争对局，观察两队如何在保护龙蛋与离岛进攻之间取舍。"
+    }
+  },
+  {
+    "id": "treasure-wars",
+    "publicationStatus": "ready",
+    "name": "宝藏战争",
+    "originalName": "Treasure Wars",
+    "category": "team",
+    "scope": "The Hive · 基岩版",
+    "summary": "复活机会系在基地的宝藏上。开局要守的是一只宝箱，对手摧毁宝藏后，队员的下一次阵亡就会出局。",
+    "rules": [
+      "宝藏有不同的外观，默认是宝箱。对局中要守住己方宝藏，同时设法破坏其他队的宝藏，淘汰余下的对手。",
+      "拆掉宝藏只会切断复活。仍在场的队员可以继续进攻，直到最后一支队伍留下。"
+    ],
+    "history": [
+      {
+        "date": "2018-10-16",
+        "text": "The Hive 基岩版正式开放，宝藏战争与方块躲猫猫、死亡跑酷一同推出。",
+        "url": "https://www.minecraft.net/en-us/article/enter-hive"
+      },
+      {
+        "date": "2024-03-15",
+        "text": "The Hive 公布 BedWars 接替宝藏战争的排期，同时说明会把宝藏战争保留在自定义服务器。",
+        "url": "https://playhive.com/2024/03/15/bed-wars-release-date/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 首发规则",
+        "url": "https://playhive.com/2018/10/16/available-everywhere/"
+      }
+    ],
+    "keywords": [
+      "守宝",
+      "宝物战争",
+      "宝箱战争",
+      "TreasureWars",
+      "重生"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/treasure-wars.webp",
+      "label": "The Hive 首发公告中的宝藏外观",
+      "sourceUrl": "https://playhive.com/2018/10/16/available-everywhere/",
+      "originalUrl": "https://playhive.com/content/images/2018/10/treasure-wars.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=u28Ks4baZC4",
+      "author": "Diecies",
+      "caption": "The Hive 宝藏战争的实战教学，可对照宝藏、商店和岛间推进的关系。"
+    }
+  },
+  {
+    "id": "the-walls",
+    "publicationStatus": "ready",
+    "name": "战墙",
+    "originalName": "The Walls",
+    "category": "team",
+    "scope": "Hypixel · Java 版",
+    "summary": "四支队伍被高墙隔开，各自在墙后采矿、锻造和设防。准备时间一到，墙落下，四队才会交锋。",
+    "rules": [
+      "Hypixel 服务器版给四队 15 分钟备战。队员可以分头做护甲、工具和防线，落墙后争夺中央资源，令本队成为最后存活的一方。",
+      "早期自定义地图用沙墙和红石倒计时隔开玩家，作者提供过 15、30 和 50 分钟三种计时版本。"
+    ],
+    "history": [
+      {
+        "date": "2012-06-29",
+        "text": "原地图的发布帖列出沙墙、倒计时和最后生还者获胜的规则。",
+        "url": "https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/maps/1512379-the-walls-pvp-survival-map"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 四队服务器规则",
+        "url": "https://hypixel.net/play/"
+      },
+      {
+        "label": "Hypixel 作者的地图说明",
+        "url": "https://hypixel.net/threads/minecraft-the-walls-pvp-survival.69/"
+      }
+    ],
+    "keywords": [
+      "围墙",
+      "城墙",
+      "墙倒",
+      "沙墙",
+      "落墙"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/the-walls.webp",
+      "label": "Hypixel 战墙地图俯视图",
+      "sourceUrl": "https://hypixel.net/play/",
+      "originalUrl": "https://hypixel.net/styles/hypixel-uix/hypixel/game-screenshots/Walls-1.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=tJF0gw_Xjxc",
+      "author": "Swimming Bird",
+      "caption": "Hypixel 战墙双人同行视角，观察隔墙落下前后，队伍的行动怎样改变。"
+    }
+  },
+  {
+    "id": "mega-walls",
+    "publicationStatus": "ready",
+    "name": "超级战墙",
+    "originalName": "Mega Walls",
+    "category": "team",
+    "scope": "Hypixel · Java 版标准局",
+    "summary": "墙倒后要攻打的是城堡里的凋灵。只要本队凋灵活着，队员阵亡就能返场。",
+    "rules": [
+      "标准局由 4 支 25 人队伍交战。准备阶段收集资源、修防线，墙倒后可以抢中央的钻石，或转向另一队的城堡。",
+      "凋灵被消灭后，该队存活的成员还能继续作战，但之后阵亡就永久出局。最终目标是让自己的队伍留到最后。"
+    ],
+    "history": [
+      {
+        "date": "2013-12-08",
+        "text": "Hypixel 开放 Mega Walls 公开测试。",
+        "url": "https://hypixel.net/threads/mega-walls-public-beta.36126/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 队伍规模与凋灵规则",
+        "url": "https://hypixel.net/play/"
+      }
+    ],
+    "keywords": [
+      "大战墙",
+      "百人战墙",
+      "守凋灵",
+      "攻城",
+      "复活"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/mega-walls.webp",
+      "label": "Hypixel 超级战墙场景图",
+      "sourceUrl": "https://hypixel.net/play/",
+      "originalUrl": "https://hypixel.net/styles/hypixel-uix/hypixel/game-screenshots/MegaWalls-1.png"
+    },
+    "recording": {
+      "url": "https://www.bilibili.com/video/BV1Ls411Z78m/",
+      "author": "籽岷",
+      "caption": "籽岷的 Hypixel 百人超级战墙未剪辑实况，可以连着看备战和团队交锋。"
+    }
+  },
+  {
+    "id": "skyblock",
+    "publicationStatus": "ready",
+    "name": "空岛生存",
+    "originalName": "Skyblock",
+    "category": "building",
+    "scope": "Noobcrew · Java 版原版地图",
+    "summary": "一小块草地、一棵树和一只箱子就是起点。玩家靠有限的物资造石、种粮，一格一格把岛扩出去。",
+    "rules": [
+      "要先把手头的资源变得可再生。水和熔岩能做出刷石机，树苗能长出下一批木材，掉进虚空的关键物品可能再也拿不回来。",
+      "原地图给出扩岛、搭建造石设施、经营农场等挑战。可以独自完成，也可以合作经营同一座岛。"
+    ],
+    "history": [
+      {
+        "date": "2011-09-04",
+        "text": "Noobcrew 公开了 Skyblock 原地图，作者网站保留了各版岛屿的样貌和下载记录。",
+        "url": "https://skyblock.net/about/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Noobcrew 的原地图与挑战清单",
+        "url": "https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/maps/1473433-surv-skyblock"
+      },
+      {
+        "label": "作者的岛屿版本档案",
+        "url": "https://skyblock.net/downloads/"
+      }
+    ],
+    "keywords": [
+      "空岛求生",
+      "Sky Block",
+      "刷石机",
+      "生存挑战",
+      "虚空生存"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/skyblock.webp",
+      "label": "Noobcrew 原地图 v2.1 岛屿预览",
+      "sourceUrl": "https://skyblock.net/downloads/",
+      "originalUrl": "https://static.skyblock.net/images/sb-download-2.1.jpeg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=S-Kr1GpqT4A",
+      "author": "PopularMMOs",
+      "caption": "《Skyblock 2.1》合作生存第一期，从初始小岛起步，看玩家怎样取得圆石。"
+    }
+  },
+  {
+    "id": "build-battle",
+    "publicationStatus": "ready",
+    "name": "速建大师",
+    "originalName": "Build Battle",
+    "category": "building",
+    "scope": "Hypixel · Java 版",
+    "summary": "所有人拿到同一个题目，各在自己的地块搭一件作品。时间到后，大家逐一参观并给别人的作品打分。",
+    "rules": [
+      "Hypixel 早期街机版让 12 名玩家在 5 分钟内完成同题创作。时间有限，做什么造型、留下哪些细节都由玩家决定。",
+      "完成后轮流展示地块，全场投票，得分最高的作品获胜。限时和人数取自 2015 年的玩法说明。"
+    ],
+    "history": [
+      {
+        "date": "2015-04-11",
+        "text": "Hypixel 将 Build Battle 加入街机大厅，发布公告记录了时限、参赛人数和评分方式。",
+        "url": "https://hypixel.net/threads/new-featured-arcade-game-build-battle.298324/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 玩法介绍",
+        "url": "https://hypixel.net/play/"
+      }
+    ],
+    "keywords": [
+      "建筑大师",
+      "建筑比赛",
+      "建筑战争",
+      "造建筑",
+      "投票",
+      "限时建造"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/build-battle.webp",
+      "label": "Hypixel 建筑大师官方插画",
+      "sourceUrl": "https://hypixel.net/play/",
+      "originalUrl": "https://hypixel.net/styles/hypixel-v2/images/game-art/BuildBattle.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=UQH1hg7a7Ao",
+      "author": "Janet and Kate",
+      "caption": "Hypixel 单人速建的参赛视角，可跟着一局看从按题搭建到作品评选的过程。"
+    }
+  },
+  {
+    "id": "murder-mystery",
+    "publicationStatus": "ready",
+    "name": "密室杀手",
+    "originalName": "Murder Mystery",
+    "category": "party",
+    "scope": "Hypixel · Java 版经典模式",
+    "summary": "杀手、侦探和平民拿到不同身份。侦探带着弓，却要靠目击到的行动判断该向谁出手。",
+    "rules": [
+      "经典局中，杀手设法在身份暴露前逐个淘汰其他玩家。侦探带弓，平民要躲避追赶并帮助辨认杀手。",
+      "平民和侦探可以通过击倒杀手获胜，也可以设法存活到时间耗尽。杀手则要在限时内清除其他人。"
+    ],
+    "history": [
+      {
+        "date": "2017-09-20",
+        "text": "Hypixel 发布 Murder Mystery 1.0，将其从原型大厅转入独立大厅。",
+        "url": "https://hypixel.net/threads/murder-mystery-v1-0-is-now-live.1347980/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 经典模式身份与胜负规则",
+        "url": "https://hypixel.net/threads/new-ptl-game-murder-mystery.1008341/"
+      }
+    ],
+    "keywords": [
+      "谋杀之谜",
+      "谁是杀手",
+      "杀手游戏",
+      "侦探",
+      "推理",
+      "平民"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/murder-mystery.webp",
+      "label": "Hypixel 密室杀手场景图",
+      "sourceUrl": "https://hypixel.net/play/",
+      "originalUrl": "https://hypixel.net/styles/hypixel-uix/hypixel/game-screenshots/MurderMystery-1.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=DSsB3mbQi48",
+      "author": "Hugman",
+      "caption": "Hypixel 密室杀手的多身份实况，对照杀手、侦探和平民各自能看到什么、能做什么。"
+    }
+  },
+  {
+    "id": "hide-and-seek",
+    "publicationStatus": "ready",
+    "name": "方块躲猫猫",
+    "originalName": "Hide and Seek",
+    "category": "party",
+    "scope": "The Hive · 基岩版",
+    "summary": "藏方选一种方块，把自己藏进场景。找方从一人开始，每找到并淘汰一名藏方，就多一位同伴。",
+    "rules": [
+      "藏方可以选与环境相近的方块，靠位置和朝向融进地图。找方要分辨哪些方块其实是玩家。",
+      "被淘汰的藏方转为找方。藏方要坚持到时间结束，找方要在倒计时结束前把所有人找出来。"
+    ],
+    "history": [
+      {
+        "date": "2018-10-16",
+        "text": "The Hive 基岩版开放，方块躲猫猫是首发的三个玩法之一。",
+        "url": "https://www.minecraft.net/en-us/article/enter-hive"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 躲猫猫规则",
+        "url": "https://playhive.com/game/hide"
+      },
+      {
+        "label": "The Hive 基岩版首发说明",
+        "url": "https://playhive.com/2018/10/16/available-everywhere/"
+      }
+    ],
+    "keywords": [
+      "躲猫猫",
+      "方块捉迷藏",
+      "捉迷藏",
+      "伪装方块",
+      "Hide n Seek"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/hide-and-seek.webp",
+      "label": "The Hive 基岩版首发公告中的方块伪装",
+      "sourceUrl": "https://playhive.com/2018/10/16/available-everywhere/",
+      "originalUrl": "https://playhive.com/content/images/2018/10/hide-and-seek-tweet-1.png"
+    },
+    "recording": {
+      "url": "https://www.bilibili.com/video/BV1pt411T7S9/",
+      "author": "这里是星罗",
+      "caption": "基岩版 The Hive 躲猫猫实况，玩家选工作台做伪装，借场景里的方块藏身。"
+    }
+  },
+  {
+    "id": "spleef",
+    "publicationStatus": "ready",
+    "name": "掘地对决",
+    "originalName": "Spleef",
+    "category": "party",
+    "scope": "社区小游戏 / 旧主机版 Tumble",
+    "summary": "挖掉对手脚下的方块，让对手先掉下去。场地越挖越小，留给自己落脚的地方也越来越少。",
+    "rules": [
+      "玩家直接改变脚下的场地，通过制造缺口迫使别人掉落。最后留在场上的人赢得这一轮。",
+      "旧主机版 Tumble 把场地架在熔岩之上，有单层和多层布局。不同规则给玩家铲子或雪球来破坏地板。"
+    ],
+    "history": [
+      {
+        "date": "2009-06-23",
+        "text": "Notch 在开发博客介绍了已经出现的社区玩法 Spleef。",
+        "url": "https://web.archive.org/web/20120302152601/http://notch.tumblr.com/post/128905625/spleef-fun-for-the-whole-family"
+      },
+      {
+        "date": "2016-08-30",
+        "text": "Xbox Wire 宣布旧主机版开始推送含 Tumble 小游戏的免费更新。",
+        "url": "https://news.xbox.com/en-us/2016/08/30/lets-get-ready-to-tumble-new-minecraft-mini-game-available-now/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Xbox Wire 的 Tumble 规则",
+        "url": "https://news.xbox.com/en-us/2016/08/30/lets-get-ready-to-tumble-new-minecraft-mini-game-available-now/"
+      }
+    ],
+    "keywords": [
+      "挖雪",
+      "挖地板",
+      "掘一死战",
+      "铲雪",
+      "Tumble",
+      "挖方块"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/spleef.webp",
+      "label": "Xbox Wire 的主机版 Tumble 官方封面",
+      "sourceUrl": "https://news.xbox.com/en-us/2016/08/30/lets-get-ready-to-tumble-new-minecraft-mini-game-available-now/",
+      "originalUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/XBoxOne_DashArt_1920x1080_CONSOLE_EDITION_mini-1.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=PTRMB_xp-A4",
+      "author": "TDR Family Gaming",
+      "caption": "旧主机版《Tumble》的亲子对局，观察挖空地板怎样改变对手的落脚位置。"
+    }
+  },
+  {
+    "id": "tnt-run",
+    "publicationStatus": "ready",
+    "name": "TNT 跑酷",
+    "originalName": "TNT Run",
+    "category": "party",
+    "scope": "Hypixel · Java 版 TNT Games",
+    "summary": "脚踩过的方块会塌掉。每个人都在跑，也都在消耗彼此能走的路，最后仍有落脚点的人获胜。",
+    "rules": [
+      "场地由多层地板组成，从上层失足还可能落在下一层。玩家可以绕开碎掉的区域，也可以先跑过对手前方，截断对方的路线。",
+      "普通 TNT Run 主要靠移动和二段跳求生。Hypixel 后来另开了 PvP Run，在同一批地图上加入剑和护甲。"
+    ],
+    "history": [
+      {
+        "date": "2015-12-02",
+        "text": "Hypixel 公布地图轮换更新。新图 Atior 有八层地板，同次更新还加入了 PvP Run。",
+        "url": "https://hypixel.net/threads/tnt-games-update-map-rotation-quests-new-game.503420/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypixel 的地图与跳跃机制",
+        "url": "https://hypixel.net/threads/tnt-games-update-map-rotation-quests-new-game.503420/"
+      },
+      {
+        "label": "Hypixel 的 TNT Games 介绍",
+        "url": "https://hypixel.net/play/"
+      }
+    ],
+    "keywords": [
+      "TNTRun",
+      "TNT酷跑",
+      "踩地板",
+      "方块消失",
+      "多层",
+      "掘地跑酷"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/tnt-run.webp",
+      "label": "Hypixel 更新公告中的 Atior 八层地图",
+      "sourceUrl": "https://hypixel.net/threads/tnt-games-update-map-rotation-quests-new-game.503420/",
+      "originalUrl": "https://hypixel.net/attachments/tntrun1-jpg.211933/"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=UXIDOCvr0m8",
+      "author": "setosorcerer",
+      "caption": "Hypixel TNT Run 多人实况，留意脚下地板消失后，玩家怎样改道或落到下一层。"
+    }
+  },
+  {
+    "id": "parkour",
+    "publicationStatus": "ready",
+    "name": "方块跑酷",
+    "originalName": "Parkour",
+    "category": "party",
+    "scope": "Hielke Maps · 螺旋跑酷地图",
+    "summary": "在平台之间连续起跳，沿路线抵达终点。Hielke 的《螺旋跑酷》把整条赛道绕在一座高塔上。",
+    "rules": [
+      "《螺旋跑酷》（Parkour Spiral）从塔底开始，路线绕塔向上，途中依次穿过不同主题的关卡。",
+      "可以独自通关，也能和朋友一起跑。登顶即完成挑战，想再挑战时可以比较自己的通关用时。"
+    ],
+    "history": [
+      {
+        "date": "2017-06",
+        "text": "地图作者 Hielke 的作品列表把第一张《螺旋跑酷》收录在这个月。",
+        "url": "https://www.minecraftmaps.com/user/Hielke"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hielke 地图介绍与计时榜",
+        "url": "https://hielkemaps.com/maps/parkour-spiral"
+      }
+    ],
+    "keywords": [
+      "跑酷地图",
+      "螺旋跑酷",
+      "Parkour Spiral",
+      "跳跃闯关",
+      "竞速",
+      "攀塔"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/parkour.webp",
+      "label": "Hielke Maps《螺旋跑酷》作者封面",
+      "sourceUrl": "https://hielkemaps.com/maps/parkour-spiral",
+      "originalUrl": "https://hielkemaps.com/media/maps/parkour-spiral/thumbnail.jpg"
+    },
+    "recording": {
+      "url": "https://www.bilibili.com/video/BV1Ex411i7Lm/",
+      "author": "深蓝SL_再出发",
+      "caption": "《Parkour Spiral》第一期，从塔底开始沿回旋的路线逐段跳跃。"
+    }
+  },
+  {
+    "id": "deathrun",
+    "publicationStatus": "ready",
+    "name": "陷阱跑酷",
+    "originalName": "DeathRun",
+    "category": "party",
+    "scope": "The Hive · 基岩版",
+    "opening": "",
+    "summary": "跑者要抢先抵达终点，另外两名玩家守在机关旁，专挑有人经过时触发陷阱。",
+    "rules": [
+      "跑者沿赛道前进，可以使用羽毛向前跃过危险路段。经过机关前，可以停一下，等操纵机关的人先出手。",
+      "两名机关手可以在陷阱之间传送，看到跑者接近时再启动面前的机关。"
+    ],
+    "history": [
+      {
+        "date": "2018-10-16",
+        "text": "The Hive 向基岩版玩家开放，DeathRun 是首批可以进入的小游戏之一。",
+        "url": "https://playhive.com/2018/10/16/available-everywhere/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 玩法页",
+        "url": "https://playhive.com/game/dr"
+      },
+      {
+        "label": "The Hive 规则说明",
+        "url": "https://support.playhive.com/gamemodes/"
+      }
+    ],
+    "keywords": [
+      "死神跑酷",
+      "死亡跑酷",
+      "机关",
+      "竞速"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/deathrun.webp",
+      "label": "The Hive 官方地图 · Cave",
+      "sourceUrl": "https://playhive.com/game/dr",
+      "originalUrl": "https://cdn.playhive.com/maps/dr_cave.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=YnhPRi_sr_w",
+      "author": "The Octazen",
+      "caption": "The Hive 机关手视角，能看到操纵机关的玩家怎样等跑者走进陷阱。"
+    }
+  },
+  {
+    "id": "the-bridge",
+    "publicationStatus": "ready",
+    "name": "战桥对决",
+    "originalName": "The Bridge",
+    "category": "team",
+    "scope": "The Hive · 基岩版",
+    "opening": "",
+    "summary": "两边的基地靠一条只有一格宽的桥相连。冲过对手，跳进对方的球门坑，就能得一分。",
+    "rules": [
+      "可以单挑，也可以两人组队。双方从桥的两端出发，既要拦住对手，也得为自己找一条过桥的路。",
+      "越过防守后要跳进球门坑才算得分。先拿到三分的一方获胜。"
+    ],
+    "history": [
+      {
+        "date": "2022-06-03",
+        "text": "The Hive 的街机大厅开放，推出基岩版 The Bridge。",
+        "url": "https://playhive.com/2022/06/03/the-arcade/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 玩法页",
+        "url": "https://playhive.com/game/bridge"
+      },
+      {
+        "label": "The Hive 规则说明",
+        "url": "https://support.playhive.com/gamemodes/"
+      }
+    ],
+    "keywords": [
+      "桥战",
+      "搭桥决斗",
+      "进球",
+      "独木桥"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/the-bridge.webp",
+      "label": "The Hive 官方地图 · City: Classic",
+      "sourceUrl": "https://playhive.com/game/bridge",
+      "originalUrl": "https://cdn.playhive.com/maps/bridge_city_classic.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=9l7crgPQPf8",
+      "author": "MrHurkey",
+      "caption": "The Hive 基岩版战桥对局，观察冲桥和回防怎样围绕同一条通路展开。"
+    }
+  },
+  {
+    "id": "capture-the-flag",
+    "publicationStatus": "ready",
+    "name": "夺旗战",
+    "originalName": "Capture the Flag",
+    "category": "team",
+    "scope": "The Hive · 基岩版",
+    "opening": "",
+    "summary": "两队各守一面旗。要拿分，得冲进对方基地把旗带出来，再一路护送回己方基地。",
+    "rules": [
+      "把敌旗带回己方基地得一分，先得三分的队伍获胜。有人外出抢旗时，留守的队友仍要保护己方旗帜。",
+      "夺旗和击败对手都能赚取金币，可以在对局中购买升级。"
+    ],
+    "history": [
+      {
+        "date": "2022-06-03",
+        "text": "The Hive 随街机大厅推出夺旗战，首发包含三张地图。",
+        "url": "https://playhive.com/2022/06/03/the-arcade/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 玩法页",
+        "url": "https://playhive.com/game/ctf"
+      },
+      {
+        "label": "The Hive 规则说明",
+        "url": "https://support.playhive.com/gamemodes/"
+      }
+    ],
+    "keywords": [
+      "扛旗",
+      "抢旗",
+      "CTF",
+      "护送"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/capture-the-flag.webp",
+      "label": "The Hive 官方地图 · Altara",
+      "sourceUrl": "https://playhive.com/game/ctf",
+      "originalUrl": "https://cdn.playhive.com/maps/ctf_altara.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=akNmO-c2YCE",
+      "author": "Ahan\"s World",
+      "caption": "The Hive 双人结伴参加夺旗战的实况，可以跟着持旗和防守的节奏看一局。"
+    }
+  },
+  {
+    "id": "ground-wars",
+    "publicationStatus": "ready",
+    "name": "领地争夺战",
+    "originalName": "Ground Wars",
+    "category": "team",
+    "scope": "The Hive · 基岩版",
+    "opening": "",
+    "summary": "两队轮流筑墙和交战。每淘汰一名对手，己方的地盘就往前扩大，直至占完整片场地。",
+    "rules": [
+      "建造阶段先用方块给队伍搭掩体。进入交战阶段后，玩家可以发射或投掷鸡蛋，击中对面的玩家。",
+      "淘汰对手会推动领地边界。把对面的可用场地全部占下来就能获胜。"
+    ],
+    "history": [
+      {
+        "date": "2022-06-03",
+        "text": "此前限时开放的 Ground Wars 回归，成为 The Hive 街机大厅的常驻玩法。",
+        "url": "https://playhive.com/2022/06/03/the-arcade/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 玩法页",
+        "url": "https://playhive.com/game/ground"
+      },
+      {
+        "label": "The Hive 规则说明",
+        "url": "https://support.playhive.com/gamemodes/"
+      }
+    ],
+    "keywords": [
+      "领土战争",
+      "圈地",
+      "鸡蛋",
+      "阵地"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/ground-wars.webp",
+      "label": "The Hive 官方地图 · Azure",
+      "sourceUrl": "https://playhive.com/game/ground",
+      "originalUrl": "https://cdn.playhive.com/maps/ground_azure.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=ha9tB2EXFKY",
+      "author": "MP 3424",
+      "caption": "The Hive 领地争夺战的组队实况，留意筑起掩体后，双方交战时的场地边界。"
+    }
+  },
+  {
+    "id": "block-party",
+    "publicationStatus": "ready",
+    "name": "方块派对",
+    "originalName": "Block Party",
+    "category": "party",
+    "scope": "The Hive · 基岩版",
+    "opening": "",
+    "summary": "每轮会亮出一种目标颜色。音乐一停，其他颜色的地板都会消失，没站对位置的玩家就会跌出舞池。",
+    "rules": [
+      "看清本轮提示，跑到对应色块上。最多有 25 轮，后面的回合留给玩家找色块的时间越来越短。",
+      "击打场上的道具方块可以获得跳跃、加速等帮助。色觉辅助设置会给色块加上不同图案。"
+    ],
+    "history": [
+      {
+        "date": "2023-01-20",
+        "text": "The Hive 推出基岩版方块派对，首发规则支持 14 人同场。",
+        "url": "https://playhive.com/2023/01/20/its-time-to-party/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 玩法页",
+        "url": "https://playhive.com/game/party"
+      },
+      {
+        "label": "The Hive 规则说明",
+        "url": "https://support.playhive.com/gamemodes/"
+      }
+    ],
+    "keywords": [
+      "颜色派对",
+      "踩颜色",
+      "舞池",
+      "音乐"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/block-party.webp",
+      "label": "The Hive 方块派对官方图标",
+      "sourceUrl": "https://playhive.com/game/",
+      "originalUrl": "https://cdn.playhive.com/icons/hub/games/party.png"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=IlyH0lRRxXw",
+      "author": "Riverrain123",
+      "caption": "The Hive 基岩版方块派对实况，看每轮的颜色提示、玩家走位和地板消失的时机。"
+    }
+  },
+  {
+    "id": "gravity",
+    "publicationStatus": "ready",
+    "name": "重力跳水",
+    "originalName": "Gravity",
+    "category": "party",
+    "scope": "The Hive · 基岩版",
+    "opening": "",
+    "summary": "从高处纵身一跃，在下落中穿过层层障碍，最后落进底部的水池。一局要连续挑战五张地图。",
+    "rules": [
+      "开局前可以投票选图。跳下前先看水池的位置，下落时再调整方向，避开挡路的平台和方块。",
+      "跳错方向可以用重生按钮回到当前关卡顶部，卡关时也可以用跳关道具进入下一张地图。"
+    ],
+    "history": [
+      {
+        "date": "2023-06-30",
+        "text": "The Hive 上线基岩版 Gravity。开发团队在公告中说明灵感来自《The Dropper》地图系列。",
+        "url": "https://playhive.com/2023/06/30/gravity/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hive 玩法页",
+        "url": "https://playhive.com/game/grav"
+      },
+      {
+        "label": "The Hive 规则说明",
+        "url": "https://support.playhive.com/gamemodes/"
+      }
+    ],
+    "keywords": [
+      "万有引力",
+      "跳水",
+      "坠落",
+      "Dropper"
+    ],
+    "image": {
+      "path": "assets/minecraft-classics/gravity.webp",
+      "label": "The Hive 官方地图 · Abstract",
+      "sourceUrl": "https://playhive.com/game/grav",
+      "originalUrl": "https://cdn.playhive.com/maps/grav_abstract.jpg"
+    },
+    "recording": {
+      "url": "https://www.youtube.com/watch?v=uDX0vG-YVAk",
+      "author": "Kiephie",
+      "caption": "The Hive 重力跳水的实机路线讲解，可对照障碍的空隙和底部落点。"
+    }
+  }
+]

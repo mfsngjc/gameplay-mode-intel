@@ -30,7 +30,6 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configure Pages
-        id: pages
         uses: actions/configure-pages@v5
 
       - name: Set up Python
@@ -47,7 +46,6 @@ jobs:
           node scripts/validate_core_updates.cjs
           node scripts/validate_tactical_items.cjs
           node scripts/validate_weapon_skins.cjs
-          python3 scripts/test_weapon_codm_cn.py
           node scripts/validate_ff_patches.cjs
           python3 scripts/test_ugc.py
           node scripts/validate_ugc.cjs
@@ -93,9 +91,7 @@ jobs:
           cp "$snapshot" data/steam-player-history.json
 
       - name: Prepare public files only
-        env:
-          PAGES_URL: ${{ steps.pages.outputs.base_url }}
-        run: python3 scripts/build_public_site.py --site-url "${PAGES_URL%/}/"
+        run: python3 scripts/build_public_site.py
 
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3

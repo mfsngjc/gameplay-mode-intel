@@ -318,9 +318,25 @@ class SourceBoards(unittest.TestCase):
             translations = {'cs2:1': {'intro': '每日榜介绍'}, 'roblox:4': {'intro': '其他平台同编号'}}
             rows = [{'id': str(i), 'creator': '76561198432919856'} for i in range(1, 5)]
             duplicate = deepcopy(rows[1])
-            source_boards.enrich_cs2_intros(folder, [{'rows': rows}, {'rows': [duplicate]}], translations)
+            source_boards.enrich_translations(folder, 'cs2', [{'rows': rows}, {'rows': [duplicate]}], translations)
             self.assertEqual([row.get('introZh') for row in rows], ['每日榜介绍', '工坊补充介绍', '已审核目录介绍', None])
             self.assertEqual(duplicate, rows[1])
+
+    def test_source_translations_use_the_correct_roblox_id_namespace_and_title(self):
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            ugc.atomic_json(folder / 'source-board-chinese.json', {'platforms': {'roblox': {
+                'place:10': {'originalTitles': ['Place'], 'titleZh': '地点译名', 'introZh': '地点介绍', 'sourceUrl': 'https://www.roblox.com/games/10'},
+            }}})
+            translations = {'roblox:10': {'canonicalId': '10', 'sources': ['https://www.roblox.com/games/20'],
+                                         'title': '体验译名', 'intro': '体验介绍'}}
+            stat = {'id': 'statroblox-playing', 'rows': [{'id': '10', 'title': 'Universe'}]}
+            rolimons = {'id': 'rolimons-playing', 'rows': [
+                {'id': '10', 'title': 'Place'}, {'id': '20', 'title': 'Universe'}, {'id': '10', 'title': 'Renamed'},
+            ]}
+            source_boards.enrich_translations(folder, 'roblox', [stat, rolimons], translations)
+            self.assertEqual(stat['rows'][0]['titleZh'], '体验译名')
+            self.assertEqual([r.get('titleZh') for r in rolimons['rows']], ['地点译名', '体验译名', None])
 
 
 class BoardCategories(unittest.TestCase):

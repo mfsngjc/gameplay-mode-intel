@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-07",
   "purpose": "基础局内体验更新的独立覆盖账本。mode-source-coverage.json 的旧模式扫描结果不可视为此类更新已经收全。",
   "policyDocument": "docs/core-experience-updates.md",
   "dataFile": "data/core-updates.json",
   "games": {
     "Apex Legends": {
       "coverageStatus": "ongoing_backfill",
-      "recordCount": 33,
+      "recordCount": 38,
       "checkedSources": [
         {
           "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes",
@@ -246,42 +246,121 @@
             "继续核实 EA 确认的夜版重返轮换日期。"
           ],
           "effectiveDateEvidenceUrl": "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392341"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1172470/view/708914425087657818",
+          "publishedDate": "2026-11-17",
+          "versionLabel": "破译天机 · 11 月热修",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对 11 月 17、18、25 日三篇热修、夜版电流区回归、传奇与外卡修复和冬季特快预告。",
+          "checkedSections": [
+            "FIXED"
+          ],
+          "recordIds": [
+            "apex-cipher-drain-gain-blur"
+          ],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "remainingCandidates": []
+        },
+        {
+          "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-18-11-2026/13885172",
+          "publishedDate": "2026-11-18",
+          "versionLabel": "破译天机 · 11 月热修",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对 11 月 17、18、25 日三篇热修、夜版电流区回归、传奇与外卡修复和冬季特快预告。",
+          "checkedSections": [
+            "FIXED"
+          ],
+          "recordIds": [
+            "apex-cipher-upgrade-trees-nov18"
+          ],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "remainingCandidates": []
+        },
+        {
+          "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
+          "publishedDate": "2026-11-25",
+          "versionLabel": "破译天机 · 11 月热修",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对 11 月 17、18、25 日三篇热修、夜版电流区回归、传奇与外卡修复和冬季特快预告。",
+          "checkedSections": [
+            "MAP CHANGE",
+            "ADJUSTED",
+            "FIXED / ADDED"
+          ],
+          "recordIds": [
+            "apex-cipher-edistrict-night-return",
+            "apex-cipher-crypto-pilot-battery",
+            "apex-cipher-nov25-match-info"
+          ],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "remainingCandidates": []
         }
       ],
-      "nextRange": "世界边缘宝库首次移除日期待证。EA 于 11 月 10 日确认私房中已经移除。电流区夜版月底返场仍为官方预期。 首发补丁只公布部分地图修复点位。混合模式后续轮换按官方排期记录。",
+      "nextRange": "冬季特快预告为 12 月 8 日至 2027 年 1 月 5 日；世界边缘宝库最初移除日、混合模式全部轮换仍待核。",
       "latestScan": {
-        "attemptedAt": "2026-11-16",
+        "attemptedAt": "2026-12-07",
         "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://www.ea.com/games/apex-legends/apex-legends/news",
-          "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
-          "https://store.steampowered.com/app/1172470/Apex/",
-          "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event",
-          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends---map-change-update/13858707",
-          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---0411/13852139",
-          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-1011/13863420",
-          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-12-11-2026/13869280",
-          "https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/cipher-patch-notes",
-          "https://steamcommunity.com/ogg/1172470/announcements/detail/680765564125187554",
-          "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392341",
-          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---011026/13764756",
-          "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392119",
-          "https://xitter.cf/PlayApex/status/2120216184108843110",
-          "https://x.com/PlayApex/status/2120577301029261481",
-          "https://x.com/eajapan/status/2120441403436331118",
-          "https://store.steampowered.com/news/posts/?appids=1172470&feed=steam_community_announcements"
+          "https://store.steampowered.com/news/app/1172470/view/708914425087657818",
+          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-18-11-2026/13885172",
+          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
+          "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event"
         ],
-        "summary": "复核「破译天机」首发与补丁章节，整理外卡、轮换、局内信息及密客热修。哥斯拉活动已确认为外卡中的限时地图与补给改动，按 EA 全球公告的 11 月 10 日开放日登记，保留 11 月 11 日官方确认来源。 续核 11 月 10 日与 12 日热修全文，补入宝库、提示与能力修复、双持射速和运输船路径。 深查首发常规角色、枪械、配件、复活及地图修复，另核实 11 月 6 日电流区日夜版替换和 11 月 4 日撤离塔修复。",
+        "summary": "核对 11 月 17、18、25 日三篇热修、夜版电流区回归、传奇与外卡修复和冬季特快预告。",
         "remainingCandidates": [
-          "世界边缘宝库首次移除日期待证。EA 于 11 月 10 日确认私房中已经移除。电流区夜版月底返场仍为官方预期。",
-          "首发补丁只公布部分地图修复点位。混合模式后续轮换按官方排期记录。"
+          "冬季特快预告为 12 月 8 日至 2027 年 1 月 5 日；世界边缘宝库最初移除日、混合模式全部轮换仍待核。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
-      }
+        "confirmedExistingIds": [],
+        "addedRecordIds": [
+          "apex-cipher-drain-gain-blur",
+          "apex-cipher-upgrade-trees-nov18",
+          "apex-cipher-edistrict-night-return",
+          "apex-cipher-crypto-pilot-battery",
+          "apex-cipher-nov25-match-info"
+        ],
+        "confirmedReturnIds": [
+          "apex-cipher-edistrict-night-return"
+        ]
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-16",
+          "status": "reviewed_with_remaining_candidates",
+          "sourceUrls": [
+            "https://www.ea.com/games/apex-legends/apex-legends/news",
+            "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+            "https://store.steampowered.com/app/1172470/Apex/",
+            "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event",
+            "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends---map-change-update/13858707",
+            "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---0411/13852139",
+            "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-1011/13863420",
+            "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-12-11-2026/13869280",
+            "https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/cipher-patch-notes",
+            "https://steamcommunity.com/ogg/1172470/announcements/detail/680765564125187554",
+            "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392341",
+            "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---011026/13764756",
+            "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392119",
+            "https://xitter.cf/PlayApex/status/2120216184108843110",
+            "https://x.com/PlayApex/status/2120577301029261481",
+            "https://x.com/eajapan/status/2120441403436331118",
+            "https://store.steampowered.com/news/posts/?appids=1172470&feed=steam_community_announcements"
+          ],
+          "summary": "复核「破译天机」首发与补丁章节，整理外卡、轮换、局内信息及密客热修。哥斯拉活动已确认为外卡中的限时地图与补给改动，按 EA 全球公告的 11 月 10 日开放日登记，保留 11 月 11 日官方确认来源。 续核 11 月 10 日与 12 日热修全文，补入宝库、提示与能力修复、双持射速和运输船路径。 深查首发常规角色、枪械、配件、复活及地图修复，另核实 11 月 6 日电流区日夜版替换和 11 月 4 日撤离塔修复。",
+          "remainingCandidates": [
+            "世界边缘宝库首次移除日期待证。EA 于 11 月 10 日确认私房中已经移除。电流区夜版月底返场仍为官方预期。",
+            "首发补丁只公布部分地图修复点位。混合模式后续轮换按官方排期记录。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
     },
     "Fortnite": {
       "coverageStatus": "ongoing_backfill",
-      "recordCount": 46,
+      "recordCount": 56,
       "checkedSources": [
         {
           "sourceUrl": "https://www.fortnite.com/patch-notes/v7-40-content-update",
@@ -1038,6 +1117,111 @@
           "pageComplete": true,
           "coreSectionsComplete": true,
           "remainingCandidates": []
+        },
+        {
+          "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+          "publishedDate": "2026-12-05",
+          "versionLabel": "Infinite 第一赛季 · v44.00",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分第一人称零建造、第七章终幕与 Infinite 连胜机制。核对 44.00、Reload、Blitz、屏障湾地图和赛季任务。",
+          "checkedSections": [
+            "Infinite Royale / Gizmos",
+            "Barrier Bay Beckons",
+            "Gameplay Updates",
+            "New and Returning Arsenal > Wall Walkers",
+            "New and Returning Arsenal / Getting an Infinite-Tier Weapon",
+            "Gizmos / New Sprites"
+          ],
+          "recordIds": [
+            "fortnite-4400-infinite-run",
+            "fortnite-4400-barrier-bay-storm",
+            "fortnite-4400-heals-crowns",
+            "fortnite-4400-wall-walkers",
+            "fortnite-4400-infinite-arsenal",
+            "fortnite-4400-sprite-extraction"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。",
+            "诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。"
+          ]
+        },
+        {
+          "sourceUrl": "https://communities.epicgames.com/thread/v44-00-blitz-royale-update-notes/8Y4E",
+          "publishedDate": "2026-12-05",
+          "versionLabel": "Infinite 第一赛季 · v44.00",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分第一人称零建造、第七章终幕与 Infinite 连胜机制。核对 44.00、Reload、Blitz、屏障湾地图和赛季任务。",
+          "checkedSections": [
+            "Loot Locations / More Changes to Know"
+          ],
+          "recordIds": [
+            "fortnite-4400-blitz-cache"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。",
+            "诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。"
+          ]
+        },
+        {
+          "sourceUrl": "https://communities.epicgames.com/thread/fortnite-reload-44-00-update-notes/610p",
+          "publishedDate": "2026-12-05",
+          "versionLabel": "Infinite 第一赛季 · v44.00",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分第一人称零建造、第七章终幕与 Infinite 连胜机制。核对 44.00、Reload、Blitz、屏障湾地图和赛季任务。",
+          "checkedSections": [
+            "New Features / Reload Loot Pool Updates / Bug Fixes"
+          ],
+          "recordIds": [
+            "fortnite-4400-reload-loot"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。",
+            "诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。"
+          ]
+        },
+        {
+          "sourceUrl": "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+          "publishedDate": "2026-11-21",
+          "versionLabel": "夺宝猎人 · 船长日",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分第一人称零建造、第七章终幕与 Infinite 连胜机制。核对 44.00、Reload、Blitz、屏障湾地图和赛季任务。",
+          "checkedSections": [
+            "Captain’s Day"
+          ],
+          "recordIds": [
+            "fortnite-treasure-captain-oscar"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。",
+            "诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。"
+          ]
+        },
+        {
+          "sourceUrl": "https://communities.epicgames.com/thread/captains-day-november-29/hL2S",
+          "publishedDate": "2026-11-28",
+          "versionLabel": "夺宝猎人 · 船长日",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分第一人称零建造、第七章终幕与 Infinite 连胜机制。核对 44.00、Reload、Blitz、屏障湾地图和赛季任务。",
+          "checkedSections": [
+            "Captain’s Day"
+          ],
+          "recordIds": [
+            "fortnite-treasure-captain-week5"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。",
+            "诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。"
+          ]
         }
       ],
       "remainingCandidates": [
@@ -1050,32 +1234,67 @@
         "v8.00：火山喷气口、熔岩、POI、标记、声音、移动端和物资池；STW 职业重做另待整理。",
         "v26.30：木桩霰弹枪、吸血刀、南瓜发射器、糖果、强化回归、Quick Weapon；皮肤和奖励属局外，Horde Rush 已有父卡。"
       ],
-      "nextRange": "已核对 43.00 首发、闪电战物资及 43.10 竞技场、乐高和折叠屏条款。初音未来与重音特托活动已补证。43.10 诅咒寻宝第二场、道具未公告数值及后续轮换待证。",
+      "nextRange": "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。 诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。",
       "notes": "本轮新增 8 个历史道具／载具对象记录，不新增模式。直接 HTTP 抓取遇到官网校验页，机制通过可读取的官方页面核对；不把校验页当正文归档。",
       "latestScan": {
-        "attemptedAt": "2026-11-16",
+        "attemptedAt": "2026-12-07",
         "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://www.fortnite.com/@epic/battle-royale",
-          "https://communities.epicgames.com/thread/set-sail-for-fortnite-treasure-hunters-the-greatest-adventure-of-all-time/Pmud",
-          "https://communities.epicgames.com/thread/v43-10-fortnite-treasure-hunters-update-notes/CoOG",
-          "https://communities.epicgames.com/thread/fixes-and-improvements-in-v43-10/gpbV/",
-          "https://www.fortnite.com/%40epic/battle-royale?lang=en-US",
-          "https://x.com/FortniteStatus/status/2121692137045852501",
-          "https://communities.epicgames.com/thread/v43-00-blitz-royale-update-notes/RnOd",
-          "https://communities.epicgames.com/thread/fortnite-arenas-43-10-update-notes/xeom",
-          "https://communities.epicgames.com/thread/captains-day-miku-and-teto-november-15/J6yA",
-          "https://status.epicgames.com/incidents/npy10q9x5m8d",
-          "https://status.epicgames.com/incidents/mpp1cbb204zr",
-          "https://www.toei-animation.com/one-piece-fortnite-2026/"
+          "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+          "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+          "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+          "https://communities.epicgames.com/thread/out-of-time-chapter-finale-plus-community-day-dec-5/Uyk7/",
+          "https://communities.epicgames.com/thread/v44-00-blitz-royale-update-notes/8Y4E",
+          "https://communities.epicgames.com/thread/fortnite-reload-44-00-update-notes/610p",
+          "https://www.youtube.com/watch?v=fK9Yatl18Rk",
+          "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+          "https://communities.epicgames.com/thread/captains-day-november-29/hL2S"
         ],
-        "summary": "补核首发机制与闪电战物资、竞技场双排、乐高及折叠屏修复，确认初音未来和重音特托船长日。 同步核对五项联动道具的公开媒体包并接入主题道具页。",
+        "summary": "区分第一人称零建造、第七章终幕与 Infinite 连胜机制。核对 44.00、Reload、Blitz、屏障湾地图和赛季任务。",
         "remainingCandidates": [
-          "已确认初音未来与重音特托活动期。诅咒寻宝第二场缺独立上线证据。",
-          "继续核实官方未公布的逐对象数值和媒体素材。"
+          "11 月 22、29 日船长日已收官方活动表，两个单项掉落的实装时间仍待独立确认。",
+          "诅咒寻宝第二场、后续轮换精灵和未公布的逐对象数值待核。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
-      }
+        "confirmedExistingIds": [],
+        "addedRecordIds": [
+          "fortnite-4400-infinite-run",
+          "fortnite-4400-barrier-bay-storm",
+          "fortnite-4400-heals-crowns",
+          "fortnite-4400-wall-walkers",
+          "fortnite-4400-infinite-arsenal",
+          "fortnite-4400-sprite-extraction",
+          "fortnite-4400-blitz-cache",
+          "fortnite-4400-reload-loot",
+          "fortnite-treasure-captain-oscar",
+          "fortnite-treasure-captain-week5"
+        ]
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-16",
+          "status": "reviewed_with_remaining_candidates",
+          "sourceUrls": [
+            "https://www.fortnite.com/@epic/battle-royale",
+            "https://communities.epicgames.com/thread/set-sail-for-fortnite-treasure-hunters-the-greatest-adventure-of-all-time/Pmud",
+            "https://communities.epicgames.com/thread/v43-10-fortnite-treasure-hunters-update-notes/CoOG",
+            "https://communities.epicgames.com/thread/fixes-and-improvements-in-v43-10/gpbV/",
+            "https://www.fortnite.com/%40epic/battle-royale?lang=en-US",
+            "https://x.com/FortniteStatus/status/2121692137045852501",
+            "https://communities.epicgames.com/thread/v43-00-blitz-royale-update-notes/RnOd",
+            "https://communities.epicgames.com/thread/fortnite-arenas-43-10-update-notes/xeom",
+            "https://communities.epicgames.com/thread/captains-day-miku-and-teto-november-15/J6yA",
+            "https://status.epicgames.com/incidents/npy10q9x5m8d",
+            "https://status.epicgames.com/incidents/mpp1cbb204zr",
+            "https://www.toei-animation.com/one-piece-fortnite-2026/"
+          ],
+          "summary": "补核首发机制与闪电战物资、竞技场双排、乐高及折叠屏修复，确认初音未来和重音特托船长日。 同步核对五项联动道具的公开媒体包并接入主题道具页。",
+          "remainingCandidates": [
+            "已确认初音未来与重音特托活动期。诅咒寻宝第二场缺独立上线证据。",
+            "继续核实官方未公布的逐对象数值和媒体素材。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
     },
     "Free Fire": {
       "coverageStatus": "ongoing_historical_backfill",
@@ -8118,7 +8337,7 @@
           }
         }
       ],
-      "nextRange": "恢复 AGENTS.md 指定 free-fire-patch-dossiers.md 后，继续 Storm Arena、后续补丁和历史双线；现有详录不改。",
+      "nextRange": "本机缺 AGENTS.md 指定的 free-fire-patch-dossiers.md。现有 70 篇保持原样；Storm Arena 的 BR 与 CS 章节及历史补丁留待按双线规程复核。",
       "coverageNote": "已收录各篇详录中的局内内容经逐篇复核；独立玩法与局外内容另列处置。仍有历史缺口，不代表连续或完整历史覆盖。",
       "imageReviewedAt": "2026-09-18",
       "coverCount": 14,
@@ -8454,21 +8673,39 @@
         }
       ],
       "latestScan": {
-        "attemptedAt": "2026-11-15",
-        "status": "blocked_missing_required_reference",
+        "attemptedAt": "2026-12-07",
+        "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://ff.garena.com/en/news/"
+          "https://ff.garena.com/en/news/",
+          "https://ff.garena.com/en/article/1743/",
+          "https://ff.garena.com/en/article/1736/"
         ],
-        "summary": "索引见11月4日 Storm Arena 活动。指定 Free Fire 采集参考在当前 Windows 主机不可读取，仅确认索引可见，未处理公告正文。",
+        "summary": "核对 Garena 新闻。11 月 30 日 Ben 10 合作披露套装及收藏品。11 月 4 日 Storm Arena 的 BR 排名物资奖励与 CS 战绩展示需分别复核。",
         "remainingCandidates": [
-          "恢复 AGENTS.md 指定 free-fire-patch-dossiers.md 后，继续 Storm Arena、后续补丁和历史双线；现有详录不改。"
+          "本机缺 AGENTS.md 指定的 free-fire-patch-dossiers.md。现有 70 篇保持原样；Storm Arena 的 BR 与 CS 章节及历史补丁留待按双线规程复核。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
-      }
+        "confirmedExistingIds": [],
+        "addedRecordIds": [],
+        "dossierCount": 70
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-15",
+          "status": "blocked_missing_required_reference",
+          "sourceUrls": [
+            "https://ff.garena.com/en/news/"
+          ],
+          "summary": "索引见11月4日 Storm Arena 活动。指定 Free Fire 采集参考在当前 Windows 主机不可读取，仅确认索引可见，未处理公告正文。",
+          "remainingCandidates": [
+            "恢复 AGENTS.md 指定 free-fire-patch-dossiers.md 后，继续 Storm Arena、后续补丁和历史双线；现有详录不改。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
     },
     "PUBG": {
       "coverageStatus": "ongoing_backfill",
-      "recordCount": 23,
+      "recordCount": 30,
       "checkedSources": [
         {
           "sourceUrl": "https://pubg.com/en/news/11136",
@@ -8640,37 +8877,119 @@
             "https://press.krafton.com/PUBG-BATTLEGROUNDS-SETS-THE-STAGE-FOR-K-POP-GROUP-IVE-IN-UPDATE-441",
             "https://x.com/PUBG_Support/status/2120778656071262617"
           ]
+        },
+        {
+          "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+          "publishedDate": "2026-12-01",
+          "versionLabel": "44.2",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分 PC 与主机，检查 44.2 爆破、装备、地图信息、角色操作、地图联动与局内修复。",
+          "checkedSections": [
+            "枪械玩法 > 新武器：连射十字弩",
+            "枪械玩法 > 十字弩",
+            "近战武器处决",
+            "UX/UI > 大地图信息分页优化",
+            "BUG 修复 > 游戏性 / UX/UI"
+          ],
+          "recordIds": [
+            "pubg-442-repeating-crossbow",
+            "pubg-442-crossbow-loot",
+            "pubg-442-melee-execution",
+            "pubg-442-map-info",
+            "pubg-442-match-fixes"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "地狱之战主机档期为 11 月 26 日至 12 月 10 日，缺主机实际开放回执。43.2 主机输入原定 10 月 22 日。",
+            "44.2 主机原定 12 月 10 日。爆破两张场地已有名称与上线证据，尚缺可区分两图的官方配图。"
+          ]
+        },
+        {
+          "sourceUrl": "https://pubg.com/zh-cn/news/11404",
+          "publishedDate": "2026-12-01",
+          "versionLabel": "44.2 · THE SQUAD feat. IVE",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "区分 PC 与主机，检查 44.2 爆破、装备、地图信息、角色操作、地图联动与局内修复。",
+          "checkedSections": [
+            "场景／首秀舞台、出道庆祝咖啡厅",
+            "表情舞台／鸡仔玩偶和翻纸板"
+          ],
+          "recordIds": [
+            "pubg-442-the-squad-locations",
+            "pubg-442-the-squad-boards"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "地狱之战主机档期为 11 月 26 日至 12 月 10 日，缺主机实际开放回执。43.2 主机输入原定 10 月 22 日。",
+            "44.2 主机原定 12 月 10 日。爆破两张场地已有名称与上线证据，尚缺可区分两图的官方配图。"
+          ]
         }
       ],
-      "nextRange": "星际乱斗：地狱之战继续核对电脑端 11 月 18 日与主机 11 月 26 日的实际开放。 电脑 44.2 手柄改动仍待发版。43.2 载具轮盘的先前版本沿历史条目回填。",
+      "nextRange": "地狱之战主机档期为 11 月 26 日至 12 月 10 日，缺主机实际开放回执。43.2 主机输入原定 10 月 22 日。 44.2 主机原定 12 月 10 日。爆破两张场地已有名称与上线证据，尚缺可区分两图的官方配图。",
       "latestScan": {
-        "attemptedAt": "2026-11-16",
+        "attemptedAt": "2026-12-07",
         "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://pubg.com/en/news",
-          "https://www.pubg.com/en/news/11338",
-          "https://pubg.com/en/news/11337?category=dev_notes",
-          "https://pubg.com/en/news/11336?category=notice",
-          "https://pubg.com/en/events/notice/11328",
-          "https://www.pubg.com/zh-cn/news/11338",
-          "https://www.pubg.com/zh-cn/news/11307",
-          "https://www.pubg.com/en/news/11336?category=notice",
-          "https://press.krafton.com/PUBG-BATTLEGROUNDS-SETS-THE-STAGE-FOR-K-POP-GROUP-IVE-IN-UPDATE-441",
-          "https://x.com/PUBG_Support/status/2120778656071262617",
-          "https://x.com/PUBG_Support/status/2120337653531107715",
-          "https://x.com/PUBG_Support/status/2119667229944111574"
+          "https://pubg.com/zh-cn/news/11419",
+          "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+          "https://x.com/PUBG/status/2122978265967087671",
+          "https://x.com/PUBG/status/2110297283367456910",
+          "https://pubg.com/zh-cn/news/11404"
         ],
-        "summary": "完成 44.1 局内正文复核及 IVE 联动交互，确认两平台版本上线与 PC 语音热修。地区匹配时段保留在覆盖索引。",
+        "summary": "区分 PC 与主机，检查 44.2 爆破、装备、地图信息、角色操作、地图联动与局内修复。",
         "remainingCandidates": [
-          "星际乱斗：地狱之战继续核对电脑端 11 月 18 日与主机 11 月 26 日的实际开放。",
-          "电脑 44.2 手柄改动仍待发版。43.2 载具轮盘的先前版本沿历史条目回填。"
+          "地狱之战主机档期为 11 月 26 日至 12 月 10 日，缺主机实际开放回执。43.2 主机输入原定 10 月 22 日。",
+          "44.2 主机原定 12 月 10 日。爆破两张场地已有名称与上线证据，尚缺可区分两图的官方配图。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
-      }
+        "confirmedExistingIds": [
+          "pubg-update-43-2-radial-2026-10-14",
+          "pubg-update-43-2-vehicles-2026-10-14",
+          "pubg-update-43-2-terrain-readability-2026-10-14",
+          "pubg-update-43-2-fixes-2026-10-14",
+          "pubg-update-441-xeno-hell"
+        ],
+        "addedRecordIds": [
+          "pubg-442-repeating-crossbow",
+          "pubg-442-crossbow-loot",
+          "pubg-442-melee-execution",
+          "pubg-442-map-info",
+          "pubg-442-match-fixes",
+          "pubg-442-the-squad-locations",
+          "pubg-442-the-squad-boards"
+        ]
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-16",
+          "status": "reviewed_with_remaining_candidates",
+          "sourceUrls": [
+            "https://pubg.com/en/news",
+            "https://www.pubg.com/en/news/11338",
+            "https://pubg.com/en/news/11337?category=dev_notes",
+            "https://pubg.com/en/news/11336?category=notice",
+            "https://pubg.com/en/events/notice/11328",
+            "https://www.pubg.com/zh-cn/news/11338",
+            "https://www.pubg.com/zh-cn/news/11307",
+            "https://www.pubg.com/en/news/11336?category=notice",
+            "https://press.krafton.com/PUBG-BATTLEGROUNDS-SETS-THE-STAGE-FOR-K-POP-GROUP-IVE-IN-UPDATE-441",
+            "https://x.com/PUBG_Support/status/2120778656071262617",
+            "https://x.com/PUBG_Support/status/2120337653531107715",
+            "https://x.com/PUBG_Support/status/2119667229944111574"
+          ],
+          "summary": "完成 44.1 局内正文复核及 IVE 联动交互，确认两平台版本上线与 PC 语音热修。地区匹配时段保留在覆盖索引。",
+          "remainingCandidates": [
+            "星际乱斗：地狱之战继续核对电脑端 11 月 18 日与主机 11 月 26 日的实际开放。",
+            "电脑 44.2 手柄改动仍待发版。43.2 载具轮盘的先前版本沿历史条目回填。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
     },
     "PUBG Mobile": {
-      "coverageStatus": "not_started",
-      "recordCount": 27,
+      "coverageStatus": "ongoing_backfill",
+      "recordCount": 30,
       "checkedSources": [
         {
           "sourceUrl": "https://pubgmobile.jp/version-4-6-0-patch-notes-20260909/",
@@ -8804,7 +9123,10 @@
             "pubgm-update-47-arctic-hotfix",
             "pubgm-update-47-network-rollback",
             "pubgm-update-47-jp-endgame-voice-fixes",
-            "pubgm-update-47-jp-backpack-icons"
+            "pubgm-update-47-jp-backpack-icons",
+            "pubgm-47-jp-gyro-markers",
+            "pubgm-47-jp-beast-portal",
+            "pubgm-47-jp-seal-city-enemies"
           ],
           "pageComplete": true,
           "coreSectionsComplete": true,
@@ -8819,36 +9141,67 @@
               "disposition": "outside_core_scope_indexed",
               "summary": "纯活动或外观条目留在源文。经典局内部分招牌与车库模型重叠的修复缺点位，运营公告未指出是否改变通路。"
             }
+          ],
+          "followUpReviewedAt": "2026-12-07",
+          "followUpSections": [
+            "修正された現象／11月14日 01:25",
+            "修正された現象／11月14日 01:25、18:37",
+            "バランス調整／11月14日 18:37"
           ]
         }
       ],
-      "nextRange": "跟踪 12 月 3 日艾伦格零度计划、12 月 10 日逃离雪崩、12 月 17 日冰雪节游乐场及水晶球、12 月 31 日跨年活动的实际开放。 PMGC 热气球的单项开放日未公布。冰雪节游乐场通稿和版本公告的开始日期不同，待按实际入口复核。 11 月 13 日公布的日服射击陀螺仪灵敏度改动不即时生效仍列为调查中。",
+      "nextRange": "12 月 10 日逃离雪崩、17 日游乐场及水晶球、31 日跨年音乐喷泉待核实际开放。 PMGC 热气球独立开放日与 12 月 THE SQUAD 合作的具体局内投放待跟踪。",
       "latestScan": {
-        "attemptedAt": "2026-11-16",
+        "attemptedAt": "2026-12-07",
         "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://www.pubgmobile.com/en-US/home.shtml",
-          "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
-          "https://pubgmobile.jp/version-4-7-0-update-notice-20261105/",
+          "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
+          "https://www.youtube.com/watch?v=TtQWu3z-56Y",
           "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
-          "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/pubg-mobile-brings-mythical-creatures-and-frozen-adventures-to-version-4-dot-7-3477708",
-          "https://x.com/PUBGMOBILE/status/2120810348978843936",
-          "https://x.com/PUBGMOBILE/status/2121264316427182309",
-          "https://x.com/PUBGMOBILE/status/2121770156041130064"
+          "https://x.com/PUBGMOBILE/status/2127729072000110768"
         ],
-        "summary": "确认地铁逃生 U-Chapter 0、PvE 海豹市、首批经典规则和钓鱼。补冰雪节、跨年、WOW 局内预告及日服热修。",
+        "summary": "核对 4.7 海岛零度计划实装、日服修正追记和 12 月其余活动的开放窗口。",
         "remainingCandidates": [
-          "跟踪 12 月 3 日艾伦格零度计划、12 月 10 日逃离雪崩、12 月 17 日冰雪节游乐场及水晶球、12 月 31 日跨年活动的实际开放。",
-          "PMGC 热气球的单项开放日未公布。冰雪节游乐场通稿和版本公告的开始日期不同，待按实际入口复核。",
-          "发行商通稿提到经典局内任务投放与挖掘点、部分 Android 16 蓝牙耳机延迟和大厅语音入局，未公开足够的机型、适用范围或单项生效依据。",
-          "11 月 13 日公布的日服射击陀螺仪灵敏度改动不即时生效仍列为调查中。"
+          "12 月 10 日逃离雪崩、17 日游乐场及水晶球、31 日跨年音乐喷泉待核实际开放。",
+          "PMGC 热气球独立开放日与 12 月 THE SQUAD 合作的具体局内投放待跟踪。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
-      }
+        "confirmedExistingIds": [
+          "pubgm-update-47-subzero-storm"
+        ],
+        "addedRecordIds": [
+          "pubgm-47-jp-gyro-markers",
+          "pubgm-47-jp-beast-portal",
+          "pubgm-47-jp-seal-city-enemies"
+        ]
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-16",
+          "status": "reviewed_with_remaining_candidates",
+          "sourceUrls": [
+            "https://www.pubgmobile.com/en-US/home.shtml",
+            "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
+            "https://pubgmobile.jp/version-4-7-0-update-notice-20261105/",
+            "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+            "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/pubg-mobile-brings-mythical-creatures-and-frozen-adventures-to-version-4-dot-7-3477708",
+            "https://x.com/PUBGMOBILE/status/2120810348978843936",
+            "https://x.com/PUBGMOBILE/status/2121264316427182309",
+            "https://x.com/PUBGMOBILE/status/2121770156041130064"
+          ],
+          "summary": "确认地铁逃生 U-Chapter 0、PvE 海豹市、首批经典规则和钓鱼。补冰雪节、跨年、WOW 局内预告及日服热修。",
+          "remainingCandidates": [
+            "跟踪 12 月 3 日艾伦格零度计划、12 月 10 日逃离雪崩、12 月 17 日冰雪节游乐场及水晶球、12 月 31 日跨年活动的实际开放。",
+            "PMGC 热气球的单项开放日未公布。冰雪节游乐场通稿和版本公告的开始日期不同，待按实际入口复核。",
+            "发行商通稿提到经典局内任务投放与挖掘点、部分 Android 16 蓝牙耳机延迟和大厅语音入局，未公开足够的机型、适用范围或单项生效依据。",
+            "11 月 13 日公布的日服射击陀螺仪灵敏度改动不即时生效仍列为调查中。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
     },
     "三角洲行动": {
       "coverageStatus": "ongoing_backfill",
-      "recordCount": 76,
+      "recordCount": 82,
       "checkedSources": [
         {
           "sourceUrl": "https://www.playdeltaforce.com/zh-tw/detail.html?content_id=7e78fb0ea6a9ba447fa8d36aae3289b629a5&father_content_id=3b491764ae264a4be3a95e2ad3cb28263992",
@@ -9362,59 +9715,135 @@
             "唐吉首次任务次数、钓鱼实际任务条件和道具交互有局内影响。摩格团竞结算积分、弹出提示、装饰、周末兑换及军械库展示依各节归入版本背景。",
             "AZ3 常驻写法为英文 Normal 与繁中机密。繁中额外列出手柄仓库和背包不能拖道具的修复。"
           ]
+        },
+        {
+          "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+          "publishedDate": "2026-11-26",
+          "versionLabel": "微光 · 11 月 26–27 日更新",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对 Garena 11 月 20、26 日及 12 月 3 日公告，并交叉复核国服和全球发行方周年、联动活动说明。",
+          "checkedSections": [
+            "OPERATIONS EVENTS > CARDBOARD BOX",
+            "SPECIAL DRINK CRAFTING / BLACK FRIDAY MIXOLOGY SALE",
+            "WARFARE BALANCE ADJUSTMENTS / OPTIMIZATIONS",
+            "OPTIMIZATIONS AND BUG FIXES > Detonation",
+            "OPTIMIZATIONS AND BUG FIXES"
+          ],
+          "recordIds": [
+            "delta-aurora-mgs-containers",
+            "delta-aurora-special-drink",
+            "delta-aurora-warfare-nov26",
+            "delta-aurora-detonation-nov26",
+            "delta-aurora-nov26-operations-map-fixes"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "国服纵横巅峰赛 12 月 11 日、Garena AZ3 超临界 12 月 18 日均留待实际开放核对。",
+            "11 月 26、27 日两批推送未给各修复项的单独生效日。9 月周年鸟巢线索和保险小队的准确实装日仍待证。"
+          ]
+        },
+        {
+          "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/8QP3VB",
+          "publishedDate": "2026-12-03",
+          "versionLabel": "微光 · 12 月 3 日更新",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对 Garena 11 月 20、26 日及 12 月 3 日公告，并交叉复核国服和全球发行方周年、联动活动说明。",
+          "checkedSections": [
+            "BUG FIXES & OPTIMIZATIONS"
+          ],
+          "recordIds": [
+            "delta-aurora-dec03-rope-traps"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "国服纵横巅峰赛 12 月 11 日、Garena AZ3 超临界 12 月 18 日均留待实际开放核对。",
+            "11 月 26、27 日两批推送未给各修复项的单独生效日。9 月周年鸟巢线索和保险小队的准确实装日仍待证。"
+          ]
         }
       ],
-      "nextRange": "国服纵横巅峰赛和 Garena AZ3 超临界的正式开放等待到期核对。 官方已确认国服阿萨拉隐藏行动的水池撤离。哈夫克隐藏行动、常规撤离点及商人的完整改前改后仍待直接资料。 繁中 Garena 预告中的禁图、精锐券与轮换提示仍待繁中正式服证据。 国服 11 月 5 日列为「修复中」的观战、高倍瞄具、保险柜任务和 HRTF 等待完成公告。",
+      "nextRange": "国服纵横巅峰赛 12 月 11 日、Garena AZ3 超临界 12 月 18 日均留待实际开放核对。 11 月 26、27 日两批推送未给各修复项的单独生效日。9 月周年鸟巢线索和保险小队的准确实装日仍待证。",
       "latestScan": {
-        "attemptedAt": "2026-11-16",
+        "attemptedAt": "2026-12-07",
         "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://deltaforce.garena.com/en/news/announcement",
-          "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
-          "https://deltaforce.garena.com/en/news/all/STZAUY",
-          "https://deltaforce.garena.com/en/news/announcement/XZSNPX",
-          "https://www.playdeltaforce.com/en/news/",
-          "https://www.playdeltaforce.com/en/detail/news-dev-blog-brakkesh-20-once-more-across-the-line.html",
-          "https://deltaforce.garena.com/zh_tw/news/all/S88VMH",
-          "https://deltaforce.garena.com/zh_tw/news/system/QYQ96V",
-          "https://steamcommunity.com/games/2507950/announcements/detail/676261964507253471?l=schinese",
-          "https://www.taptap.cn/game-event/13464",
-          "https://news.17173.com/content/11142026/222531678.shtml",
-          "https://steamcommunity.com/games/2507950/announcements/detail/672885536621330891?l=schinese",
-          "https://news.17173.com/content/11132026/121621680.shtml",
-          "https://news.17173.com/content/11162026/001205869.shtml",
-          "https://steamcommunity.com/games/2507950/announcements/detail/676262708841021924?l=schinese",
-          "https://news.17173.com/content/11142026/215915082.shtml",
-          "https://www.taptap.cn/moment/867448406811871439?group_id=531928",
-          "https://www.taptap.cn/moment/867442153855389618?group_id=531928",
-          "https://news.17173.com/content/11112026/134809778.shtml",
-          "https://news.17173.com/content/11122026/222328120.shtml",
-          "https://steamcommunity.com/games/2507950/announcements/detail/676261964507253471?l=english",
-          "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
-          "https://deltaforce.garena.com/en/news/announcement/NDH3YX",
-          "https://deltaforce.garena.com/en/news/all/R7669X",
-          "https://deltaforce.garena.com/en/news/announcement/6JW32E",
-          "https://apps.apple.com/cn/app/id1642894547?platform=vision",
-          "https://www.taptap.cn/moment/845289897227977912?group_id=531928",
-          "https://www.taptap.cn/moment/844959973610881795?group_id=531928",
-          "https://news.xbox.com/en-us/2026/09/25/delta-force-second-anniversary-interview/",
-          "https://deltaforce.garena.com/zh_tw/news/system/KX539B",
-          "https://deltaforce.garena.com/zh_tw/news/system/J5QSCB",
-          "https://deltaforce.garena.com/zh_tw/news/system/QREXDC"
+          "https://deltaforce.garena.com/en/news/announcement/7Q5Y6K",
+          "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+          "https://deltaforce.garena.com/en/news/announcement/8QP3VB",
+          "https://steamcommunity.com/games/2507950/announcements/detail/694271289525799608?l=english",
+          "https://www.youtube.com/post/UgkxSYKD6OJbypivHZ1EHnAq0kh-yHvEOanO",
+          "https://steamcommunity.com/games/2507950/announcements/detail/676265139769442425?l=english"
         ],
-        "summary": "补齐 S12 主补丁的分模式武器与干员数值、胜者为王、全面战场地图、烽火配装和黑潮爆破输入，复查 11 月 12 日热修。 另补巴克什墨镜悬赏与三种烽火地带限时掉落。 国服补齐精锐制式装备券、大红砖返场，另核对胜者为王地图禁用。 国服正篇、活动篇和 11 月 12 日热修逐章复核完成。补黑潮爆破电脑端七胜、曼德尔砖共限、航空箱藏品、巴克什隐藏撤离，并核对任务和配件地区差异。 核对 S11 先行补丁、版本实装与 9 月 10 日热修，补六条地图、规则、移动端及钓鱼变化。 逐段复核 Garena S11 英文主补丁、上线公告和两版 9 月 10 日热修。首发装备、干员、地图和热修资料已接入。",
+        "summary": "核对 Garena 11 月 20、26 日及 12 月 3 日公告，并交叉复核国服和全球发行方周年、联动活动说明。",
         "remainingCandidates": [
-          "国服纵横巅峰赛和 Garena AZ3 超临界的正式开放等待到期核对。",
-          "官方已确认国服阿萨拉隐藏行动的水池撤离。哈夫克隐藏行动、常规撤离点及商人的完整改前改后仍待直接资料。",
-          "繁中 Garena 预告中的禁图、精锐券与轮换提示仍待繁中正式服证据。",
-          "国服 11 月 5 日列为「修复中」的观战、高倍瞄具、保险柜任务和 HRTF 等待完成公告。"
+          "国服纵横巅峰赛 12 月 11 日、Garena AZ3 超临界 12 月 18 日均留待实际开放核对。",
+          "11 月 26、27 日两批推送未给各修复项的单独生效日。9 月周年鸟巢线索和保险小队的准确实装日仍待证。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
-      }
+        "confirmedExistingIds": [
+          "delta-update-s11-anniversary-haavk-investigation"
+        ],
+        "addedRecordIds": [
+          "delta-aurora-mgs-containers",
+          "delta-aurora-special-drink",
+          "delta-aurora-warfare-nov26",
+          "delta-aurora-detonation-nov26",
+          "delta-aurora-nov26-operations-map-fixes",
+          "delta-aurora-dec03-rope-traps"
+        ]
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-16",
+          "status": "reviewed_with_remaining_candidates",
+          "sourceUrls": [
+            "https://deltaforce.garena.com/en/news/announcement",
+            "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+            "https://deltaforce.garena.com/en/news/all/STZAUY",
+            "https://deltaforce.garena.com/en/news/announcement/XZSNPX",
+            "https://www.playdeltaforce.com/en/news/",
+            "https://www.playdeltaforce.com/en/detail/news-dev-blog-brakkesh-20-once-more-across-the-line.html",
+            "https://deltaforce.garena.com/zh_tw/news/all/S88VMH",
+            "https://deltaforce.garena.com/zh_tw/news/system/QYQ96V",
+            "https://steamcommunity.com/games/2507950/announcements/detail/676261964507253471?l=schinese",
+            "https://www.taptap.cn/game-event/13464",
+            "https://news.17173.com/content/11142026/222531678.shtml",
+            "https://steamcommunity.com/games/2507950/announcements/detail/672885536621330891?l=schinese",
+            "https://news.17173.com/content/11132026/121621680.shtml",
+            "https://news.17173.com/content/11162026/001205869.shtml",
+            "https://steamcommunity.com/games/2507950/announcements/detail/676262708841021924?l=schinese",
+            "https://news.17173.com/content/11142026/215915082.shtml",
+            "https://www.taptap.cn/moment/867448406811871439?group_id=531928",
+            "https://www.taptap.cn/moment/867442153855389618?group_id=531928",
+            "https://news.17173.com/content/11112026/134809778.shtml",
+            "https://news.17173.com/content/11122026/222328120.shtml",
+            "https://steamcommunity.com/games/2507950/announcements/detail/676261964507253471?l=english",
+            "https://deltaforce.garena.com/en/news/announcement/PA6CZD",
+            "https://deltaforce.garena.com/en/news/announcement/NDH3YX",
+            "https://deltaforce.garena.com/en/news/all/R7669X",
+            "https://deltaforce.garena.com/en/news/announcement/6JW32E",
+            "https://apps.apple.com/cn/app/id1642894547?platform=vision",
+            "https://www.taptap.cn/moment/845289897227977912?group_id=531928",
+            "https://www.taptap.cn/moment/844959973610881795?group_id=531928",
+            "https://news.xbox.com/en-us/2026/09/25/delta-force-second-anniversary-interview/",
+            "https://deltaforce.garena.com/zh_tw/news/system/KX539B",
+            "https://deltaforce.garena.com/zh_tw/news/system/J5QSCB",
+            "https://deltaforce.garena.com/zh_tw/news/system/QREXDC"
+          ],
+          "summary": "补齐 S12 主补丁的分模式武器与干员数值、胜者为王、全面战场地图、烽火配装和黑潮爆破输入，复查 11 月 12 日热修。 另补巴克什墨镜悬赏与三种烽火地带限时掉落。 国服补齐精锐制式装备券、大红砖返场，另核对胜者为王地图禁用。 国服正篇、活动篇和 11 月 12 日热修逐章复核完成。补黑潮爆破电脑端七胜、曼德尔砖共限、航空箱藏品、巴克什隐藏撤离，并核对任务和配件地区差异。 核对 S11 先行补丁、版本实装与 9 月 10 日热修，补六条地图、规则、移动端及钓鱼变化。 逐段复核 Garena S11 英文主补丁、上线公告和两版 9 月 10 日热修。首发装备、干员、地图和热修资料已接入。",
+          "remainingCandidates": [
+            "国服纵横巅峰赛和 Garena AZ3 超临界的正式开放等待到期核对。",
+            "官方已确认国服阿萨拉隐藏行动的水池撤离。哈夫克隐藏行动、常规撤离点及商人的完整改前改后仍待直接资料。",
+            "繁中 Garena 预告中的禁图、精锐券与轮换提示仍待繁中正式服证据。",
+            "国服 11 月 5 日列为「修复中」的观战、高倍瞄具、保险柜任务和 HRTF 等待完成公告。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
     },
     "和平精英": {
       "coverageStatus": "ongoing_backfill",
-      "recordCount": 37,
+      "recordCount": 47,
       "checkedSources": [
         {
           "sourceUrl": "https://apps.apple.com/cn/app/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1/id1321803705?platform=vision",
@@ -9598,34 +10027,744 @@
             "hpjy-update-13913-hotfix-nov13"
           ],
           "remainingCandidates": []
+        },
+        {
+          "sourceUrl": "https://gp.qq.com/gicp/news/1134/18955133.html",
+          "publishedDate": "2026-11-17",
+          "versionLabel": "1.39.13 热更",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对腾讯 11 月 17 日至 12 月 4 日四篇逐日热更，记录主题、地铁逃生、古墓、超体与团竞；11 月 15 日官方账号确认周末活动。",
+          "checkedSections": [
+            "11 月 18 日／主题玩法",
+            "11 月 18 日／地铁逃生玩法",
+            "11 月 20 日／团队竞技玩法"
+          ],
+          "recordIds": [
+            "hpjy-13913-altay-nov18",
+            "hpjy-13913-metro-nov18",
+            "hpjy-13913-mutation-key"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "装甲对决、战蛛、商人和周末空投已有开放后证据，准确首开日仍待核。暴富空投品质及个人配额的官方表述仍有差异。",
+            "死斗演练场需官方实装回执；钻石场原文另列后续开放。CH.15 周期宝箱和装备仍需逐项核实。"
+          ]
+        },
+        {
+          "sourceUrl": "https://gp.qq.com/gicp/news/1134/18959424.html",
+          "publishedDate": "2026-11-23",
+          "versionLabel": "1.39.13 热更",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对腾讯 11 月 17 日至 12 月 4 日四篇逐日热更，记录主题、地铁逃生、古墓、超体与团竞；11 月 15 日官方账号确认周末活动。",
+          "checkedSections": [
+            "11 月 23 日／古墓迷途玩法",
+            "11 月 25 日／主题玩法"
+          ],
+          "recordIds": [
+            "hpjy-13913-tomb-vendor",
+            "hpjy-13913-snowboard-cooldown"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "装甲对决、战蛛、商人和周末空投已有开放后证据，准确首开日仍待核。暴富空投品质及个人配额的官方表述仍有差异。",
+            "死斗演练场需官方实装回执；钻石场原文另列后续开放。CH.15 周期宝箱和装备仍需逐项核实。"
+          ]
+        },
+        {
+          "sourceUrl": "https://gp.qq.com/gicp/news/1134/18963780.html",
+          "publishedDate": "2026-11-30",
+          "versionLabel": "1.39.13 热更",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对腾讯 11 月 17 日至 12 月 4 日四篇逐日热更，记录主题、地铁逃生、古墓、超体与团竞；11 月 15 日官方账号确认周末活动。",
+          "checkedSections": [
+            "经典模式－海岛地图",
+            "地铁逃生玩法",
+            "超体对抗玩法／时空魅影",
+            "超体对抗玩法／孤胆枪手"
+          ],
+          "recordIds": [
+            "hpjy-13913-island-traversal",
+            "hpjy-13913-metro-nov30",
+            "hpjy-13913-phantom-decoy",
+            "hpjy-13913-gunslinger-dodge"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "remainingCandidates": [
+            "装甲对决、战蛛、商人和周末空投已有开放后证据，准确首开日仍待核。暴富空投品质及个人配额的官方表述仍有差异。",
+            "死斗演练场需官方实装回执；钻石场原文另列后续开放。CH.15 周期宝箱和装备仍需逐项核实。"
+          ]
+        },
+        {
+          "sourceUrl": "https://gp.qq.com/gicp/news/1134/18966451.html",
+          "publishedDate": "2026-12-04",
+          "versionLabel": "1.39.13 热更",
+          "reviewedAt": "2026-12-07",
+          "reviewScope": "核对腾讯 11 月 17 日至 12 月 4 日四篇逐日热更，记录主题、地铁逃生、古墓、超体与团竞；11 月 15 日官方账号确认周末活动。",
+          "checkedSections": [
+            "主题玩法"
+          ],
+          "recordIds": [
+            "hpjy-13913-footstep-markers"
+          ],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "remainingCandidates": []
         }
       ],
-      "nextRange": "装甲对决与死斗演练场有 11 月 14 日计划。仍待官方当日入口或正式服记录确认实际首开。 死斗竞技·钻石场的独立小节写明具体时间以后续官方公告为准，暂无确切首开窗口。 地铁常规场战蛛、CH.15 周期道具及暴富空投的首开和实装数值待核。已记录排期及 App Store 与官网对配额的差异。",
+      "nextRange": "装甲对决、战蛛、商人和周末空投已有开放后证据，准确首开日仍待核。暴富空投品质及个人配额的官方表述仍有差异。 死斗演练场需官方实装回执；钻石场原文另列后续开放。CH.15 周期宝箱和装备仍需逐项核实。",
       "latestScan": {
-        "attemptedAt": "2026-11-16",
+        "attemptedAt": "2026-12-07",
         "status": "reviewed_with_remaining_candidates",
         "sourceUrls": [
-          "https://gp.qq.com/",
-          "https://apps.apple.com/cn/app/id1321803705",
-          "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
-          "https://www.sina.cn/news/detail/5364077218235818.html",
-          "https://www.sina.cn/news/detail/5364475131595057.html",
-          "https://www.sina.cn/news/detail/5364837523655644.html",
-          "https://gp.qq.com/gicp/news/1134/18949560.html",
-          "https://gp.qq.com/gicp/news/1134/18946510.html",
-          "https://gp.qq.com/gicp/news/1134/18950340.html",
-          "https://www.bilibili.com/video/BV1riW66VEC7/",
-          "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3762764246384641",
-          "https://gp.qq.com/gicp/news/1134/18942594.html",
-          "https://www.taptap.cn/app/70056/topic?type=official"
+          "https://gp.qq.com/gicp/news/1134/18955133.html",
+          "https://gp.qq.com/gicp/news/1134/18959424.html",
+          "https://gp.qq.com/gicp/news/1134/18963780.html",
+          "https://gp.qq.com/gicp/news/1134/18966451.html",
+          "https://www.sina.cn/news/detail/5365556173867361.html",
+          "https://gp.qq.com/gicp/news/1134/18949560.html"
         ],
-        "summary": "取得腾讯正式服完整补丁与三日热更。补智能伙伴、地铁、经典、古墓、超体和冰封列车。核对货港与钻石场，并保留地铁分批上线证据差异。 续核安全与性能章节，补团竞提前结束、局内语音拦截和弱网命中规则，并分来源写清暴富空投配额。",
+        "summary": "核对腾讯 11 月 17 日至 12 月 4 日四篇逐日热更，记录主题、地铁逃生、古墓、超体与团竞；11 月 15 日官方账号确认周末活动。",
         "remainingCandidates": [
-          "装甲对决与死斗演练场有 11 月 14 日计划。仍待官方当日入口或正式服记录确认实际首开。",
-          "死斗竞技·钻石场的独立小节写明具体时间以后续官方公告为准，暂无确切首开窗口。",
-          "地铁常规场战蛛、CH.15 周期道具及暴富空投的首开和实装数值待核。已记录排期及 App Store 与官网对配额的差异。"
+          "装甲对决、战蛛、商人和周末空投已有开放后证据，准确首开日仍待核。暴富空投品质及个人配额的官方表述仍有差异。",
+          "死斗演练场需官方实装回执；钻石场原文另列后续开放。CH.15 周期宝箱和装备仍需逐项核实。"
         ],
-        "report": "docs/daily-update-2026-11-15.md"
+        "confirmedExistingIds": [
+          "hpjy-update-13913-metro-spider",
+          "hpjy-update-13913-metro-wandering-trader",
+          "hpjy-update-13913-metro-drops"
+        ],
+        "addedRecordIds": [
+          "hpjy-13913-altay-nov18",
+          "hpjy-13913-metro-nov18",
+          "hpjy-13913-mutation-key",
+          "hpjy-13913-tomb-vendor",
+          "hpjy-13913-snowboard-cooldown",
+          "hpjy-13913-island-traversal",
+          "hpjy-13913-metro-nov30",
+          "hpjy-13913-phantom-decoy",
+          "hpjy-13913-gunslinger-dodge",
+          "hpjy-13913-footstep-markers"
+        ]
+      },
+      "scanHistory": [
+        {
+          "attemptedAt": "2026-11-16",
+          "status": "reviewed_with_remaining_candidates",
+          "sourceUrls": [
+            "https://gp.qq.com/",
+            "https://apps.apple.com/cn/app/id1321803705",
+            "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+            "https://www.sina.cn/news/detail/5364077218235818.html",
+            "https://www.sina.cn/news/detail/5364475131595057.html",
+            "https://www.sina.cn/news/detail/5364837523655644.html",
+            "https://gp.qq.com/gicp/news/1134/18949560.html",
+            "https://gp.qq.com/gicp/news/1134/18946510.html",
+            "https://gp.qq.com/gicp/news/1134/18950340.html",
+            "https://www.bilibili.com/video/BV1riW66VEC7/",
+            "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3762764246384641",
+            "https://gp.qq.com/gicp/news/1134/18942594.html",
+            "https://www.taptap.cn/app/70056/topic?type=official"
+          ],
+          "summary": "取得腾讯正式服完整补丁与三日热更。补智能伙伴、地铁、经典、古墓、超体和冰封列车。核对货港与钻石场，并保留地铁分批上线证据差异。 续核安全与性能章节，补团竞提前结束、局内语音拦截和弱网命中规则，并分来源写清暴富空投配额。",
+          "remainingCandidates": [
+            "装甲对决与死斗演练场有 11 月 14 日计划。仍待官方当日入口或正式服记录确认实际首开。",
+            "死斗竞技·钻石场的独立小节写明具体时间以后续官方公告为准，暂无确切首开窗口。",
+            "地铁常规场战蛛、CH.15 周期道具及暴富空投的首开和实装数值待核。已记录排期及 App Store 与官网对配额的差异。"
+          ],
+          "report": "docs/daily-update-2026-11-15.md"
+        }
+      ]
+    },
+    "守望先锋": {
+      "coverageStatus": "ongoing_backfill",
+      "recordCount": 9,
+      "checkedSources": [
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/02",
+          "publishedDate": "2026-02-09",
+          "versionLabel": "黑爪之治第 1 赛季（2026-02-10）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "通读第 1 赛季补丁中的沟通标记、高级信息关键词、交锋移出快速、直布罗陀改造与 10 类子职责被动章节。",
+          "checkedSections": [
+            "Comms/Ping Updates",
+            "Advanced Info Panel",
+            "Core Game Modes > Clash Removed",
+            "Map Updates > Gibraltar",
+            "Heroes Update: Sub Roles"
+          ],
+          "recordIds": [
+            "ow-update-subrole-passives-2026-02-10"
+          ],
+          "remainingCandidates": [
+            "直布罗陀三段区域改造、快速表扬（Praise）沟通轮与 5 名首发新英雄逐项数值可按对象继续拆卡。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "timingReview": "2026-02-09 发布补丁说明，确认于 2026-02-10 随第 1 赛季上线。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/2357570/view/498351387739951642",
+          "publishedDate": "2026-04-16",
+          "versionLabel": "黑爪之治第 2 赛季：巅峰",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核对第 2 赛季南极半岛三张子图重做、Sierra 上线、赛后嘉奖投票与威能小型刷新章节。",
+          "checkedSections": [
+            "New DPS Hero: Sierra",
+            "Post Match Accolades",
+            "Antarctic Peninsula Map Rework",
+            "Stadium Report",
+            "Perks Mini Refresh"
+          ],
+          "recordIds": [
+            "ow-update-antarctic-peninsula-rework-2026-04-14"
+          ],
+          "remainingCandidates": [
+            "Sierra 锚点无人机机制与第 2 赛季威能并入基础技能项可后续单拆。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "timingReview": "第 2 赛季于 2026-04-14 正式上线，4 月 16 日官方专题补充子图改造明细。"
+        },
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/06",
+          "publishedDate": "2026-06-16",
+          "versionLabel": "黑爪之治第 3 赛季（2026-06-16 & 06-30）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核对 6 月 16 日新混合图霓虹交汇处、新英雄紫音、竞技第 5 禁用槽全场禁用、角斗领域绿洲城大学及 6 月 30 日社区造物街机补丁。",
+          "checkedSections": [
+            "New Hero: Shion",
+            "New Map: Neon Junction",
+            "Competitive Play Updates > Hero Bans",
+            "Stadium Updates > New Stadium Map - Oasis University",
+            "June 30 > Community Crafted"
+          ],
+          "recordIds": [
+            "ow-update-tokyo-neon-junction-lobby-ban-2026-06-16"
+          ],
+          "remainingCandidates": [
+            "角斗领域第 3 赛季各英雄异能重做及 6 月 30 日社区造物限时模式可后续扩充。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "timingReview": "2026-06-16 第 3 赛季补丁当日生效。"
+        },
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/07",
+          "publishedDate": "2026-07-30",
+          "versionLabel": "2026 年 7 月正式服补丁集（07-01 / 07-02 / 07-14 / 07-28 / 07-30）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "逐篇核完 2026 年 7 月全部 5 次更新，重点整理 7 月 14 日季中英雄威能、角斗领域交锋提速与物品改动，以及 7 月 30 日 6v6 骇入快速比赛减疗与子职责测试。",
+          "checkedSections": [
+            "July 30 > Limited-Time Mode Specific Updates",
+            "July 28 > Competitive & Bug Fixes",
+            "July 14 > Hero Updates & Stadium Updates",
+            "July 2 > Shion Hotfix",
+            "July 1 > Community Crafted Challenges"
+          ],
+          "recordIds": [
+            "ow-update-july14-stadium-clash-and-gadgets-2026-07-14",
+            "ow-update-july-midseason-perks-and-6v6-sustain-2026-07-30"
+          ],
+          "remainingCandidates": [
+            "7 月 14 日角斗领域单个英雄异能微调保留在版本索引范围内。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "各小节分别于 2026-07-14 与 2026-07-30 当日实装。"
+        },
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08",
+          "publishedDate": "2026-08-11",
+          "versionLabel": "黑爪之治第 4 赛季：釜山英雄（2026-08-11）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "通读第 4 赛季新重装 D.Mon、三张地图翻新、局内战斗状态反馈 HUD、翡翠段位、组队竞逐与英雄威能调整。",
+          "checkedSections": [
+            "New Tank Hero: D.Mon",
+            "Map Reworks: Paraíso, Eichenwalde, Busan",
+            "In-Combat Feedback Improvements",
+            "Competitive Play Updates > Emerald & Team Drives",
+            "Hero Updates"
+          ],
+          "recordIds": [
+            "ow-update-s4-map-reworks-and-combat-hud-2026-08-11"
+          ],
+          "remainingCandidates": [
+            "D.Mon 完整技能数值与 8 月 12/14 日两次热修可单立新英雄档案。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": false,
+          "timingReview": "2026-08-11 随第 4 赛季上线。"
+        },
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10",
+          "publishedDate": "2026-10-06",
+          "versionLabel": "黑爪之治第 5 赛季：暗红之律（2026-10-06 & 10-13）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "通读第 5 赛季万圣节疯狂谜影模式、新运载图格里姆火山、血律、路霸与黑影重做、全局受击体积及 10 月 13 日热修。",
+          "checkedSections": [
+            "New Arcade Gamemode - Mystery Madness: Graveyard Games",
+            "Hero Updates > General",
+            "Hero Reworks > Roadhog & Sombra",
+            "Hero Hit Volumes",
+            "October 13 > Hotfix Update"
+          ],
+          "recordIds": [
+            "ow-update-s5-grimsvotn-sombra-roadhog-rework-2026-10-06"
+          ],
+          "remainingCandidates": [
+            "支援新英雄血律（Doctrine）单人机制卡及全英雄受击体积明细表可后续拆分。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-10-06 上线第 5 赛季，疯狂谜影模式已另行收入 modes。"
+        },
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11",
+          "publishedDate": "2026-11-03",
+          "versionLabel": "2026 年 11 月正式服补丁集（11-03 / 11-05 / 11-16）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核完 11 月全部 3 次更新，收录团队光环受众计数 UI、黑影/渣客女王调整与 11 月 5 日破坏球抓钩加速上限改动。",
+          "checkedSections": [
+            "November 3 > Hero Updates & Stadium Updates",
+            "November 5 > Wrecking Ball",
+            "November 16 > Competitive Play Updates"
+          ],
+          "recordIds": [
+            "ow-update-nov-midseason-aura-ui-and-grapple-2026-11-05"
+          ],
+          "remainingCandidates": [
+            "角斗领域 6 名英雄异能数值微调留作版本备查。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "分别于 2026-11-03、11-05、11-16 生效。"
+        },
+        {
+          "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12",
+          "publishedDate": "2026-12-03",
+          "versionLabel": "2026-12-03 热修补丁",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核完截至 2026-12-06 的 12 月全部补丁正文（地图投票降权回退与压倒性票差调整）。",
+          "checkedSections": [
+            "Overwatch Retail Patch Notes – December 3, 2026 > Map Voting"
+          ],
+          "recordIds": [
+            "ow-update-dec3-map-voting-variety-2026-12-03"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-12-03 热修即日生效。"
+        }
+      ]
+    },
+    "Deadlock": {
+      "coverageStatus": "ongoing_backfill",
+      "recordCount": 9,
+      "checkedSources": [
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342692003",
+          "publishedDate": "2026-06-30",
+          "versionLabel": "Minor Update - 06-30-2026",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核对不稳定裂隙与灵魂瓮拆分、恩赐表重做、终极技能冷却与反补比例调整。",
+          "checkedSections": [
+            "[ Urn / King of the Hill ]",
+            "[ General ]",
+            "[ Items ]",
+            "[ Heroes ]"
+          ],
+          "recordIds": [
+            "deadlock-update-unstable-rift-and-urn-split-2026-06-30"
+          ],
+          "remainingCandidates": [
+            "单英雄技能微调按后续英雄档案拆分。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-06-30 当日实装。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342696590",
+          "publishedDate": "2026-07-09",
+          "versionLabel": "Minor Update - 07-09-2026",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核对 7 月上旬灵魂瓮移速/语音暴露调整、裂隙士兵双抗与建筑赏金分成改动（含 07-01 Shiv 小补丁核查）。",
+          "checkedSections": [
+            "Urn & Unstable Rift",
+            "Objectives Bounty Split",
+            "Heroes"
+          ],
+          "recordIds": [
+            "deadlock-update-july9-urn-and-rift-tuning-2026-07-09"
+          ],
+          "remainingCandidates": [
+            "守门人、掘墓人、漂泊者等英雄单项数值微调留待英雄维度整理。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-07-09 当日实装。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198855508",
+          "publishedDate": "2026-07-28",
+          "versionLabel": "Minor Update - 07-28-2026",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核对 7 月下旬基地魂球分摊、回响碎片动态冷却、灵焰改单体及狂怒恍惚开火免减速等机制改动。",
+          "checkedSections": [
+            "[ General ]",
+            "[ Items ]",
+            "[ Heroes ]"
+          ],
+          "recordIds": [
+            "deadlock-update-july28-echo-shard-spirit-burn-2026-07-28"
+          ],
+          "remainingCandidates": [
+            "其余常规装备数值与英雄冷却微调留作版本备查。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-07-28 当日实装。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198854910",
+          "publishedDate": "2026-07-30",
+          "versionLabel": "Matchmaking Update（2026-07-30）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整通读标准与排位拆分、11 大段位、英雄胜场准入、赛前准备区单次盲换与初始锁线及弃赛规则。",
+          "checkedSections": [
+            "STANDARD MODE",
+            "RANKED MODE",
+            "UPDATED RANKS & BADGES",
+            "ELIGIBILITY AND SEASONS",
+            "ENTERING A MATCH AND HERO SELECTION",
+            "ABANDONS & PENALTIES"
+          ],
+          "recordIds": [
+            "deadlock-update-july30-ranked-pregame-swap-2026-07-30"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-07-30 即时上线，排位模式本体同步建入 modes。"
+        },
+        {
+          "sourceUrl": "https://www.playdeadlock.com/cityneversleeps",
+          "publishedDate": "2026-09-29",
+          "versionLabel": "City Never Sleeps（2026-09-29）",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整解析官方专题全部语言包小节：三线四街区地标、祟灵野怪、钟楼/下沉广场/治疗零食/蒸汽喷口、限时黑市掮客、新血条、事件流、商店筛选、标记系统、无障碍与沙盒工具。",
+          "checkedSections": [
+            "Lanes & 4 Districts",
+            "Haunts",
+            "The new Must-Do's of the City",
+            "The Broker",
+            "New Healthbars & HUD Enhancements",
+            "The Shop & Pings",
+            "Additional Update Notes"
+          ],
+          "recordIds": [
+            "deadlock-update-cns-cursed-apple-haunts-pois-2026-09-29",
+            "deadlock-update-cns-broker-hud-and-shop-2026-09-29"
+          ],
+          "remainingCandidates": [
+            "10 月陆续投票放出的鼠王、芭芭、所罗门、空骨丹尼、薇奥莱特、亥芮护士 6 名新英雄可按角色补齐专题。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-09-29 上线，掮客街头现身为首名新英雄（10 月 2 日）登场前的短期机制。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680765564125186045",
+          "publishedDate": "2026-10-30",
+          "versionLabel": "Halloween 2026 + Gameplay Update",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "核对万圣节糖果坩埚限时交互、中区头目三水晶复生石重做、隧道移速与蒸汽喷口耐力恢复及来去无踪伏击改版。",
+          "checkedSections": [
+            "Halloween Cauldrons",
+            "Gameplay Update > General",
+            "Items",
+            "Heroes",
+            "Street Brawl"
+          ],
+          "recordIds": [
+            "deadlock-update-oct30-halloween-cauldrons-and-midboss-2026-10-30"
+          ],
+          "remainingCandidates": [
+            "来去无踪（Shadow Weave）伏击蓄力改版及不治魔咒递减叠加可按物品拆卡。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-10-30 生效，万圣节活动至 11 月 2 日结束。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678032838",
+          "publishedDate": "2026-11-26",
+          "versionLabel": "Minor Update - 11-26-2026",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "通读 11 月 26 日大型机制补丁：基础生命转恩赐、富人追赶灵魂分流、复生石驱散与平分、增减伤全局递减叠乘、空跳宏惩罚、HUD 耐力空跳指示与街头乱斗更新。",
+          "checkedSections": [
+            "[ General ]",
+            "[ Items ]",
+            "[ Heroes ]"
+          ],
+          "recordIds": [
+            "deadlock-update-nov26-boon-health-comeback-damage-amp-2026-11-26"
+          ],
+          "remainingCandidates": [
+            "阿波罗「还击」机制重做及沙盒 16 项人机实战演练（Bot Drills）可后续单列。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-11-26 当日实装。"
+        },
+        {
+          "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678033485",
+          "publishedDate": "2026-11-30",
+          "versionLabel": "Minor Update 11-29 & 11-30-2026",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "合并核完截至 2026-12-06 的最后两次更新（11-29 与 11-30）：中区头目咆哮动态血线、复生石 6.5 秒降落、士兵 10 分钟后推塔增伤、不稳定裂隙抗性移除及排位 30 分解锁。",
+          "checkedSections": [
+            "Minor Update - 11-29-2026",
+            "Minor Update - 11-30-2026"
+          ],
+          "recordIds": [
+            "deadlock-update-nov29-30-midboss-roar-and-trooper-obj-2026-11-30"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "分别于 UTC 2026-11-30 02:04 与 15:26 发布生效。"
+        }
+      ]
+    },
+    "无畏契约": {
+      "coverageStatus": "ongoing_backfill",
+      "recordCount": 9,
+      "checkedSources": [
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+          "publishedDate": "2026-06-23",
+          "versionLabel": "13.00 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "通读 V26 第四幕大版本：哨卫集体加强、先锋冷却回调、新图巅峰（Summit）、回防模式（Retake）与匪徒手枪调优。",
+          "checkedSections": [
+            "AGENTS UPDATES",
+            "COMPETITIVE UPDATES",
+            "MAP UPDATES > SUMMIT",
+            "MODES UPDATES > RETAKE",
+            "WEAPONS UPDATES > Bandit"
+          ],
+          "recordIds": [
+            "val-update-1300-summit-and-sentinel-initiator-pass-2026-06-23"
+          ],
+          "remainingCandidates": [
+            "匪徒手枪（Bandit）单项微调可并入武器档案。"
+          ],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-06-23 发布上线，回防模式已单列收入 modes。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-01/",
+          "publishedDate": "2026-07-14",
+          "versionLabel": "13.01 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核完 2026 年 7 月上半月补丁：壹决切枪、夜露传送与假身持枪、莽侠次发散布后坐力、段位操纵处罚与 BUG 修复。",
+          "checkedSections": [
+            "AGENTS UPDATES",
+            "PLAYER BEHAVIOR UPDATES",
+            "WEAPONS UPDATES",
+            "BUG FIXES",
+            "SOCIAL UPDATES"
+          ],
+          "recordIds": [
+            "val-update-1301-iso-yoru-and-outlaw-tuning-2026-07-14"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-07-14 发布生效。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+          "publishedDate": "2026-07-28",
+          "versionLabel": "13.02 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核完 2026 年 7 月下半月补丁：不死鸟大招点数上调、回防模式扩充三图、AROS 延期与 Summit 门扉交互修复。",
+          "checkedSections": [
+            "AGENTS UPDATES",
+            "MODES UPDATES",
+            "BUG FIXES"
+          ],
+          "recordIds": [
+            "val-update-1302-phoenix-ult-and-retake-maps-2026-07-28"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-07-28 发布生效。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+          "publishedDate": "2026-09-22",
+          "versionLabel": "13.06 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "通读 13.06 年度大更：新步枪典狱长、乱斗擂台：故障超载、表现评分取代 ACS、排队进训练场与特工专精。",
+          "checkedSections": [
+            "CLIENT UPDATES",
+            "COMPETITIVE UPDATES > Range and Queue & Performance Score",
+            "MODES UPDATES > GAUNTLET: GLITCHED",
+            "PROGRESSION UPDATES > AGENT MASTERY",
+            "WEAPONS UPDATES > Warden"
+          ],
+          "recordIds": [
+            "val-update-1306-warden-rifle-launch-2026-09-22"
+          ],
+          "remainingCandidates": [
+            "综合表现评分（Performance Score）与排队进训练场可按局外/准局内边界评估是否单拆。"
+          ],
+          "pageComplete": false,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-09-22 上线，Gauntlet: Glitched 已单列收入 modes。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+          "publishedDate": "2026-10-13",
+          "versionLabel": "13.08 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核对盐蚀（Corrode）回防路径、中路金属墙与跳点、A 包点安包区改造及排位图池轮换、地图评分系统。",
+          "checkedSections": [
+            "COMPETITIVE UPDATES > Map Rating & Performance Score",
+            "MAP UPDATES > CORRODE MAP UPDATE & MAP POOL UPDATES",
+            "BUG FIXES"
+          ],
+          "recordIds": [
+            "val-update-1308-corrode-defender-rotations-and-mid-rework-2026-10-13"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-10-13 发布生效。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1309/",
+          "publishedDate": "2026-10-27",
+          "versionLabel": "13.09 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核对新决斗特工遐思（Hush）、技能提示重做与疾行/定格显影术语、暮蝶移速与复活击杀奖励、典狱长前 3 发散布优化。",
+          "checkedSections": [
+            "AGENTS UPDATES > Hush / Updated Buffs / Clove",
+            "COMPETITIVE UPDATES",
+            "WEAPONS UPDATES > Warden",
+            "BUG FIXES"
+          ],
+          "recordIds": [
+            "val-update-1309-hush-telekinesis-and-haste-buffs-2026-10-27"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-10-27 发布生效。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+          "publishedDate": "2026-11-10",
+          "versionLabel": "13.10 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核对局内回放书签、三名哨卫装置被毁冷却下调、贤者瞄准优化、伤害/治疗助攻规则补记及乱斗擂台词条更新。",
+          "checkedSections": [
+            "GENERAL UPDATES > Replay Bookmarking",
+            "AGENTS UPDATES",
+            "GAMEPLAY SYSTEMS UPDATES",
+            "MODE UPDATES > Gauntlet: Glitched",
+            "BUG FIXES"
+          ],
+          "recordIds": [
+            "val-update-1310-sentinel-cooldowns-and-assist-rules-2026-11-10",
+            "val-update-1310-replay-bookmarks-2026-11-10"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-11-10 发布生效（助攻规则实际自 13.08 起生效）。"
+        },
+        {
+          "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+          "publishedDate": "2026-12-01",
+          "versionLabel": "13.11 版本",
+          "reviewedAt": "2026-12-06",
+          "reviewScope": "完整核完 2026 年度收官补丁：典狱长射速与高穿透升级、同名语音清理、遐思交互修复及 PC 超凡以上 TPM 2.0 预告。",
+          "checkedSections": [
+            "AGENTS UPDATES",
+            "WEAPONS UPDATES > Warden",
+            "BUG FIXES",
+            "PC ONLY > COMPETITIVE UPDATES"
+          ],
+          "recordIds": [
+            "val-update-1311-warden-penetration-firerate-and-vo-clarity-2026-12-01"
+          ],
+          "remainingCandidates": [],
+          "pageComplete": true,
+          "coreSectionsComplete": true,
+          "timingReview": "2026-12-01 发布生效；PC 端 TPM 2.0 强制要求预定 2026-12-11 开启。"
+        }
+      ]
+    }
+  },
+  "mapSourceReview": {
+    "reviewedAt": "2026-12-07",
+    "fromDate": "2026-11-15",
+    "throughDate": "2026-12-07",
+    "games": {
+      "战地风云 6": {
+        "sourceUrls": [
+          "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-community-update-snow-hits-the-strip",
+          "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-0"
+        ],
+        "summary": "欧式赌场已按 11 月 10 日实装收录。12 月 3 日社区公告将布莱克威尔农场、新索贝克城改造及雪景拉斯维加斯大道安排在 12 月 8 日。",
+        "addedMapIds": []
+      },
+      "无畏契约": {
+        "sourceUrls": [
+          "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+          "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/"
+        ],
+        "summary": "13.10、13.11 已核查。13.11 的门、技能和日落之城声音修复已在 12 月 6 日账本覆盖，未发现本窗口内新地图或大改上线。",
+        "addedMapIds": []
+      },
+      "Fortnite": {
+        "sourceUrls": [
+          "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+          "https://status.epicgames.com/incidents/c3mr0g1h9m2z"
+        ],
+        "addedMapIds": [
+          "fortnite-barrier-bay"
+        ]
+      },
+      "Apex Legends": {
+        "sourceUrls": [
+          "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085"
+        ],
+        "updatedMapIds": [
+          "apex-e-district"
+        ]
+      },
+      "PUBG": {
+        "sourceUrls": [
+          "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+          "https://pubg.com/zh-cn/news/11404",
+          "https://github.com/pubg/api-assets/tree/master/Assets/Maps"
+        ],
+        "updatedMapIds": [
+          "pubg-erangel",
+          "pubg-miramar",
+          "pubg-sanhok"
+        ],
+        "pending": "Hacienda 和 Paradise 两处爆破场地已有上线证据。单图可归属官方素材待补。"
       }
     }
   }

@@ -3,7 +3,7 @@
   "game": "使命召唤：现代战争 4",
   "gameId": "cod-mw4",
   "countUnit": "件",
-  "reviewedAt": "2026-11-16",
+  "reviewedAt": "2026-12-07",
   "sources": {
     "launch": {
       "label": "Call of Duty 首发武器指南",
@@ -55,18 +55,63 @@
       "label": "火山坑 · S1 新增武器与全换弹动画演示（哔哩哔哩，4K 原片）",
       "url": "https://www.bilibili.com/video/BV1iw4B6zESu/",
       "publishedDate": "2026-11-06"
+    },
+    "reloaded": {
+      "label": "动视 · 第 1 赛季季中公告",
+      "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+      "publishedDate": "2026-12-01"
+    },
+    "reloadedPatch": {
+      "label": "动视 · 12 月 2 日季中补丁",
+      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "publishedDate": "2026-12-02"
+    },
+    "falseLight": {
+      "label": "动视商店 · False Light",
+      "url": "https://www.callofduty.com/en/store/bundles/7778"
+    },
+    "mrsKlaus": {
+      "label": "动视商店 · Mrs. Klaus",
+      "url": "https://www.callofduty.com/en/store/bundles/7787"
     }
   },
   "categories": [
-    {"id": "ar", "label": "突击步枪"},
-    {"id": "smg", "label": "冲锋枪"},
-    {"id": "shotgun", "label": "霰弹枪"},
-    {"id": "lmg", "label": "轻机枪"},
-    {"id": "dmr", "label": "射手步枪"},
-    {"id": "sniper", "label": "狙击步枪"},
-    {"id": "pistol", "label": "手枪"},
-    {"id": "launcher", "label": "发射器"},
-    {"id": "melee", "label": "近战武器"}
+    {
+      "id": "ar",
+      "label": "突击步枪"
+    },
+    {
+      "id": "smg",
+      "label": "冲锋枪"
+    },
+    {
+      "id": "shotgun",
+      "label": "霰弹枪"
+    },
+    {
+      "id": "lmg",
+      "label": "轻机枪"
+    },
+    {
+      "id": "dmr",
+      "label": "射手步枪"
+    },
+    {
+      "id": "sniper",
+      "label": "狙击步枪"
+    },
+    {
+      "id": "pistol",
+      "label": "手枪"
+    },
+    {
+      "id": "launcher",
+      "label": "发射器"
+    },
+    {
+      "id": "melee",
+      "label": "近战武器"
+    }
   ],
   "weapons": [
     {
@@ -78,10 +123,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1174, "end": 1179, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1251, "end": 1260, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 509, "end": 512, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 514, "end": 517, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1174,
+          "end": 1179,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1251,
+          "end": 1260,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 509,
+          "end": 512,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 514,
+          "end": 517,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -93,10 +162,35 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 14",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 924, "end": 931, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1013, "end": 1022, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliM4TacticalReload", "start": 0, "end": 8, "playToEnd": true, "note": "短片展示 M4 有余弹时的两种换弹动画。"},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 275, "end": 278, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 924,
+          "end": 931,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1013,
+          "end": 1022,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliM4TacticalReload",
+          "start": 0,
+          "end": 8,
+          "playToEnd": true,
+          "note": "短片展示 M4 有余弹时的两种换弹动画。"
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 275,
+          "end": 278,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -108,10 +202,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 21",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1261, "end": 1272, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1347, "end": 1356, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 463, "end": 466, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 468, "end": 472, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1261,
+          "end": 1272,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1347,
+          "end": 1356,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 463,
+          "end": 466,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 468,
+          "end": 472,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -123,10 +241,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 27",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1358, "end": 1365, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1433, "end": 1443, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 233, "end": 236, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 238, "end": 241, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1358,
+          "end": 1365,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1433,
+          "end": 1443,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 233,
+          "end": 236,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 238,
+          "end": 241,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -138,10 +280,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 34",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1023, "end": 1033, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1096, "end": 1105, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 325, "end": 328, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 329, "end": 334, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1023,
+          "end": 1033,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1096,
+          "end": 1105,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 325,
+          "end": 328,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 329,
+          "end": 334,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -153,10 +319,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 39",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1106, "end": 1117, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1167, "end": 1173, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 547, "end": 550, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 552, "end": 556, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1106,
+          "end": 1117,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1167,
+          "end": 1173,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 547,
+          "end": 550,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 552,
+          "end": 556,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -168,10 +358,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 52",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 737, "end": 744, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 821, "end": 831, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 414, "end": 417, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 419, "end": 423, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 737,
+          "end": 744,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 821,
+          "end": 831,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 414,
+          "end": 417,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 419,
+          "end": 423,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -181,10 +395,34 @@
       "source": "launch",
       "unlock": "玩家等级 55",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 832, "end": 839, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 914, "end": 923, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 376, "end": 379, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 382, "end": 385, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 832,
+          "end": 839,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 914,
+          "end": 923,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 376,
+          "end": 379,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 382,
+          "end": 385,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -198,10 +436,35 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-bc-bp-mtx/MW4-SEASON-1-BP-BC-BUNDLES-016.webp",
       "cardLabel": "官方基础武器图",
       "motionNotes": [
-        {"name": "靶场检视", "source": "bilibiliCronenOsprey", "start": 69, "end": 77, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliSeason1Reloads", "start": 370, "end": 373, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliSeason1Reloads", "start": 414, "end": 417, "playToEnd": true, "note": "选用合集片尾的配装演示。"},
-        {"name": "克洛南鱼鹰靶场检视与换弹", "source": "bilibiliCronenOsprey", "start": 69, "end": 119, "playToEnd": true},
+        {
+          "name": "靶场检视",
+          "source": "bilibiliCronenOsprey",
+          "start": 69,
+          "end": 77,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliSeason1Reloads",
+          "start": 370,
+          "end": 373,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliSeason1Reloads",
+          "start": 414,
+          "end": 417,
+          "playToEnd": true,
+          "note": "选用合集片尾的配装演示。"
+        },
+        {
+          "name": "克洛南鱼鹰靶场检视与换弹",
+          "source": "bilibiliCronenOsprey",
+          "start": 69,
+          "end": 119,
+          "playToEnd": true
+        },
         {
           "name": "Digital Drifter 外观变化",
           "note": "在游戏内从全自动切换至点射时，蓝图外观随之变化。",
@@ -218,11 +481,40 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 430, "end": 435, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 482, "end": 488, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 673, "end": 676, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 677, "end": 681, "embedFromStart": true},
-        {"name": "ISO Trace 配件演示", "source": "officialApexDemo", "start": 0, "end": 10}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 430,
+          "end": 435,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 482,
+          "end": 488,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 673,
+          "end": 676,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 677,
+          "end": 681,
+          "embedFromStart": true
+        },
+        {
+          "name": "ISO Trace 配件演示",
+          "source": "officialApexDemo",
+          "start": 0,
+          "end": 10
+        }
       ]
     },
     {
@@ -233,10 +525,34 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-018.webp",
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 594, "end": 603, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 644, "end": 649, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 650, "end": 653, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 655, "end": 657, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 594,
+          "end": 603,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 644,
+          "end": 649,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 650,
+          "end": 653,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 655,
+          "end": 657,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -247,10 +563,34 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-019.webp",
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 650, "end": 658, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 729, "end": 736, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 705, "end": 708, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 710, "end": 713, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 650,
+          "end": 658,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 729,
+          "end": 736,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 705,
+          "end": 708,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 710,
+          "end": 713,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -261,11 +601,40 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-020.webp",
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 489, "end": 499, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 584, "end": 593, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 584, "end": 587, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 590, "end": 594, "embedFromStart": true},
-        {"name": "PPSh-41 Ember 配件演示", "source": "officialApexDemo", "start": 38, "end": 47}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 489,
+          "end": 499,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 584,
+          "end": 593,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 584,
+          "end": 587,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 590,
+          "end": 594,
+          "embedFromStart": true
+        },
+        {
+          "name": "PPSh-41 Ember 配件演示",
+          "source": "officialApexDemo",
+          "start": 38,
+          "end": 47
+        }
       ]
     },
     {
@@ -276,10 +645,34 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-021.webp",
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 364, "end": 373, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 420, "end": 429, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 624, "end": 627, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 618, "end": 623, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 364,
+          "end": 373,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 420,
+          "end": 429,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 624,
+          "end": 627,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 618,
+          "end": 623,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -293,11 +686,41 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-bc-bp-mtx/MW4-SEASON-1-BP-BC-BUNDLES-017.webp",
       "cardLabel": "官方基础武器图",
       "motionNotes": [
-        {"name": "双持交叉火力检视", "source": "bilibiliCsg35", "start": 18, "end": 24, "embedFromStart": true},
-        {"name": "双持交叉火力换弹", "source": "bilibiliSeason1Reloads", "start": 359, "end": 362, "embedFromStart": true},
-        {"name": "双持交叉火力靶场动作", "source": "bilibiliCsg35", "start": 15, "end": 58, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliSeason1Reloads", "start": 338, "end": 340, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliSeason1Reloads", "start": 342, "end": 345, "embedFromStart": true}
+        {
+          "name": "双持交叉火力检视",
+          "source": "bilibiliCsg35",
+          "start": 18,
+          "end": 24,
+          "embedFromStart": true
+        },
+        {
+          "name": "双持交叉火力换弹",
+          "source": "bilibiliSeason1Reloads",
+          "start": 359,
+          "end": 362,
+          "embedFromStart": true
+        },
+        {
+          "name": "双持交叉火力靶场动作",
+          "source": "bilibiliCsg35",
+          "start": 15,
+          "end": 58,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliSeason1Reloads",
+          "start": 338,
+          "end": 340,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliSeason1Reloads",
+          "start": 342,
+          "end": 345,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -309,10 +732,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1444, "end": 1454, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1522, "end": 1531, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 140, "end": 143, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 152, "end": 162, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1444,
+          "end": 1454,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1522,
+          "end": 1531,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 140,
+          "end": 143,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 152,
+          "end": 162,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -324,11 +771,45 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 32",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1532, "end": 1540, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1629, "end": 1638, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 199, "end": 203, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 205, "end": 217, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1532,
+          "end": 1540,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1629,
+          "end": 1638,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 199,
+          "end": 203,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 205,
+          "end": 217,
+          "embedFromStart": true
+        }
       ]
+    },
+    {
+      "id": "jak-12",
+      "name": "JAK 12",
+      "category": "shotgun",
+      "source": "reloaded",
+      "unlockSource": "reloadedPatch",
+      "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-019.webp",
+      "cardLabel": "官方季中武器展示",
+      "unlock": "12 月 2 日季中更新后，通过 War on Christmas 活动通行证免费路线取得。"
     },
     {
       "id": "finn-lmg",
@@ -339,10 +820,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2399, "end": 2409, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 2503, "end": 2514, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 931, "end": 937, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 942, "end": 950, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2399,
+          "end": 2409,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 2503,
+          "end": 2514,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 931,
+          "end": 937,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 942,
+          "end": 950,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -354,10 +859,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 9",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2225, "end": 2234, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 2296, "end": 2307, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 861, "end": 868, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 874, "end": 881, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2225,
+          "end": 2234,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 2296,
+          "end": 2307,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 861,
+          "end": 868,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 874,
+          "end": 881,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -369,10 +898,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 44",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2308, "end": 2317, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 2387, "end": 2398, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 985, "end": 992, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 998, "end": 1005, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2308,
+          "end": 2317,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 2387,
+          "end": 2398,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 985,
+          "end": 992,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 998,
+          "end": 1005,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -384,10 +937,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1639, "end": 1647, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1695, "end": 1705, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 807, "end": 810, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 812, "end": 817, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1639,
+          "end": 1647,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1695,
+          "end": 1705,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 807,
+          "end": 810,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 812,
+          "end": 817,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -399,11 +976,40 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 11",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1706, "end": 1716, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1791, "end": 1797, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 834, "end": 837, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 839, "end": 842, "embedFromStart": true},
-        {"name": "Oris Razor 配件演示", "source": "officialApexDemo", "start": 30, "end": 37}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1706,
+          "end": 1716,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1791,
+          "end": 1797,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 834,
+          "end": 837,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 839,
+          "end": 842,
+          "embedFromStart": true
+        },
+        {
+          "name": "Oris Razor 配件演示",
+          "source": "officialApexDemo",
+          "start": 30,
+          "end": 37
+        }
       ]
     },
     {
@@ -418,17 +1024,46 @@
         "莫辛-纳甘"
       ],
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1798, "end": 1808, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 1917, "end": 1926, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 755, "end": 758, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 762, "end": 768, "embedFromStart": true},
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1798,
+          "end": 1808,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 1917,
+          "end": 1926,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 755,
+          "end": 758,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 762,
+          "end": 768,
+          "embedFromStart": true
+        },
         {
           "name": "Bellum BlackCell 专属检视",
           "note": "第一次检视卸下机匣护罩，再次检视装回护罩。",
           "source": "battlePass",
           "video": "https://www.callofduty.com/cdn/blog/blogs/MW4/MW4-SEASON-1-BP-BC-BUNDLES-050.mp4"
         },
-        {"name": "Mosin Harpoon 配件演示", "source": "officialApexDemo", "start": 11, "end": 19}
+        {
+          "name": "Mosin Harpoon 配件演示",
+          "source": "officialApexDemo",
+          "start": 11,
+          "end": 19
+        }
       ]
     },
     {
@@ -440,10 +1075,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2026, "end": 2036, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 2128, "end": 2139, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 1038, "end": 1042, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 1045, "end": 1050, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2026,
+          "end": 2036,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 2128,
+          "end": 2139,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 1038,
+          "end": 1042,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 1045,
+          "end": 1050,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -454,10 +1113,34 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-031.webp",
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 1928, "end": 1937, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 2015, "end": 2025, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 1081, "end": 1087, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 1091, "end": 1098, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 1928,
+          "end": 1937,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 2015,
+          "end": 2025,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 1081,
+          "end": 1087,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 1091,
+          "end": 1098,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -468,10 +1151,34 @@
       "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-032.webp",
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2140, "end": 2149, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 2215, "end": 2224, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 1108, "end": 1112, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 1116, "end": 1121, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2140,
+          "end": 2149,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 2215,
+          "end": 2224,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 1108,
+          "end": 1112,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 1116,
+          "end": 1121,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -483,10 +1190,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 170, "end": 178, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 263, "end": 275, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 3, "end": 6, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 8, "end": 11, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 170,
+          "end": 178,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 263,
+          "end": 275,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 3,
+          "end": 6,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 8,
+          "end": 11,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -498,10 +1229,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 7",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 0, "end": 9, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 51, "end": 68, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 36, "end": 39, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 58, "end": 61, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 0,
+          "end": 9,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 51,
+          "end": 68,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 36,
+          "end": 39,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 58,
+          "end": 61,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -513,10 +1268,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 41",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 100, "end": 108, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 158, "end": 169, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 61, "end": 64, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 64, "end": 68, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 100,
+          "end": 108,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 158,
+          "end": 169,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 61,
+          "end": 64,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 64,
+          "end": 68,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -528,10 +1307,34 @@
       "cardLabel": "官方基础外观与 Apex 配件对照图",
       "unlock": "玩家等级 48",
       "motionNotes": [
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 276, "end": 281, "embedFromStart": true},
-        {"name": "空仓检视", "source": "bilibiliInspects", "start": 353, "end": 363, "embedFromStart": true},
-        {"name": "战术换弹", "source": "bilibiliReloads", "start": 92, "end": 94, "embedFromStart": true},
-        {"name": "空仓换弹", "source": "bilibiliReloads", "start": 108, "end": 112, "embedFromStart": true}
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 276,
+          "end": 281,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓检视",
+          "source": "bilibiliInspects",
+          "start": 353,
+          "end": 363,
+          "embedFromStart": true
+        },
+        {
+          "name": "战术换弹",
+          "source": "bilibiliReloads",
+          "start": 92,
+          "end": 94,
+          "embedFromStart": true
+        },
+        {
+          "name": "空仓换弹",
+          "source": "bilibiliReloads",
+          "start": 108,
+          "end": 112,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -543,8 +1346,20 @@
       "cardLabel": "官方武器图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "换弹演示", "source": "bilibiliReloads", "start": 1178, "end": 1188, "embedFromStart": true},
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2571, "end": 2578, "embedFromStart": true}
+        {
+          "name": "换弹演示",
+          "source": "bilibiliReloads",
+          "start": 1178,
+          "end": 1188,
+          "embedFromStart": true
+        },
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2571,
+          "end": 2578,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -556,8 +1371,20 @@
       "cardLabel": "官方武器图",
       "unlock": "玩家等级 23",
       "motionNotes": [
-        {"name": "换弹演示", "source": "bilibiliReloads", "start": 1188, "end": 1193, "embedFromStart": true},
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2596, "end": 2604, "embedFromStart": true}
+        {
+          "name": "换弹演示",
+          "source": "bilibiliReloads",
+          "start": 1188,
+          "end": 1193,
+          "embedFromStart": true
+        },
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2596,
+          "end": 2604,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -569,8 +1396,20 @@
       "cardLabel": "官方武器图",
       "unlock": "玩家等级 43",
       "motionNotes": [
-        {"name": "换弹演示", "source": "bilibiliReloads", "start": 1193, "end": 1200, "playToEnd": true},
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2619, "end": 2625, "embedFromStart": true}
+        {
+          "name": "换弹演示",
+          "source": "bilibiliReloads",
+          "start": 1193,
+          "end": 1200,
+          "playToEnd": true
+        },
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2619,
+          "end": 2625,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -580,8 +1419,20 @@
       "source": "launch",
       "unlock": "玩家等级 54",
       "motionNotes": [
-        {"name": "换弹演示", "source": "bilibiliReloads", "start": 1147, "end": 1178, "embedFromStart": true},
-        {"name": "普通检视", "source": "bilibiliInspects", "start": 2534, "end": 2541, "embedFromStart": true}
+        {
+          "name": "换弹演示",
+          "source": "bilibiliReloads",
+          "start": 1147,
+          "end": 1178,
+          "embedFromStart": true
+        },
+        {
+          "name": "普通检视",
+          "source": "bilibiliInspects",
+          "start": 2534,
+          "end": 2541,
+          "embedFromStart": true
+        }
       ]
     },
     {
@@ -593,8 +1444,24 @@
       "cardLabel": "官方武器图",
       "unlock": "玩家等级 4",
       "motionNotes": [
-        {"name": "战斗刀动作演示", "source": "bilibiliInspects", "start": 2653, "end": 2684, "playToEnd": true}
+        {
+          "name": "战斗刀动作演示",
+          "source": "bilibiliInspects",
+          "start": 2653,
+          "end": 2684,
+          "playToEnd": true
+        }
       ]
+    },
+    {
+      "id": "zlr-talonhawk",
+      "name": "ZLR Talonhawk",
+      "category": "melee",
+      "source": "reloaded",
+      "unlockSource": "reloadedPatch",
+      "cardImage": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-021.webp",
+      "cardLabel": "官方季中武器展示",
+      "unlock": "12 月 2 日季中更新后，通过 War on Christmas 活动通行证免费路线取得。"
     }
   ],
   "attachments": [
@@ -615,7 +1482,11 @@
       ],
       "note": "M4 的 Apex 配件。",
       "source": "launch",
-      "demo": {"source": "officialApexDemo", "start": 20, "end": 29}
+      "demo": {
+        "source": "officialApexDemo",
+        "start": 20,
+        "end": 29
+      }
     },
     {
       "id": "mosin-harpoon",
@@ -634,6 +1505,24 @@
       ],
       "note": "Apex 配件，在游戏中切换为双持。",
       "source": "battlePass"
+    },
+    {
+      "id": "jak-barrage",
+      "name": "JAK Barrage",
+      "weapons": [
+        "jak-12"
+      ],
+      "note": "JAK 12 的 Apex 配件，装备后无法使用激光槽位。",
+      "source": "reloaded"
+    },
+    {
+      "id": "m16-burst",
+      "name": "M16 Burst",
+      "weapons": [
+        "m4"
+      ],
+      "note": "活动通行证免费路线奖励，使 M4 在游戏中改为点射。",
+      "source": "reloaded"
     }
   ],
   "packages": [
@@ -679,6 +1568,56 @@
       "source": "battlePass",
       "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-bc-bp-mtx/MW4-SEASON-1-BP-BC-BUNDLES-043.webp",
       "imageLabel": "官方对照图"
+    },
+    {
+      "id": "dark-drifter",
+      "weapon": "axion",
+      "name": "Dark Drifter",
+      "origin": "False Light 礼包",
+      "source": "falseLight",
+      "image": "https://enduro.callofduty.com/cod/webstore/v1/rex/ui_rex_icon_wpn_color_bp_ar_kilo437_v01.webp",
+      "imageLabel": "官方商店单品图"
+    },
+    {
+      "id": "deep-dweller",
+      "weapon": "signal-50",
+      "name": "Deep Dweller",
+      "origin": "False Light 礼包",
+      "source": "falseLight",
+      "image": "https://enduro.callofduty.com/cod/webstore/v1/rex/ui_rex_icon_wpn_color_bp_sn_limax_v02.webp",
+      "imageLabel": "官方商店单品图"
+    },
+    {
+      "id": "sleighmaker",
+      "weapon": "cronen-squall",
+      "name": "Sleighmaker",
+      "origin": "Mrs. Klaus 礼包",
+      "source": "mrsKlaus",
+      "image": "https://enduro.callofduty.com/cod/webstore/v1/rex/ui_rex_icon_wpn_color_bp_br_ngsierra_v02.webp",
+      "imageLabel": "官方商店单品图"
+    },
+    {
+      "id": "coal-justice",
+      "weapon": "wz-55-striga",
+      "name": "Coal Justice",
+      "origin": "Mrs. Klaus 礼包",
+      "source": "mrsKlaus",
+      "image": "https://enduro.callofduty.com/cod/webstore/v1/rex/ui_rex_icon_wpn_color_bp_sm_pmike63_v06.webp",
+      "imageLabel": "官方商店单品图"
+    },
+    {
+      "id": "blixem",
+      "weapon": "jak-12",
+      "name": "Blixem",
+      "origin": "War on Christmas 活动通行证付费路线",
+      "source": "reloaded"
+    },
+    {
+      "id": "fire-warning",
+      "weapon": "m4",
+      "name": "Fire Warning",
+      "origin": "War on Christmas 活动通行证付费路线",
+      "source": "reloaded"
     }
   ]
 }

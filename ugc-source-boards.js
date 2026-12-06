@@ -41,7 +41,7 @@ window.UGCSourceBoards = (() => {
     if (column.kind === 'percent') return locality.format(value) + '%';
     if (column.kind === 'date') return dateFormat.format(new Date(value));
     if (column.kind === 'rank') return '#' + locality.format(value);
-    if (column.kind === 'score') return locality.format(value);
+    if (column.kind === 'score') return value < 0 ? (exact ? '' : '—') : locality.format(value);
     if (column.id === 'momentum') return momentum[value] || value;
     if (column.id === 'environment') return environment[value] || value;
     if (typeof value === 'number') return (exact ? locality : compact).format(value);
@@ -71,8 +71,7 @@ window.UGCSourceBoards = (() => {
     const options = [...groups].map(([source, items]) => '<optgroup label="' + esc(source) + '">' + items.map(item =>
       '<option value="' + esc(item.id) + '"' + (item.id === selected ? ' selected' : '') + '>' + esc(item.label + (item.status === 'unavailable' ? ' · 暂无快照' : '')) + '</option>'
     ).join('') + '</optgroup>').join('');
-    return '<label for="ugcSourceDimension">榜单维度 <select id="ugcSourceDimension">' + options +
-      '</select></label><button class="button" type="button" data-ugc-source-refresh>重新读取</button>';
+    return '<label for="ugcSourceDimension">榜单维度 <select id="ugcSourceDimension">' + options + '</select></label>';
   }
 
   function categoryStats(board) {
@@ -103,8 +102,19 @@ window.UGCSourceBoards = (() => {
     });
   }
 
+  function reviewedFor(platform, dimension, row, translations) {
+    const reviewed = translations?.entries?.[platform + ':' + row.id];
+    if (row.titleZh && (reviewed?.sourceStatus === 'unavailable' || !/[\u3400-\u9fff]/.test(reviewed?.title || ''))) return null;
+    if (!reviewed || platform !== 'roblox') return reviewed;
+    if (!dimension.startsWith('rolimons-')) return reviewed.canonicalId === row.id ? reviewed : null;
+    return reviewed.sources?.some(url => {
+      const place = /^https:\/\/(?:www\.)?roblox\.com\/games\/(\d+)(?:[/?#]|$)/.exec(url);
+      return place?.[1] === row.id;
+    }) ? reviewed : null;
+  }
+
   function translationFor(row) {
-    const reviewed = state.translations?.entries?.[state.options.platform + ':' + row.id];
+    const reviewed = reviewedFor(state.options.platform, state.board.id, row, state.translations);
     return { title: reviewed?.title || row.titleZh, intro: reviewed?.intro || row.introZh };
   }
 
@@ -236,8 +246,8 @@ window.UGCSourceBoards = (() => {
       const text = typeof value === 'number' ? String(value) : String(value ?? '').replace(/^[=+@\-\t\r]/, "'$&");
       return '"' + text.replace(/"/g, '""') + '"';
     };
-    const rows = [['来源', '榜单', '采集时间', '名次', '作品', '作者', '作品介绍', '主分类', '来源标签', ...board.columns.map(col => col.label), '作品链接'],
-      ...filteredRows(board, options.query).map(row => [board.source, board.label, board.capturedAt, row.rank, row.title, row.creator,
+    const rows = [['来源', '榜单', '采集时间', '名次', '作品', '中文名称（参考）', '作者', '作品介绍', '主分类', '来源标签', ...board.columns.map(col => col.label), '作品链接'],
+      ...filteredRows(board, options.query).map(row => [board.source, board.label, board.capturedAt, row.rank, row.title, translationFor(row).title, row.creator,
         translationFor(row).intro, row.category,
         row.tags?.join(' / '), ...board.columns.map(col => row.values[col.id]), row.url])];
     const link = document.createElement('a');
@@ -320,5 +330,5 @@ window.UGCSourceBoards = (() => {
     state.options = null;
   }
 
-  return { render, cancel, findEntry };
+  return { render, cancel, findEntry, reviewedFor };
 })();

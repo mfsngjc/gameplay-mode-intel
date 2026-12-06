@@ -40,15 +40,15 @@ window.UGCMonitor = (() => {
   const platformLabel = board => platforms.find(([id]) => id === board.platformId)?.[1] || '社区平台';
   const boardSize = board => board.rankingLimit || board.entries?.length || 100;
   const methodology = board => ({
-    cs2: '按游戏平台近 7 天热门顺序收录，仅含 CS2 地图，排除皮肤和旧版反恐精英作品。订阅人数用于参考，不决定本热榜的排名。',
-    cs2_alltime: '按游戏平台记录的历史累计订阅次数排序，仅含 CS2 地图。累计订阅与当前仍在订阅的人数不同，旧版反恐精英作品另计。',
-    roblox: '采用公开统计站同一次采集的在线人数排名，收录其覆盖范围内的前 100 名。该数据不代表全天平均人数，也不是官方完整榜单。',
-    roblox_alltime: '按公开统计站收录作品的累计访问次数排序，取前 ' + boardSize(board) + ' 名。重复游玩会重复计数，访问次数不等于玩家人数，来源也未覆盖平台全部作品。',
-    fortnite: '按公开统计站记录的当前在线人数排序，只收录具有数字岛屿代码的社区作品，排除官方模式。翻页采集之间存在短暂时间差。',
-    fortnite_alltime: '按公开统计站记录的累计游玩分钟数排序，排除官方模式。累计时段以该站实际追踪的历史为准，不代表创意模式上线以来的全部游玩。',
-    minecraft: '收录近 30 天新建的单体模组，按累计下载次数排序，含工具与优化模组，排除供其他模组调用的基础组件。仅统计本来源，未合并其他下载站；滚动时间窗口会影响进出榜。',
-    minecraft_alltime: '按本来源记录的单体模组累计下载次数排序，取前 ' + boardSize(board) + ' 名，含工具与优化模组，排除基础组件。未合并其他下载站；更新与整合包分发会重复计数，下载次数不等于玩家人数。'
-  })[board.id] || '以来源公开统计的排名为准。';
+    cs2: 'CS2 创意工坊近 7 天热门地图。',
+    cs2_alltime: 'CS2 创意工坊累计订阅排行。',
+    roblox: 'Roblox 实时在线人数前 100 名。',
+    roblox_alltime: 'Roblox 累计访问量前 ' + boardSize(board) + ' 名。',
+    fortnite: 'Fortnite 创意模式实时在线排行。',
+    fortnite_alltime: 'Fortnite 创意模式累计游玩时长排行。',
+    minecraft: 'Modrinth 近 30 天新建模组下载排行。',
+    minecraft_alltime: 'Modrinth 单体模组累计下载前 ' + boardSize(board) + ' 名。'
+  })[board.id] || '';
   const number = value => typeof value === 'number' && Number.isFinite(value) ? new Intl.NumberFormat('zh-CN', { notation: 'compact', maximumFractionDigits: 2 }).format(value) : '—';
   const percent = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 1 });
   const timeLabel = value => value ? new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(value)) : '尚未采集';
@@ -76,6 +76,7 @@ window.UGCMonitor = (() => {
     const view = ui.view;
     const choices = isCatalog() ? [['all', '全部社区'], ...platforms] : platforms;
     const selected = isCatalog() ? catalogPlatform() : ui.platform;
+    document.querySelector('#ugcMinecraftClassics').hidden = selected !== 'minecraft';
     const markup = choices.map(([id, label]) =>
       '<button type="button" data-ugc-platform="' + id + '" aria-pressed="' + (id === selected) + '">' + esc(label) + '</button>'
     ).join('');
@@ -310,7 +311,7 @@ window.UGCMonitor = (() => {
     const entries = (briefing.entries || []).filter(item => item.boardId === key() && board.entries.some(row => row.id === item.id));
     if (!entries.length) return '';
     const lookup = new Map(board.entries.map(row => [row.id, row]));
-    return '<section class="ugc-briefing" aria-label="每日观察"><h2>每日观察</h2>' + entries.map(item => {
+    return '<section class="ugc-briefing" aria-label="本次观察"><h2>本次观察</h2>' + entries.map(item => {
       const row = lookup.get(item.id);
       return '<article><strong>' + workTitle(row, board) + '</strong>' + workAuthor(row, board) + '<p>' + esc(item.observation) + '</p><span>设计推断：' + esc(item.designInference || '暂无') + '</span>' + (item.sources || []).filter(url => safe(url)).slice(0, 3).map((url, index) => '<a href="' + esc(safe(url)) + '" target="_blank" rel="noopener noreferrer">来源 ' + (index + 1) + ' ↗</a>').join('') + '</article>';
     }).join('') + '</section>';
@@ -346,8 +347,7 @@ window.UGCMonitor = (() => {
     if (document.body.classList.contains('ugc-view')) document.querySelector('#librarySummary').textContent = '4 个平台 · 热榜 100 / 历史榜 200';
     const selectedDates = (ui.index?.dates || []).filter(item => item.platforms.includes(key())).slice(0, 90);
     const stale = board && (board.status === 'stale' || (!ui.date && Date.now() - Date.parse(board.collectedAt) > 8 * 86400000));
-    const refresh = '<button type="button" class="button subtle" data-ugc-refresh' + (ui.loading ? ' disabled' : '') + '>刷新榜单</button>';
-    let html = rankingNavigation('<label for="ugcDate">快照日期 <select id="ugcDate"><option value="">最新快照</option>' + selectedDates.map(item => '<option value="' + item.date + '"' + (ui.date === item.date ? ' selected' : '') + '>' + item.date + '</option>').join('') + '</select></label>' + refresh);
+    let html = rankingNavigation('<label for="ugcDate">快照日期 <select id="ugcDate"><option value="">最新快照</option>' + selectedDates.map(item => '<option value="' + item.date + '"' + (ui.date === item.date ? ' selected' : '') + '>' + item.date + '</option>').join('') + '</select></label>');
     if (ui.error) html += '<div class="ugc-warning" role="status">' + esc(ui.error) + '。已载入的数据会继续保留。<button type="button" data-ugc-refresh>重试</button></div>';
     if (!board) {
       html += '<div class="ugc-empty" role="status"><h2>' + (ui.loading ? '正在读取 UGC 榜单…' : '本快照尚无这份榜单') + '</h2><p>' + (ui.loading ? '四个平台的热榜与历史最热门分别加载。' : '请选择最新榜单或其他日期。') + '</p></div>';
@@ -396,7 +396,7 @@ window.UGCMonitor = (() => {
       return '<tr><td class="ugc-rank">' + row.rank + '</td><td class="ugc-work"><div class="ugc-work-heading">' + thumbnail + '<div class="ugc-work-info"><div class="ugc-work-titleline"><a data-ugc-ranked-entry="' + esc(row.id) + '" href="' + esc(rankedEntryLink(row.id)) + '">' + workTitle(row, board) + '</a>' + signal(row, board) + '</div>' + workAuthor(row, board) + '</div></div><small>' + categoryBadge(board.platformId, row.id) + esc(labels) + '</small><p>' + esc(translated.intro) + '</p></td><td class="ugc-metric" title="' + esc(row.metricValue) + '">' + number(row.metricValue) + (row.metricGrowthPct == null ? '' : '<small class="' + (row.metricGrowthPct >= 0 ? 'ugc-up' : 'ugc-down') + '">' + (row.metricGrowthPct >= 0 ? '+' : '') + row.metricGrowthPct + '%</small>') + '</td><td>' + (row.isNewEntry ? '<span class="ugc-up">' + (row.isReturning ? '重返' : '新入') + '</span>' : rankChange(row.rankDelta)) + '</td><td>' + rankChange(row.rankDelta7d) + '</td><td>' + sparkline(row, board) + '</td></tr>';
     }).join('');
     if (!visible.length) html += '<tr><td colspan="6" class="ugc-empty">' + (board.isBaseline && ui.filter !== 'all' ? '首日尚无跨日对比数据。' : '没有匹配内容，试试其他筛选或关键词。') + '</td></tr>';
-    html += '</tbody></table></div><div class="ugc-footer"><span>已展示 ' + visible.length + ' / ' + rows.length + ' 条' + (board.comparisonDate ? ' · 对比 ' + board.comparisonDate : '') + '</span>' + (visible.length < rows.length ? '<button class="button" type="button" data-ugc-more>' + (board.boardType === 'alltime' ? '显示全部 ' + rows.length + ' 条' : '继续显示 25 条') + '</button>' : '') + '</div>';
+    html += '</tbody></table></div><div class="ugc-footer"><span>已展示 ' + visible.length + ' / ' + rows.length + ' 条' + (board.comparisonDate ? ' · 对比 ' + board.comparisonDate + (board.comparisonDays ? '（间隔 ' + board.comparisonDays + ' 天）' : '') : '') + '</span>' + (visible.length < rows.length ? '<button class="button" type="button" data-ugc-more>' + (board.boardType === 'alltime' ? '显示全部 ' + rows.length + ' 条' : '继续显示 25 条') + '</button>' : '') + '</div>';
     html += '<p class="ugc-translation-note">作品以来源原名与作者署名展示，括号内中文名称为说明性译法，仅供参考；玩法介绍按公开来源整理。</p>';
     root.innerHTML = html;
     if (focusSelector) root.querySelector(focusSelector)?.focus({ preventScroll: true });
@@ -532,8 +532,9 @@ window.UGCMonitor = (() => {
       if (boardCategories?.platforms) ui.boardCategories = boardCategories;
       if (boardCovers?.entries) ui.boardCovers = boardCovers;
       const { row, listing } = ranked || {};
-      const translation = translations?.entries?.[id];
-      const record = row ? { originalTitle: row.title, creator: row.creator, url: row.url,
+      const translation = board === 'source' && row ?
+        UGCSourceBoards.reviewedFor(platform, listing.dimension, row, translations) : translations?.entries?.[id];
+      const record = row ? { originalTitle: row.title, creator: row.creator, url: row.url, sources: row.zhSourceUrl ? [row.zhSourceUrl] : [],
         categories: row.categories || row.tags, image: row.cover ? { url: row.cover,
           sourceUrl: row.url, status: 'available', kind: platform === 'roblox' || platform === 'minecraft' ? 'icon' : 'cover' } : null } :
         await UGCCatalog.findEntry(platform, entry);

@@ -11,12 +11,14 @@ const GunCatalog = (() => {
   let extras = new Map();
   let unmountViewer;
 
+  const displayGameName = catalogue => catalogue?.gameId === 'valorant' ? '无畏契约' : (catalogue?.game || '');
+
   function setData(catalogues) {
     catalogues.forEach(catalogue => games.set(catalogue.gameId, catalogue));
     $('#gunGames').innerHTML = catalogues.map(catalogue =>
       '<a data-gun-game="' + escapeHtml(catalogue.gameId) + '" href="' +
       (catalogue.gameId === defaultGame ? '#guns' : '#guns?' + new URLSearchParams({ game: catalogue.gameId })) +
-      '">' + escapeHtml(catalogue.game) + '</a>').join('');
+      '">' + escapeHtml(displayGameName(catalogue)) + '</a>').join('');
     selectGame(defaultGame);
   }
 
@@ -33,7 +35,7 @@ const GunCatalog = (() => {
     $('#gunCategory').innerHTML = [['', '全部枪械'], ...categories].map(([id, label]) =>
       '<button type="button" data-gun-category="' + escapeHtml(id) + '" aria-pressed="false">' +
       escapeHtml(label) + '</button>').join('');
-    $('#gunListTitle').textContent = data.game;
+    $('#gunListTitle').textContent = displayGameName(data);
     const credits = $('#gunAttribution');
     credits.textContent = {
       'battlefield-6': '3D 与图卡素材由 BF6 Tracker 托管。本站与 EA 或其许可方无关联，亦未获其认可。',

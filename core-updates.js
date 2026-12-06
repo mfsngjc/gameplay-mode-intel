@@ -49,7 +49,7 @@ function updateMatchesContentFilters(entry) {
 }
 function renderSharedFilters() {
   const modeView = state.view === 'modes';
-  const library = modeView && state.modeView === 'library';
+  const library = modeView && ['theme', 'updates'].includes(state.modeView);
   const collection = state.view === 'collection';
   document.querySelector('#sharedFilters').hidden = ['maps', 'items', 'skins'].includes(state.view) || (state.view === 'modes' && state.modeView === 'patches');
   const collectionKinds = new Set(collection ? state.entries.filter(entry => state.collected.has(entry.id)).map(entry =>
@@ -66,10 +66,10 @@ function renderSharedFilters() {
       escapeHtml(label) + '</button>').join('');
   }
   document.querySelector('#contentTypeField').hidden = !modeView || library;
-  document.querySelector('#updateCategoryField').hidden = collection || state.contentFilter !== 'core_update';
+  document.querySelector('#updateCategoryField').hidden = collection || !(state.contentFilter === 'core_update' || (modeView && state.modeView === 'updates'));
   document.querySelector('#contentTypeSelect').value = state.contentFilter;
   document.querySelector('#updateCategorySelect').value = state.updateCategory;
-  document.querySelector('#libraryViewControls').hidden = modeView && state.modeView !== 'library';
+  document.querySelector('#libraryViewControls').hidden = modeView && !library;
   document.querySelector('#gameplayFilters').closest('.gameplay-filter-row').hidden = collection;
   document.querySelector('#gameFilters').hidden = collection;
   document.querySelector('#topicSelect').closest('.select-field').hidden = modeView || collection;
@@ -94,7 +94,7 @@ function tacticalProfileDetail(entry) {
   const row = (label, value) => '<div><dt>' + escapeHtml(label) + '</dt><dd>' + escapeHtml(value) + '</dd></div>';
   return '<section class="detail-section tactical-profile"><h3>战术道具机制</h3><p class="tactical-role">' + escapeHtml(p.role) + '</p><dl>' +
     row('英文原名', p.englishName) + row('操作方式', p.operation) + row('作用效果', p.effect) + row('获取方式', p.acquisition) + row('限制与版本差异', p.limits) +
-    '</dl><div class="tactical-parameters">' + p.parameters.map((r) => '<div><span>' + escapeHtml(r.label) + '</span><strong>' + escapeHtml(r.value) + '</strong></div>').join('') + '</div></section>';
+    '</dl>' + (p.parameters.length ? '<div class="tactical-parameters">' + p.parameters.map((r) => '<div><span>' + escapeHtml(r.label) + '</span><strong>' + escapeHtml(r.value) + '</strong></div>').join('') + '</div>' : '') + '</section>';
 }
 function coreUpdateMediaDetail(entry) {
   const videos = (entry.videos || []).filter((v) => safeUrl(v.url));
@@ -113,7 +113,7 @@ function tacticalProfileMarkdown(entry) {
   const p = entry.tacticalProfile;
   if (!p) return [];
   return ['## 战术道具机制', '', '- 英文原名：' + p.englishName, '- 定位：' + p.role, '', '### 操作方式', '', p.operation, '', '### 作用效果', '', p.effect, '', '### 获取方式', '', p.acquisition, '', '### 限制与版本差异', '', p.limits, '', ...p.parameters.map((r) => '- ' + r.label + '：' + r.value), '',
-    '## 原始视频演示', '', ...(entry.videos || []).flatMap((v) => ['- [' + v.title + '](' + v.url + ')', '  - ' + v.channel + ' · ' + v.publishedDate + ' · ' + (v.sourceType === 'official' ? '官方演示' : '第三方演示'), '  - ' + v.versionLabel + ' · ' + v.watchFor]), '',
+    ...(entry.videos?.length ? ['## 原始视频演示', '', ...entry.videos.flatMap((v) => ['- [' + v.title + '](' + v.url + ')', '  - ' + v.channel + ' · ' + v.publishedDate + ' · ' + (v.sourceType === 'official' ? '官方演示' : '第三方演示'), '  - ' + v.versionLabel + ' · ' + v.watchFor]), ''] : []),
     ...((entry.screenshots || []).length ? ['## 视频截图', '', ...entry.screenshots.flatMap((s) => ['![' + s.caption + '](' + new URL(s.path, document.baseURI).href + ')', '', '[' + s.caption + '](' + s.sourceUrl + ')', ''])] : []),
     ...(entry.mediaNote ? [entry.mediaNote, ''] : []),
     '## 机制与日期依据', '', ...(entry.evidenceLinks || []).map((s) => '- [' + s.label + '](' + s.url + ')'), ''];

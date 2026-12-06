@@ -2818,15 +2818,15 @@
     "versionLabel": "Update 43.2",
     "publishedDate": "2026-10-13",
     "effectiveDate": "2026-10-14",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "官方列PC维护10月14日00:00–08:30 UTC、主机10月22日01:00–09:00 UTC。本轮仅核实补丁与维护排期，未用当前日期代替维护完成证据。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "10 月 14 日 PUBG 官方确认 43.2 已上线 PC。主机排期为 10 月 22 日，主机专属修复的实际日期待核。",
     "scopeNote": "本条只记录所列版本与适用范围，不代表今日仍开放；未公开参数不推定。",
     "sourceUrl": "https://pubg.com/en/news/11136",
     "sourceHeading": "Gameplay > Message Radial Improvement",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-01",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubg-43-2-2026-11-01.jpg",
     "imageSource": "官方公告版本配图，未展示本条全部改动",
     "imageStatus": "verified_official",
@@ -2834,7 +2834,8 @@
     "imageSourcePageUrl": "https://pubg.com/en/news/11136",
     "imageScope": "version",
     "imageScopeLabel": "版本配图",
-    "imageReviewedAt": "2026-11-01"
+    "imageReviewedAt": "2026-11-01",
+    "releaseProofUrl": "https://x.com/PUBG/status/2110297283367456910"
   },
   {
     "id": "pubg-update-43-2-vehicles-2026-10-14",
@@ -2867,15 +2868,15 @@
     "versionLabel": "Update 43.2",
     "publishedDate": "2026-10-13",
     "effectiveDate": "2026-10-14",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "官方列PC维护10月14日00:00–08:30 UTC、主机10月22日01:00–09:00 UTC。本轮仅核实补丁与维护排期，未用当前日期代替维护完成证据。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "10 月 14 日 PUBG 官方确认 43.2 已上线 PC。主机排期为 10 月 22 日，主机专属修复的实际日期待核。",
     "scopeNote": "本条只记录所列版本与适用范围，不代表今日仍开放；未公开参数不推定。",
     "sourceUrl": "https://pubg.com/en/news/11136",
     "sourceHeading": "Gameplay > Vehicle Spawn Balance Adjustments",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-01",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubg-43-2-2026-11-01.jpg",
     "imageSource": "官方公告版本配图，未展示本条全部改动",
     "imageStatus": "verified_official",
@@ -2883,7 +2884,8 @@
     "imageSourcePageUrl": "https://pubg.com/en/news/11136",
     "imageScope": "version",
     "imageScopeLabel": "版本配图",
-    "imageReviewedAt": "2026-11-01"
+    "imageReviewedAt": "2026-11-01",
+    "releaseProofUrl": "https://x.com/PUBG/status/2110297283367456910"
   },
   {
     "id": "pubg-update-43-2-terrain-readability-2026-10-14",
@@ -2916,15 +2918,15 @@
     "versionLabel": "Update 43.2",
     "publishedDate": "2026-10-13",
     "effectiveDate": "2026-10-14",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "官方列PC维护10月14日00:00–08:30 UTC、主机10月22日01:00–09:00 UTC。本轮仅核实补丁与维护排期，未用当前日期代替维护完成证据。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "10 月 14 日 PUBG 官方确认 43.2 已上线 PC。主机排期为 10 月 22 日，主机专属修复的实际日期待核。",
     "scopeNote": "本条只记录所列版本与适用范围，不代表今日仍开放；未公开参数不推定。",
     "sourceUrl": "https://pubg.com/en/news/11136",
     "sourceHeading": "World > Erangel",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-01",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubg-43-2-2026-11-01.jpg",
     "imageSource": "官方公告版本配图，未展示本条全部改动",
     "imageStatus": "verified_official",
@@ -2932,7 +2934,8 @@
     "imageSourcePageUrl": "https://pubg.com/en/news/11136",
     "imageScope": "version",
     "imageScopeLabel": "版本配图",
-    "imageReviewedAt": "2026-11-01"
+    "imageReviewedAt": "2026-11-01",
+    "releaseProofUrl": "https://x.com/PUBG/status/2110297283367456910"
   },
   {
     "id": "pubg-update-43-2-console-input-2026-10-14",
@@ -2963,16 +2966,16 @@
     "designObservation": "设计推断：将输入、地图与资源的具体改变分别留档，避免版本概述掩盖适用范围。",
     "versionLabel": "Update 43.2",
     "publishedDate": "2026-10-13",
-    "effectiveDate": "2026-10-14",
+    "effectiveDate": "2026-10-22",
     "effectiveDateStatus": "scheduled",
-    "timingNote": "官方列PC维护10月14日00:00–08:30 UTC、主机10月22日01:00–09:00 UTC。本轮仅核实补丁与维护排期，未用当前日期代替维护完成证据。",
+    "timingNote": "主机版排期为 10 月 22 日。10 月 14 日的上线回执仅适用于 PC。",
     "scopeNote": "本条只记录所列版本与适用范围，不代表今日仍开放；未公开参数不推定。",
     "sourceUrl": "https://pubg.com/en/news/11136",
     "sourceHeading": "(Console) Controller Input Improvements",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-01",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubg-43-2-2026-11-01.jpg",
     "imageSource": "官方公告版本配图，未展示本条全部改动",
     "imageStatus": "verified_official",
@@ -3014,15 +3017,15 @@
     "versionLabel": "Update 43.2",
     "publishedDate": "2026-10-13",
     "effectiveDate": "2026-10-14",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "官方列PC维护10月14日00:00–08:30 UTC、主机10月22日01:00–09:00 UTC。本轮仅核实补丁与维护排期，未用当前日期代替维护完成证据。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "10 月 14 日 PUBG 官方确认 43.2 已上线 PC。主机排期为 10 月 22 日，主机专属修复的实际日期待核。",
     "scopeNote": "本条只记录所列版本与适用范围，不代表今日仍开放；未公开参数不推定。",
     "sourceUrl": "https://pubg.com/en/news/11136",
     "sourceHeading": "Bug Fixes > Gameplay / World / UX/UI",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-01",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubg-43-2-2026-11-01.jpg",
     "imageSource": "官方公告版本配图，未展示本条全部改动",
     "imageStatus": "verified_official",
@@ -3030,7 +3033,8 @@
     "imageSourcePageUrl": "https://pubg.com/en/news/11136",
     "imageScope": "version",
     "imageScopeLabel": "版本配图",
-    "imageReviewedAt": "2026-11-01"
+    "imageReviewedAt": "2026-11-01",
+    "releaseProofUrl": "https://x.com/PUBG/status/2110297283367456910"
   },
   {
     "id": "pubgm-update-inflatable-boat-2026-09-09",
@@ -3804,13 +3808,13 @@
     "effectiveDate": "2026-11-03",
     "effectiveDateStatus": "confirmed",
     "timingNote": "11 月 2 日公布补丁说明，官方于 11 月 3 日确认「破译天机」赛季上线。公告未列各地区的具体开放时间。",
-    "scopeNote": "首发照明调整适用于电流区夜版。11 月 6 日起地图轮换改用白天版，夜版返场待官方确认。",
+    "scopeNote": "首发照明调整适用于电流区夜版。11 月 6 日起地图轮换改用白天版，后续夜版于 11 月 25 日恢复轮换。",
     "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
     "sourceHeading": "MAPS > E-District Night Adjustments; Global Rendering & Readability Updates / BUG FIXES > MAPS BUG FIXES",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/apex-cipher-2026-11-15.jpg",
     "imageSource": "官方版本配图，未展示本条具体机制",
     "imageStatus": "verified_official",
@@ -3818,7 +3822,8 @@
     "imageSourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
     "imageScope": "version",
     "imageScopeLabel": "官方版本配图",
-    "imageReviewedAt": "2026-11-15"
+    "imageReviewedAt": "2026-11-15",
+    "followUpSourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085"
   },
   {
     "id": "apex-update-cipher-ranked-match-info",
@@ -4191,15 +4196,15 @@
     "versionLabel": "44.1",
     "publishedDate": "2026-11-03",
     "effectiveDate": "2026-11-18",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "北京时间排期为电脑端 11 月 18 日 15:00 至 12 月 2 日维护前，主机端 11 月 26 日 15:00 至 12 月 10 日维护前。",
-    "scopeNote": "适用范围以对应版本原文为准。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "11 月 18 日 PUBG 官方确认 PC 已开放。PC 北京时间 11 月 18 日 15:00 至 12 月 2 日维护前。主机公告安排 11 月 26 日 15:00 至 12 月 10 日维护前，实际开放待独立核实。",
+    "scopeNote": "本条生效日期指 PC。",
     "sourceUrl": "https://www.pubg.com/en/news/11338",
     "sourceHeading": "Xeno Point: Hell",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubg-xeno-2026-11-15.jpg",
     "imageSource": "官方对应对象原图",
     "imageStatus": "verified_official",
@@ -4207,7 +4212,10 @@
     "imageSourcePageUrl": "https://www.pubg.com/en/news/11338",
     "imageScope": "specific",
     "imageScopeLabel": "官方对象配图",
-    "imageReviewedAt": "2026-11-15"
+    "imageReviewedAt": "2026-11-15",
+    "releaseProofUrl": "https://x.com/PUBG/status/2122978265967087671",
+    "eventStartDate": "2026-11-18",
+    "eventEndDate": "2026-12-02"
   },
   {
     "id": "pubg-update-441-lmg-rotation",
@@ -5269,13 +5277,13 @@
     "effectiveDate": "2026-11-11",
     "effectiveDateStatus": "confirmed",
     "timingNote": "全球公告列出的开放期为北京时间 11 月 11 日 10:00 至 2027 年 1 月 13 日 04:59。日服问题公告确认主题玩法已开放。客户端于 11 月 11 日至 12 日分批推送。",
-    "scopeNote": "适用范围以对应版本原文为准。",
+    "scopeNote": "适用范围以对应版本原文为准。 12 月 1 日官方修复回顾确认修正了封印塔内的隐形墙。",
     "sourceUrl": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
     "sourceHeading": "Battle Royale Update > Arctic Chronicles > Scene Mechanics > Ancient Beast",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
     "imageSource": "官方版本配图，未展示本条具体机制；日本服4.7问题公告所用通用配图。",
     "imageStatus": "verified_official",
@@ -5283,7 +5291,8 @@
     "imageSourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
     "imageScope": "version",
     "imageScopeLabel": "官方版本配图",
-    "imageReviewedAt": "2026-11-15"
+    "imageReviewedAt": "2026-11-15",
+    "followUpSourceUrl": "https://x.com/PUBGMOBILE/status/2127729072000110768"
   },
   {
     "id": "pubgm-update-47-arctic-revival",
@@ -5451,7 +5460,7 @@
     "id": "pubgm-update-47-subzero-storm",
     "objectKey": "pubgm-update-47-subzero-storm",
     "contentKind": "core_update",
-    "title": "海岛零度计划预告全图天气、卫星补给与冻结通路",
+    "title": "海岛零度计划加入全图天气、卫星补给与冻结通路",
     "game": "PUBG Mobile",
     "categories": [
       "map_poi",
@@ -5472,7 +5481,9 @@
     "mapNames": [
       "海岛"
     ],
-    "sourceModeIds": [],
+    "sourceModeIds": [
+      "pubgm-erangel-subzero-2026"
+    ],
     "sourceMapIds": [],
     "before": "",
     "after": "动态天气在4种状态间切换，雪区暴风雪限制视野并减速。防空洞等地出现卫星残骸，后续随机坠落；残骸可出用耐久抵御蓝圈的防护服。冰封门窗须破坏通行，雪堆可被载具破坏或用液氮加固；新增蓝圈手雷、液氮罐、雪雾弹药及滑雪板。",
@@ -5481,23 +5492,26 @@
     "versionLabel": "4.7",
     "publishedDate": "2026-11-11",
     "effectiveDate": "2026-12-03",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "公告排期为北京时间 12 月 3 日 10:00 至 2027 年 1 月 14 日 04:59。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "12 月 3 日 PUBG MOBILE 官方实装视频确认开放。公告窗口为 UTC 12 月 3 日 02:00 至 2027 年 1 月 13 日 20:59。",
     "scopeNote": "适用范围以对应版本原文为准。",
     "sourceUrl": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
     "sourceHeading": "Battle Royale Update > Erangel Subzero",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-15",
-    "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
-    "imageSource": "官方版本配图，未展示本条具体机制；日本服4.7问题公告所用通用配图。",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/modes/pubgm-erangel-subzero.png",
+    "imageSource": "PUBG MOBILE「海岛零度计划」活动页章节图。",
     "imageStatus": "verified_official",
-    "imageAssetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
-    "imageSourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
-    "imageScope": "version",
-    "imageScopeLabel": "官方版本配图",
-    "imageReviewedAt": "2026-11-15"
+    "imageAssetSourceUrl": "https://www.pubgmobile.com/images/event/Break-Its-Hold2/s2_pic.png?v=4.7.46",
+    "imageSourcePageUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节图",
+    "imageReviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://www.youtube.com/watch?v=TtQWu3z-56Y",
+    "eventStartDate": "2026-12-03",
+    "eventEndDate": "2027-01-13"
   },
   {
     "id": "pubgm-update-47-classic-consumables",
@@ -5632,13 +5646,13 @@
     "effectiveDate": "2026-11-13",
     "effectiveDateStatus": "confirmed",
     "timingNote": "官方 11 月 13 日发布海豹市介绍并确认地铁逃生 U-Chapter 0 同日开始。该章公告时段为北京时间 11 月 13 日 10:00 至 2027 年 1 月 13 日 04:59。",
-    "scopeNote": "适用于地铁逃生 U-Chapter 0。开箱时长和弹药重量的具体数值未公布。",
+    "scopeNote": "适用于地铁逃生 U-Chapter 0。开箱时长和弹药重量的具体数值未公布。 12 月 1 日官方修复回顾另列地铁试验场边界与物资箱陷入墙体的问题。",
     "sourceUrl": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
     "sourceHeading": "Varied Gameplay Experience > Metro Royale Updates",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
     "imageSource": "官方版本配图，未展示本条具体机制；日本服4.7问题公告所用通用配图。",
     "imageStatus": "verified_official",
@@ -5647,7 +5661,8 @@
     "imageScope": "version",
     "imageScopeLabel": "官方版本配图",
     "imageReviewedAt": "2026-11-15",
-    "effectiveDateEvidenceUrl": "https://x.com/PUBGMOBILE/status/2121264316427182309"
+    "effectiveDateEvidenceUrl": "https://x.com/PUBGMOBILE/status/2121264316427182309",
+    "followUpSourceUrl": "https://x.com/PUBGMOBILE/status/2127729072000110768"
   },
   {
     "id": "pubgm-update-47-pve-seal-city",
@@ -6040,15 +6055,15 @@
     "versionLabel": "1.39.13 雪战冬日",
     "publishedDate": "2026-11-11",
     "effectiveDate": null,
-    "effectiveDateStatus": "unverified",
-    "timingNote": "正式补丁公告称更新后每周五至周日限时开放。未公布首个实际开放窗口的具体起止时刻。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "11 月 15 日和平精英官方账号公告确认周末暴富空投已开放。 11 月 14 日为原排期，首开日待核。",
     "scopeNote": "腾讯完整补丁称「暴富空投」，写明开启队友各有拾取配额，未列每人件数和品级。11 月 10 日的 App Store 版本节点称「大金空投」，并写每人可拾取 1 件同种橙色变卖物。数量与品级按来源分别记录。",
     "sourceUrl": "https://gp.qq.com/gicp/news/1134/18949560.html",
     "sourceHeading": "地铁逃生：钢铁之鸣 > 新随机事件——巨大空投：暴富空投",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
     "imageSource": "官方版本配图，未展示本条具体机制",
     "imageStatus": "verified_official",
@@ -6067,7 +6082,10 @@
         "label": "开发者 App Store 版本说明 · 11 月 10 日",
         "url": "https://apps.apple.com/cn/app/id1321803705"
       }
-    ]
+    ],
+    "scheduledEffectiveDate": "2026-11-14",
+    "releaseProofUrl": "https://www.sina.cn/news/detail/5365556173867361.html",
+    "availabilityConfirmedBy": "2026-11-15"
   },
   {
     "id": "hpjy-update-13913-metro-spider",
@@ -6106,16 +6124,16 @@
     "designObservation": "设计推断：把战斗、物资与撤离串成同一可争夺对象。",
     "versionLabel": "1.39.13 雪战冬日",
     "publishedDate": "2026-11-10",
-    "effectiveDate": "2026-11-14",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "官网列为 CH.15 计划于 11 月 14 日放入对局。11 月 14 日官方另有冰封列车返场物料，地铁常规地图里的独立掉落仍待首开证据。",
+    "effectiveDate": null,
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "11 月 18 日热更调低异变战蛛技能音量，确认首领已进入对局。 11 月 14 日为原排期，首开日待核。",
     "scopeNote": "适用范围以对应版本原文为准。",
     "sourceUrl": "https://gp.qq.com/gicp/news/1134/18949560.html",
     "sourceHeading": "地铁逃生：钢铁之鸣 > 新战局事件：战蛛失控",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
     "imageSource": "官方版本配图，未展示本条具体机制",
     "imageStatus": "verified_official",
@@ -6124,7 +6142,10 @@
     "imageScope": "version",
     "imageScopeLabel": "官方版本配图",
     "imageReviewedAt": "2026-11-15",
-    "scheduleSourceUrl": "https://www.sina.cn/news/detail/5364475131595057.html"
+    "scheduleSourceUrl": "https://www.sina.cn/news/detail/5364475131595057.html",
+    "scheduledEffectiveDate": "2026-11-14",
+    "releaseProofUrl": "https://gp.qq.com/gicp/news/1134/18955133.html",
+    "availabilityConfirmedBy": "2026-11-18"
   },
   {
     "id": "hpjy-update-13913-superbody-phantom",
@@ -6525,7 +6546,7 @@
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/delta-brakkesh-2026-11-15.png",
     "imageSource": "官方对应对象原图",
     "imageStatus": "verified_official",
@@ -6534,7 +6555,20 @@
     "imageScope": "specific",
     "imageScopeLabel": "官方对象配图",
     "imageReviewedAt": "2026-11-15",
-    "releaseProofUrl": "https://deltaforce.garena.com/en/news/all/STZAUY"
+    "releaseProofUrl": "https://deltaforce.garena.com/en/news/all/STZAUY",
+    "eventNote": "Garena 11 月 26 日另列巴克什阵营标杆活动任务。11 月 27 日至 12 月 10 日的活动将阵营目标和成功撤离与限时奖励关联。该期限仅对应活动奖励。",
+    "eventSourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "eventImage": {
+      "path": "assets/core-updates/delta-brakkesh-factions.png",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261126_update/image6.png",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+      "sha256": "902769ac6b81342c6c70e9339b610727d68de4b8629688a0150caed111219654",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "caption": "Garena 的阵营标杆活动任务图。"
+    }
   },
   {
     "id": "delta-update-aurora-fate-contracts-expert-handler",
@@ -7606,15 +7640,15 @@
     "versionLabel": "第 11 赛季「转向」· 两周年活动",
     "publishedDate": "2026-09-22",
     "effectiveDate": "2026-09-24",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "发行商于 9 月 22 日刊出更新，本文所列活动期为 9 月 24 日至 10 月 15 日。独立的正式开放记录待核实。",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "9 月 24 日全球服周年公告列出当日开启的 On Haavk 与 Inside Haavk，两项活动至 10 月 15 日。",
     "scopeNote": "Garena 烽火地带周年活动。公告未列任务的具体互动步骤或局外论坛账号信息。",
     "sourceUrl": "https://deltaforce.garena.com/en/news/all/5ENTSR",
     "sourceHeading": "OPERATIONS EVENTS > ON HAAVK; INSIDE HAAVK",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/delta-anniversary-on-haavk.png",
     "imageSource": "Garena ON HAAVK 对应小节原图，画面为哈夫克终端。具体玩法以公告文字为准。",
     "imageStatus": "verified_official",
@@ -7622,7 +7656,8 @@
     "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/all/5ENTSR",
     "imageScope": "section",
     "imageScopeLabel": "官方小节配图",
-    "imageReviewedAt": "2026-11-16"
+    "imageReviewedAt": "2026-11-16",
+    "releaseProofUrl": "https://steamcommunity.com/games/2507950/announcements/detail/694271289525799608?l=english"
   },
   {
     "id": "delta-update-s11-anniversary-insurance-supply",
@@ -10068,7 +10103,7 @@
     "publishedDate": "2026-11-06",
     "effectiveDate": "2026-11-06",
     "effectiveDateStatus": "confirmed",
-    "timingNote": "EA 于 11 月 6 日在 Steam 官方公告确认已移出夜版并接入白天版。EA 论坛公告确认同一变化。夜版回归尚无确切排期。",
+    "timingNote": "EA 于 11 月 6 日在 Steam 官方公告确认已移出夜版并接入白天版。EA 论坛公告确认同一变化。11 月 25 日 EA 确认夜版恢复轮换。",
     "scopeNote": "涵盖官方公告所称全部地图轮换。私房手动选图不在该公告的明确说明中。",
     "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends---map-change-update/13858707",
     "sourceHeading": "MAP CHANGE",
@@ -10077,7 +10112,7 @@
     ],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/apex-cipher-2026-11-15.jpg",
     "imageSource": "官方版本配图，未展示本条具体机制",
     "imageStatus": "verified_official",
@@ -10086,7 +10121,8 @@
     "imageScope": "version",
     "imageScopeLabel": "官方版本配图",
     "imageReviewedAt": "2026-11-16",
-    "effectiveDateEvidenceUrl": "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392341"
+    "effectiveDateEvidenceUrl": "https://steamcommunity.com/games/1172470/announcements/detail/680766308468392341",
+    "followUpSourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085"
   },
   {
     "id": "apex-update-cipher-evac-tower-usage-fix",
@@ -11198,7 +11234,7 @@
     "id": "hpjy-update-13913-metro-wandering-trader",
     "objectKey": "hpjy-metro-wandering-trader",
     "contentKind": "core_update",
-    "title": "地铁地图预告云游商人老铁和可互动的招财变卖物",
+    "title": "地铁地图加入云游商人老铁，版本公告另列招财变卖物",
     "game": "和平精英",
     "categories": [
       "map_interactable",
@@ -11224,16 +11260,16 @@
     "designObservation": "",
     "versionLabel": "1.39.13",
     "publishedDate": "2026-11-11",
-    "effectiveDate": "2026-11-14",
-    "effectiveDateStatus": "scheduled",
-    "timingNote": "官网列为 CH.15 于 11 月 14 日投放的内容。当前依据是排期，具体生效时刻待核实。",
+    "effectiveDate": null,
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "11 月 30 日修复云游商人与物资箱重合时的交互。该证据确认商人已出现，招财变卖物仍仅见版本说明。 11 月 14 日为原排期，首开日待核。",
     "scopeNote": "公告未给商人价目、固定刷新点或掉率。",
     "sourceUrl": "https://gp.qq.com/gicp/news/1134/18949560.html",
     "sourceHeading": "地铁逃生：钢铁之鸣 > 新变卖物 / 新场景机制",
     "previousUpdateIds": [],
     "reviewStatus": "source_verified",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
     "imageStatus": "verified_official",
     "imageSource": "官方版本配图，未展示本条具体机制",
@@ -11241,7 +11277,10 @@
     "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
     "imageScope": "version",
     "imageScopeLabel": "官方版本配图",
-    "imageReviewedAt": "2026-11-16"
+    "imageReviewedAt": "2026-11-16",
+    "scheduledEffectiveDate": "2026-11-14",
+    "releaseProofUrl": "https://gp.qq.com/gicp/news/1134/18963780.html",
+    "availabilityConfirmedBy": "2026-11-30"
   },
   {
     "id": "hpjy-update-13913-metro-season-crate",
@@ -14131,5 +14170,3549 @@
     "imageScopeLabel": "官方版本配图",
     "imageReviewedAt": "2026-11-16",
     "effectiveDateEvidenceUrl": "https://gp.qq.com/gicp/news/1134/18949560.html"
+  },
+  {
+    "id": "ow-update-subrole-passives-2026-02-10",
+    "objectKey": "ow-role-and-subrole-passives",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "三大职责拆分为 10 类子职责被动并将交战减疗改为全员基础属性",
+    "categories": [
+      "combat_rules",
+      "in_match_usability"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛",
+      "6v6 开放职责"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "ow-flashpoint-2023",
+      "ow-6v6-hacked-and-queues-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "三大职责各自共用单一固定被动；仅输出职责攻击时施加交战受治疗减免，仅支援职责可隔墙看到队友生命值状态，重装职责统一自带击退抗性与暴击减伤。",
+    "after": "移除原输出与支援大类职责被动，将交战伤害减疗 30%（对重装 15%）改为全英雄基础效果，并开放全英雄隔墙查看队友血量状态；重装拆分为先锋（滞空满 0.8 秒回血 75）、斗士（暴击减伤 25%、残血移速 +20%）、坚盾（击退与减速抗性 40%）；输出拆分为专家（淘汰后 3 秒换弹提速 50%）、侦察（打残半血以下敌人显形 5 秒）、游击（血包额外回复 +75）、神射手（暴击按伤害缩减位移冷却）；支援拆分为战术家（大招溢出充能最多保留 25%）、医护（武器治疗队友时按 25% 自疗）、生存者（使用位移技能立即激活被动回血）。",
+    "playerImpact": "同职责内的英雄选择获得了明确的被动机制分野（如游击抢血包、战术家攒溢出大招），非输出位也能稳定施加减疗，全员无需依赖支援报点即可判断队友残血位置。",
+    "designObservation": "设计推断：当英雄池扩大到四十余名角色时，单一职责通用被动容易对部分英雄过强而对另一些英雄无感；按战斗子定位拆分被动能减少一刀切平衡的副作用。",
+    "versionLabel": "黑爪之治第 1 赛季（2026-02-10）",
+    "publishedDate": "2026-02-09",
+    "effectiveDate": "2026-02-10",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "官方补丁页面发布于 2026-02-09，正文标题与第 1 赛季公告均确认于 2026-02-10 正式实装；2 月 17 日再发专题图文说明。",
+    "scopeNote": "适用于核心 PvP 队列；同补丁还调整了直布罗陀监测站三段区域的高台坡道、掩体与血包点位。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/02",
+    "sourceHeading": "Hero Updates: General / Heroes Update: Sub Roles",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-roles-refined-2026-02.png",
+    "imageSource": "《守望先锋》「Roles Refined」子职责被动官方专题配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/1ff92cb64bcb15857ec7c8a751b14660d79cf4de.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/533249315639919262",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方机制配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-antarctic-peninsula-rework-2026-04-14",
+    "objectKey": "ow-map-antarctic-peninsula",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "南极半岛三张控制子地图侧翼通路与视野改造",
+    "categories": [
+      "map_poi"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛"
+    ],
+    "mapNames": [
+      "南极半岛（Antarctic Peninsula：破冰船 / 科考站 / 地下设施）"
+    ],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "原版南极半岛科考站主隘口狭窄、地下设施层高偏低且集结区与绕后路线视线杂乱。",
+    "after": "破冰船（Icebreaker）梳理侧翼通道并新增自然通往目标点的替代路径；科考站（Research Station）拓宽主隘口并增加后方绕后侧道；地下设施（Underground）抬高天花板、简化房间结构并清理进攻集结区视野。",
+    "playerImpact": "进攻方在科考站和地下设施不再被迫挤入单一狭窄门洞，高机动与空战英雄在抬高顶棚后拥有更大的立体拉扯空间。",
+    "designObservation": "设计推断：控制图（Control）若主通道过窄且缺少可用侧道，先占点一方极易在门洞形成锁死压制；打通绕后并抬高空间能恢复返场进攻的路线选择。",
+    "versionLabel": "黑爪之治第 2 赛季：巅峰（2026-04-14）",
+    "publishedDate": "2026-04-14",
+    "effectiveDate": "2026-04-14",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 4 月 14 日第 2 赛季上线公告确认重做版南极半岛即日回归，4 月 16 日官方专题详列三张子图改动。",
+    "scopeNote": "覆盖南极半岛全部三张占领要点子地图；同版本上线新输出英雄 Sierra 与赛后 MVP 嘉奖投票。",
+    "sourceUrl": "https://store.steampowered.com/news/app/2357570/view/498351387739951642",
+    "sourceHeading": "Antarctic Peninsula Map Rework",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-antarctic-rework-2026-04.png",
+    "imageSource": "《守望先锋》第 2 赛季官方博文中南极半岛重做（Antarctic Peninsula Map Rework）专属配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/1cfd70758e9d13c1aa7a3c6d1dca8a5c628f2b57.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/498351387739951642",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方地图配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-tokyo-neon-junction-lobby-ban-2026-06-16",
+    "objectKey": "ow-neon-junction-and-hero-bans",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "新增东京混合地图「霓虹交汇处」与竞技第 5 禁用槽「全场禁用」",
+    "categories": [
+      "map_poi",
+      "combat_rules",
+      "in_match_usability"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛",
+      "角斗领域"
+    ],
+    "mapNames": [
+      "霓虹交汇处（Neon Junction）",
+      "绿洲城大学（Oasis University）"
+    ],
+    "sourceModeIds": [
+      "ow-stadium-2025"
+    ],
+    "sourceMapIds": [],
+    "before": "竞技英雄禁用仅设 4 个禁用位且受单职责最多禁用 2 名英雄限制，单名队友投出的第 3 顺位禁用票即可误禁己方队友常用英雄。",
+    "after": "新增东京夜景混合（Hybrid）地图「霓虹交汇处（Neon Junction）」与双持半自动手枪及投掷摩托的新输出英雄紫音（Shion），角斗领域同步加入绿洲城大学控制图；竞技禁用阶段引入预设常用英雄谱（Roster），玩家第 1 顺位首选英雄自动计 -3 反对票以抵消单名队友的第 3 顺位禁用票（7/5/3 分制），并新增可突破单职责 2 人上限的第 5 禁用位「全场禁用（Lobby Ban）」——当双方队伍均对该英雄投出至少 1 票且全场合计达到 10 票时直接禁用。",
+    "playerImpact": "绝活英雄更不易被单名队友随手禁掉，而双方共同厌恶的强势版本英雄即便同职责已满 2 个禁用位也会被第 5 槽位请出对局。",
+    "designObservation": "设计推断：给首选英雄赋负票保护己方体验，再用跨队合票的第 5 槽承接全场共识痛点，兼顾了阵容专精玩家与对局环境自净。",
+    "versionLabel": "黑爪之治第 3 赛季：深入虎穴（2026-06-16）",
+    "publishedDate": "2026-06-16",
+    "effectiveDate": "2026-06-16",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 6 月 16 日第 3 赛季正式上线补丁与 Steam 公告同步确认实装。",
+    "scopeNote": "霓虹交汇处适用于快速与竞技混合图池；首选英雄负票与全场禁用适用于竞技比赛英雄禁用阶段。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/06",
+    "sourceHeading": "New Map: Neon Junction / Competitive Play Updates > Hero Bans",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-s3-neon-junction-2026-06.png",
+    "imageSource": "《守望先锋》黑爪之治第 3 赛季「深入虎穴」官方主视觉；版本配图，未展示本条禁用界面细节（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/fd42d62ef1c52996afc6c9d40b164698454a0219.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/696514211055930220",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-july14-stadium-clash-and-gadgets-2026-07-14",
+    "objectKey": "ow-stadium-clash-capture-and-items",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "角斗领域「交锋」回合占点加速上限提至 300% 并调整核心物品与反空装置",
+    "categories": [
+      "combat_rules",
+      "economy_loot",
+      "equipment"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "角斗领域（Stadium）"
+    ],
+    "mapNames": [
+      "花冈（Hanaoka）",
+      "阿努比斯王座（Throne of Anubis）"
+    ],
+    "sourceModeIds": [
+      "ow-stadium-2025",
+      "ow-clash-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "角斗领域内的交锋（Clash）回合随时间推移的占领速度加成上限为 200%，增速为每秒 +1%；史诗通用技能物品「三连发汤姆逊」无内置触发间隔，每次附加目标当前生命 5% 伤害且持续 5 秒；反飞行装置「漩涡瓶（Vortex Vial）」售价 9500、冷却 25 秒。",
+    "after": "2026 年 7 月 14 日季中补丁将角斗领域内交锋回合随时间递增的占领加速上限从 200% 提高至 300%，递增速率从每秒 +1% 提高至每秒 +2%；「三连发汤姆逊」新增 0.5 秒后续触发内置冷却，附加伤害从目标当前生命的 5% 降至 3%，持续时间从 5 秒降至 3 秒；「漩涡瓶」售价从 9500 降至 9000、冷却从 25 秒大幅缩短至 15 秒，「装置增效器」冷却缩减从 25% 提至 35%。",
+    "playerImpact": "高坦度高治疗阵容在角斗领域交锋图中反复踩点拖延的收益显著下降，同时地面英雄能以更低价格与更高频率启用漩涡瓶限制敌方滞空英雄。",
+    "designObservation": "设计推断：多回合制竞技场必须严控单回合极端超时；拉快残局占点倍率能比单纯削弱治疗更精准地终结僵局。",
+    "versionLabel": "2026-07-14 季中补丁",
+    "publishedDate": "2026-07-14",
+    "effectiveDate": "2026-07-14",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 7 月 14 日正式服补丁（夏季运动会同步上线）即日生效。",
+    "scopeNote": "仅适用于角斗领域（Stadium）模式中的交锋回合与军械库通用物品/装置。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/07",
+    "sourceHeading": "Overwatch Retail Patch Notes – July 14, 2026 > Stadium Updates",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-stadium-armory-2025.jpg",
+    "imageSource": "《守望先锋》角斗领域军械库物品与异能界面官方配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/27f07677ec5fe3843107a254402723db723b3f75.jpg",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/836088461785040100",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-july-midseason-perks-and-6v6-sustain-2026-07-30",
+    "objectKey": "ow-role-and-subrole-passives",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "7 月季中英雄威能调整与月底 6v6 全局减疗及子职责被动测试",
+    "categories": [
+      "combat_rules"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛",
+      "骇入快速比赛（6v6 测试）",
+      "开放职责"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "ow-6v6-hacked-and-queues-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "7 月中旬前卡西迪主威能「银弹」投射物半径为 0.17，布丽吉塔「鼓舞士气」无瞬间治疗（持续治疗 60），渣客女王「命令怒吼」在 5v5/6v6 冷却为 12/15 秒；常规交战减疗为 30%，游击子职责血包额外回复为 +75。",
+    "after": "7 月 14 日正式服补丁将卡西迪「银弹」投射物尺寸从 0.17 缩至 0.07、西格玛护盾值从 275 降至 250 且次级威能「超速再生」转化率从 40% 降至 30%、布丽吉塔「鼓舞士气」改为触发瞬间回复 12 点生命且持续回复调为 45、安娜生物手雷伤害与治疗从 75 提至 90、渣客女王「命令怒吼」冷却在 5v5/6v6 分别降至 10/13 秒；7 月 30 日针对 6v6 骇入周末与开放职责测试，将交战减疗从 30% 下调至 15%，重装受击/受疗大招折减从 20% 提至 40%，并将游击血包额外回复从 75 降至 50（该项游击下调随后在 8 月 11 日第 4 赛季正式并入常规全模式）。",
+    "playerImpact": "常规对局中强命中威能容错收窄而布丽吉塔与安娜的瞬间抬血增强；6v6 测试环境则通过降低减疗、压缩大招获取与双坦防御持续时间，验证双前排下的技能周转节奏。",
+    "designObservation": "设计推断：先在周末骇入与开放职责验证子职责被动改动（如游击血包收益），再将验证有效的单项抽入下一赛季正式服，降低了全局规则试错风险。",
+    "versionLabel": "2026-07-14 及 2026-07-30 补丁",
+    "publishedDate": "2026-07-30",
+    "effectiveDate": "2026-07-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "常规英雄与威能调整于 2026-07-14 实装，6v6 骇入快速比赛与开放职责专项调整于 2026-07-30 补丁上线。",
+    "scopeNote": "7 月 14 日改动覆盖常规快速与竞技模式；7 月 30 日改动限定于骇入快速比赛与周末开放职责（其中游击血包 +75→+50 于 8 月 11 日转为全局常驻）。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/07",
+    "sourceHeading": "Overwatch Retail Patch Notes – July 14, 2026 & July 30, 2026 > Hero Updates",
+    "previousUpdateIds": [
+      "ow-update-subrole-passives-2026-02-10"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-roles-refined-2026-02.png",
+    "imageSource": "《守望先锋》子职责被动系统官方配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/1ff92cb64bcb15857ec7c8a751b14660d79cf4de.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/533249315639919262",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-s4-map-reworks-and-combat-hud-2026-08-11",
+    "objectKey": "ow-paraiso-eichenwalde-and-combat-hud",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "帕拉伊苏与艾兴瓦尔德咽喉点通路改造及局内团队存活/保护反馈 HUD",
+    "categories": [
+      "map_poi",
+      "in_match_usability"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛"
+    ],
+    "mapNames": [
+      "帕拉伊苏（Paraíso）",
+      "艾兴瓦尔德（Eichenwalde）",
+      "釜山（Busan）"
+    ],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "帕拉伊苏 A/B 点与艾兴瓦尔德首个桥洞隘口进攻路线单一；局内缺少直观的敌我存活人数与队友返场进度条，重装减伤救人缺少类似支援「救援（Saves）」的明确反馈。",
+    "after": "帕拉伊苏围绕 A、B 两点新增绕行捷径与高台通道，艾兴瓦尔德在第一道隘口新增可占领高地的钢琴店等突破路线，釜山同步更新黑爪袭击后的机甲基地空间；HUD 在击杀播报上方新增「团队状态指示器」（实时显示敌我存活人数、队友复活倒计时及可选返场步行预估），为重装新增减伤救下致命一击的「保护（Protects）」统计与播报，扩展过量生命与喷气猫悬崖牵引的救援判定，并在动态栏恢复个人伤害贡献百分比。",
+    "playerImpact": "进攻方在两张老混合图的咽喉点获得了新的高台拉枪线路径；局内无需频繁打开记分板即可判断人数差与队友返场时机，决定撤退或接团更果断。",
+    "designObservation": "设计推断：把人数差与返场读条常驻在击杀播报上方，能显著减少路人局因信息滞后造成的逐个送头（Staggering）。",
+    "versionLabel": "黑爪之治第 4 赛季：釜山英雄（2026-08-11）",
+    "publishedDate": "2026-08-11",
+    "effectiveDate": "2026-08-11",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 8 月 10 日发布赛季前瞻图文，8 月 11 日随第 4 赛季补丁正式实装（艾兴瓦尔德于 8 月 19 日修复问题后恢复竞技轮换）。",
+    "scopeNote": "同版本加入重装新英雄 D.Mon（坚盾子职责）以及位于白金与钻石之间的新段位「翡翠（Emerald）」。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/08",
+    "sourceHeading": "Map Reworks: Paraíso, Eichenwalde, Busan / General Updates > In-Combat Feedback Improvements",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-s4-map-reworks-2026-08.png",
+    "imageSource": "《守望先锋》第 4 赛季官方前瞻中地图重做（Familiar Battlegrounds Refreshed）专属配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/0d8331e9bfa5a664ec8e0c9b6e4de4164a1c879c.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/670624854980953450",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方地图配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-s5-grimsvotn-sombra-roadhog-rework-2026-10-06",
+    "objectKey": "ow-sombra-roadhog-rework-and-grimsvotn",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "新运载地图「格里姆火山」上线、黑影转支援及路霸重做与受击体积标准化",
+    "categories": [
+      "combat_rules",
+      "map_poi",
+      "equipment"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛",
+      "6v6 开放职责"
+    ],
+    "mapNames": [
+      "格里姆火山监测站（Watchpoint: Grímsvötn）"
+    ],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "黑影为输出英雄（侦察子职责），拥有沉默敌方技能的「黑客入侵」与「病毒」；路霸使用单发散弹爆裂枪与右键中距弹，钩中拉至 3 米；全局大/小即时命中半径为 0.07/0.04 米。",
+    "after": "新增冰岛火山监狱运载地图「格里姆火山」与支援英雄血律（Doctrine）；黑影转为支援（战术家子职责），移除沉默敌人的「黑客入侵」与「病毒」，新增 2 层充能治疗友军（瞬间 65 + 每秒 25 至上限 175）并可无消耗骇入血包/造物的「热修（Hotfix）」、投掷 5 米领域造成治疗并使区域内敌人自身伤害与治疗输出减半（50% 弱化 Weaken）的「赛博空间（Cyberspace）」以及透视满充能敌方大招的被动「密谋者」；路霸爆裂枪改为两连发（含 34 伤害中心大弹丸，暴击倍率 2x→1.5x），链钩拉拽终点由 3 米拉远至 4.5 米，移除旧右键并新增 2 秒吸收前方投射物按 30% 转化发射 75–200 伤害爆炸弹的「废品压缩器（Trash Compactor）」；全局统一校准各英雄受击体积并将即时命中半径下调至 0.04/0.02 米。",
+    "playerImpact": "面对黑影不再被突然封锁技能，而是需要在其赛博空间领域内规避高达 50% 的输出/治疗衰减；路霸秒杀满血脆皮难度上升，但具备了替队友吸收火力并反打爆炸弹的正面护阵手段。",
+    "designObservation": "设计推断：用「降低敌方伤害与治疗输出（Weaken）」替代「禁止按键施法（Silence）」，保留了黑影打断敌方爆发窗口的战术价值，同时消除了剥夺玩家操作权的挫败感。",
+    "versionLabel": "黑爪之治第 5 赛季：暗红之律（2026-10-06）",
+    "publishedDate": "2026-10-06",
+    "effectiveDate": "2026-10-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 10 月 6 日美西时间 11:00（北京时间 10 月 7 日 02:00）随第 5 赛季正式实装；10 月 13 日热修微调路霸中心弹丸伤害（34→40）及黑影伤害。",
+    "scopeNote": "适用于核心快速、竞技与 6v6 队列（废品压缩器与链钩在 5v5/6v6 下设有 1 秒冷却差）。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10",
+    "sourceHeading": "Hero Updates > General / Hero Reworks > Roadhog & Sombra / Hero Hit Volumes",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-s5-grim-doctrine-2026-10.png",
+    "imageSource": "《守望先锋》黑爪之治第 5 赛季「暗红之律」官方主视觉；版本配图，未展示本条重做技能实机画面（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/87b7da400020e264c7fb8afbbfa3532abd458ab3.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/676258159214461595",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-nov-midseason-aura-ui-and-grapple-2026-11-05",
+    "objectKey": "ow-team-aura-ui-and-wreckingball-grapple",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "第 5 赛季季中新增团战技能覆盖人数 UI 与破坏球收钩移速上限提升",
+    "categories": [
+      "in_match_usability",
+      "traversal",
+      "combat_rules"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛",
+      "6v6 开放职责"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "ow-6v6-hacked-and-queues-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "渣客女王「命令怒吼」与巴蒂斯特「愈合冲击」无范围内友军计数 UI；破坏球回收抓钩期间移速受固定上限封顶且不吃友方加速加成；黑影「赛博空间」弱化幅度为 50%，半藏主威能「音波干扰」与黑影骇入血包可互相顶替。",
+    "after": "11 月 3 日季中补丁为渣客女王「命令怒吼」与巴蒂斯特「愈合冲击」新增显示范围内及已受影响队友数量的专属 UI；渣客女王生命值在 5v5/6v6 分别提高至 425/500；黑影「赛博空间」弱化幅度由 50% 降至 40%、「热修」持续时间由 12 秒降至 10 秒，半藏「音波干扰」不再覆盖黑影已骇入血包（仅电磁脉冲 EMP 可强行覆盖）；11 月 5 日热修将破坏球收缩抓钩时的基础速度上限提高 15%，并允许友方加速技能进一步突破该移速上限。",
+    "playerImpact": "前排与支援释放关键群体技能前能直接看清覆盖队友数，避免空放；破坏球配合卢西奥、朱诺等加速队友收钩摆荡的切入爆发速度显著提升。",
+    "designObservation": "设计推断：给长冷却群体增益补齐类似卢西奥光环的受众计数 UI，能把依赖语音对表的协同门槛转化为直观的个人释放时机判断。",
+    "versionLabel": "2026-11-03 季中补丁及 11-05 热修",
+    "publishedDate": "2026-11-03",
+    "effectiveDate": "2026-11-05",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "季中主体改动于 2026-11-03 上线，破坏球抓钩速度上限热修于 2026-11-05 实装（11-16 另热修 6v6 开放职责冠军段位组排宽度）。",
+    "scopeNote": "适用于快速、竞技与开放职责模式。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11",
+    "sourceHeading": "November 3, 2026 > Hero Updates & November 5, 2026 > Wrecking Ball",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-s5-taking-reign-2026-11.png",
+    "imageSource": "《守望先锋》第 5 赛季季中「争霸之战（Taking Reign）」官方主视觉；版本配图，未展示本条局内 UI 与英雄改动（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/4bfc4c75d850f187dbc2b7f5abd616595d11808d.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/717919626870135444",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "ow-update-dec3-map-voting-variety-2026-12-03",
+    "objectKey": "ow-map-voting-rules",
+    "contentKind": "core_update",
+    "game": "守望先锋",
+    "title": "回退零票地图降权机制并将地图投票压倒性中选票差提高至 7 票",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "快速比赛",
+      "竞技比赛"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "自 2026 年 4 月 14 日起，前序对局中无人投票的地图会在后续随机候选中被系统降权减少出现；赛前地图投票达成「压倒性直接中选（Landslide）」所需领先票差为 6 票。",
+    "after": "2026 年 12 月 3 日热修完全回退「前序无人投票地图后续降权」规则，并将触发压倒性直接锁定地图（Landslide）的所需领先票差由 6 票提高至 7 票。",
+    "playerImpact": "冷门地图不再因连锁降权而在匹配池中近乎绝迹，同时单张热门地图更难直接跳过概率轮盘稳拿中选，实际游玩到的地图多样性回升。",
+    "designObservation": "设计推断：投票权重轮盘若叠加历史零票降权会产生马太效应，导致少数地图被永久挤出轮换；保留概率抽取并收紧直接锁定门槛才能平衡玩家偏好与图池新鲜度。",
+    "versionLabel": "2026-12-03 热修补丁",
+    "publishedDate": "2026-12-03",
+    "effectiveDate": "2026-12-03",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 12 月 3 日正式服不停机热修即日生效，沿用 11 月 3 日客户端回放版本。",
+    "scopeNote": "适用于所有启用赛前地图投票的匹配队列。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12",
+    "sourceHeading": "Overwatch Retail Patch Notes – December 3, 2026 > Map Voting",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/ow-s5-taking-reign-2026-11.png",
+    "imageSource": "《守望先锋》第 5 赛季季中官方主视觉；版本配图，未展示本条地图投票界面改动（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/4bfc4c75d850f187dbc2b7f5abd616595d11808d.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/717919626870135444",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-unstable-rift-and-urn-split-2026-06-30",
+    "objectKey": "deadlock-unstable-rift-and-urn",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "「不稳定裂隙」与灵魂瓮拆分为双独立目标并重做恩赐与大招节奏",
+    "categories": [
+      "map_interactable",
+      "economy_loot",
+      "combat_rules"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式"
+    ],
+    "mapNames": [
+      "诅咒苹果（The Cursed Apple）"
+    ],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-ranked-mode-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "原占山为王（King of the Hill）事件需先护送灵魂瓮（Urn）触发，每 6 分钟一轮且给予永久属性增益；携瓮者会被显形、缴械并沉默，且可手动丢瓮；复生石持续 4 分钟，士兵飞魂球可反补比例为 40%。",
+    "after": "6 月 30 日补丁将占山为王重命名为「不稳定裂隙（Unstable Rift）」，无需送瓮即可每 7 分钟随机在一条兵线独立刷新（提前 60 秒局内特效提示分路、提前 25 秒全图播报），占领后向该路派出 5 名双倍血量与伤害的裂隙士兵（经济落后 15% 时线性增至 12 名）；灵魂瓮改为 10/15/20 分钟在地图两端独立刷新并送往对侧，携瓮者不再被显形/缴械/沉默，但无法格挡、无法手动丢弃（受近战或眩晕即掉落）且拾取 45 秒后赏金开始衰减，成功交付奖励携瓮者 +4 永久增益；同补丁重做恩赐（Boon）等级收益表，全英雄终极技能冷却延长 15%，复生石缩短至 3 分钟，士兵飞魂可反补比例提至 50%。",
+    "playerImpact": "中立战略目标从单一送瓮触发拆成「兵线裂隙团战推进」与「侧翼潜行护瓮」两条并行博弈线，携瓮者可正常开枪施法但贴身被近战一拳即掉瓮。",
+    "designObservation": "设计推断：取消携瓮者的缴械沉默但禁止格挡并绑定近战打落，把原本枯燥的挨打跑酷改造成了围绕近身出拳与反抓的交互对抗。",
+    "versionLabel": "2026-06-30 补丁",
+    "publishedDate": "2026-06-30",
+    "effectiveDate": "2026-06-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Steam 官方补丁公告于 UTC 2026-06-30 17:22 发布并同步实装。",
+    "scopeNote": "适用于三线标准与排位对局；同补丁亦解除街头乱斗开局前几秒无法脱离滑索的限制。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342692003",
+    "sourceHeading": "[ Urn / King of the Hill ] & [ General ]",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-boon-table-2026-06-30.png",
+    "imageSource": "《Deadlock》2026-06-30 补丁官方恩赐等级重做数值表配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/c98e8c06b34a4ab0beab34e06f9b8d7a06ed62b0.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342692003",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-july9-urn-and-rift-tuning-2026-07-09",
+    "objectKey": "deadlock-unstable-rift-and-urn",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "7 月上旬下调携瓮者移速、扩大语音暴露距离并增强裂隙士兵双抗",
+    "categories": [
+      "map_interactable",
+      "traversal",
+      "economy_loot"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式"
+    ],
+    "mapNames": [
+      "诅咒苹果（The Cursed Apple）"
+    ],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-ranked-mode-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "6 月底改版后携瓮者享有 +2m 冲刺速度（落后方 +7m）与 +3.5m 移动速度加成，瓮每 8 秒说话一次；裂隙士兵无元灵与近战抗性，落后方最多刷出 12 名；建筑击破附近英雄独享赏金比例为 40%。",
+    "after": "2026 年 7 月 9 日补丁移除携瓮者 +2m 冲刺加成（落后方最高由 +7m 降至 +5m），移速加成从 +3.5m 降至 +2m，耐力恢复加成从 +15% 提至 +25%，并将灵魂瓮说话间隔从 8 秒缩至 6 秒且扩大声音传播距离；不稳定裂隙预警时间从 25 秒缩至 20 秒，裂隙士兵新增 30/35/40/45% 元灵抗性与 25% 近战抗性，落后方抗性光环半径从 20m 扩至 35m、最大刷兵数从 12 增至 14；防御建筑附近英雄赏金分成从 40% 降至 30%，更多份额归全队平分。",
+    "playerImpact": "携瓮者不再能纯靠高移速静默偷渡，敌方更容易在附近听声辨位拦截；裂隙士兵获得双抗后更难被范围技能与近战瞬间清光，推线威胁显著上升。",
+    "designObservation": "设计推断：既然携瓮者在地图上不再直接显形，增强高频语音提示并压低纯跑步速度能为防守方保留合理的听觉反制窗口。",
+    "versionLabel": "2026-07-09 补丁",
+    "publishedDate": "2026-07-09",
+    "effectiveDate": "2026-07-09",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Steam 官方补丁公告于 UTC 2026-07-09 19:26 发布并即时生效。",
+    "scopeNote": "适用于三线对局；同补丁还调整了守门人（Doorman）、漂泊者（Drifter）、掘墓人（Graves）等英雄数值。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342696590",
+    "sourceHeading": "Minor Update - 07-09-2026",
+    "previousUpdateIds": [
+      "deadlock-update-unstable-rift-and-urn-split-2026-06-30"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-minor-update-cover.png",
+    "imageSource": "《Deadlock》常规平衡补丁官方头图；版本配图，未展示本条灵魂瓮与裂隙实机画面（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342696590",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-july28-echo-shard-spirit-burn-2026-07-28",
+    "objectKey": "deadlock-items-echo-shard-spirit-burn",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "7 月下旬重做「回响碎片」动态冷却与「灵焰」单体判定机制",
+    "categories": [
+      "equipment",
+      "economy_loot"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式",
+      "街头乱斗"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-street-brawl-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "「回响碎片（Echo Shard）」为固定 35 秒冷却、无施放后摇且提供 +5% 射速；「灵焰（Spirit Burn）」以物品自身计算冷却（对野怪减半），触发时对 12 米半径内敌人造成 110 点范围爆炸伤害；基地产魂球超时未打碎直接消失。",
+    "after": "2026 年 7 月 28 日补丁将「回响碎片」冷却改为「30 秒 + 所灌注技能冷却时间」，新增 0.5 秒施放后摇并移除射速加成；「灵焰」移除 12 米范围溅射改为仅命中主目标，爆炸伤害由 110 降至 50，冷却改为按目标独立计算并取消对 NPC 减半；「坦克克星（Tankbuster）」不再由物品伤害触发；「狂怒恍惚（Fury Trance）」主动期间移除开火移速惩罚；基地内 10 魂生成球超时过期时改为自动向附近友军分摊灵魂。",
+    "playerImpact": "利用回响碎片连续双发超长冷却小技能的上限被动态冷却严格约束，灵焰从团战范围清场装退回针对单核前排的持续压制装。",
+    "designObservation": "设计推断：固定冷却的技能刷新装天然会让长冷却高爆发技能产生超模收益；把装备冷却与被刷新技能自身冷却相加，才能从根源上拉平各英雄的收益差距。",
+    "versionLabel": "2026-07-28 补丁",
+    "publishedDate": "2026-07-28",
+    "effectiveDate": "2026-07-28",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Steam 官方补丁公告于 UTC 2026-07-28 20:24 发布并即时生效。",
+    "scopeNote": "物品改动同步影响三线模式与街头乱斗抽装池。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198855508",
+    "sourceHeading": "Minor Update - 07-28-2026 > [ General ] & [ Items ]",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-minor-update-cover.png",
+    "imageSource": "《Deadlock》07-28 补丁官方头图；版本配图，未展示本条商店物品图标细节（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198855508",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-july30-ranked-pregame-swap-2026-07-30",
+    "objectKey": "deadlock-ranked-pregame-and-bans",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "7 月底上线排位赛前准备区单次盲换英雄、初始锁线与禁用扩充规则",
+    "categories": [
+      "combat_rules",
+      "in_match_usability"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "排位竞技模式（Ranked Mode）"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "deadlock-ranked-mode-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "此前对局仅通过匹配前预选英雄优先级自动组队并发车后滑索换线，每局禁用英雄数为 2 名，无开局阵容修补阶段。",
+    "after": "2026 年 7 月 30 日匹配重做引入排位专属「赛前准备区（Pre-game Waiting Area）」：入局后展示双方初始阵容，每名玩家可在已解锁排位英雄中更换 1 次英雄以优化己方阵容，但不实时同步敌方换人情况（若恰好与敌方抢先换入同一英雄则提示重选）；玩家须在准备区内完成初始分路调整，正式开局后禁止滑索换线且前 2 分钟禁用暂停；排位禁用英雄数从 2 名提至 3 名（11 月 5 日第 2 赛季进一步增至 4 名）。",
+    "playerImpact": "遇到全脆皮或缺前排控制等系统配队瑕疵时，队友可在发车前主动补位换人并提前分好三路，避免了边乘滑索边临时让线造成的漏兵劣势。",
+    "designObservation": "设计推断：隐藏敌方实时换人信息使赛前准备区只服务于「修补己方阵容短板」而非「后手针对克制」，保住了预选英雄秒排的爽快感。",
+    "versionLabel": "Matchmaking Update（2026-07-30）",
+    "publishedDate": "2026-07-30",
+    "effectiveDate": "2026-07-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Steam 公告于 UTC 2026-07-30 19:14 发布，正文明确新系统即时上线。",
+    "scopeNote": "仅适用于排位竞技模式；11 月 5 日第 2 赛季将每局禁用数由 3 增至 4 并将英雄解锁改用胜负积分制。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198854910",
+    "sourceHeading": "ENTERING A MATCH AND HERO SELECTION",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-ranked-s1-2026-07-30.png",
+    "imageSource": "《Deadlock》7 月 30 日排位与匹配更新官方段位体系图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/f6a6d5724077ee5ea7b3b3701f4af907c9517df4.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198854910",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-cns-cursed-apple-haunts-pois-2026-09-29",
+    "objectKey": "deadlock-cursed-apple-map-and-haunts",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "「不夜城」重塑纽约三线四街区地标、全面替换祟灵野怪并新增钟楼/蒸汽喷口等交互点",
+    "categories": [
+      "map_poi",
+      "map_interactable",
+      "traversal",
+      "economy_loot"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式"
+    ],
+    "mapNames": [
+      "诅咒苹果（百老汇 / 格林威治 / 约克 / 剧院 / 唐人街 / 闹鬼空地 / 广场）"
+    ],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-ranked-mode-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "原地图地标缺少统一街区报点命名，野区为统一样式的旧版中立营地，无钟楼灵魂热点、下沉消音广场、治疗零食与蒸汽隐身喷口。",
+    "after": "2026 年 9 月 29 日「不夜城（City Never Sleeps）」大更新全面翻新地图并确立百老汇（蓝线：上城/时代广场/下城）、格林威治（绿线：翁布里亚大学/中央公园/褐石街区）、约克（黄线：证券交易所/海港码头/老费尔法克斯工厂）及剧院、唐人街、闹鬼空地、广场四大街区小地图报点；旧野怪全面替换为具备专属攻击行为的「祟灵（Haunts，含断手标本、催眠书怪 Past Dues、爆炸木桶拟态怪、舞台傀儡等）」；新增唐人街钟楼（高密度灵魂热点但采集时全图鸣钟报警）、广场下沉池（隔绝外界声音但持续流失耐力）、重近战击碎的高魂坚固木箱、散落各处的治疗零食（Healing Snacks），以及站立其上获得隐身与小幅恢复的街头蒸汽喷口（Steam Vents）；黄金雕像永久增益池新增元灵抗性、子弹抗性、技能范围与移速。",
+    "playerImpact": "打野与游走从单纯站桩清怪变成需要应对催眠光环、自爆木桶等差异化机制，抢占唐人街钟楼富矿则必须承担全图暴露位置的被包夹风险。",
+    "designObservation": "设计推断：把高收益灵魂点与「全图鸣钟暴露音频」绑定、把下沉近道与「消音但扣耐力」绑定，用环境感知代价制造天然的风险收益抉择。",
+    "versionLabel": "City Never Sleeps（2026-09-29）",
+    "publishedDate": "2026-09-29",
+    "effectiveDate": "2026-09-29",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 9 月 29 日大版本随官网专题页同步实装，并开启鼠王、芭芭、所罗门、空骨丹尼、薇奥莱特、亥芮护士 6 名新英雄投票解锁。",
+    "scopeNote": "适用于三线主地图；沙盒同步开放新中立目标生成开关。",
+    "sourceUrl": "https://www.playdeadlock.com/cityneversleeps",
+    "sourceHeading": "An updated visitor's guide to New York City / Haunts / The new Must-Do's of the City",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-cns-chinatown-2026-09.jpg",
+    "imageSource": "《Deadlock》「City Never Sleeps」官网唐人街街区与钟楼实机场景图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cdn.fastly.steamstatic.com/apps/deadlock/images/react/cityneversleeps/chinatown_01.jpg",
+    "imageSourcePageUrl": "https://www.playdeadlock.com/cityneversleeps",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方地图配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-cns-broker-hud-and-shop-2026-09-29",
+    "objectKey": "deadlock-hud-shop-and-broker",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "「不夜城」限时黑市商人「掮客」腐化装备机制与局内血条/商店/按键响应重构",
+    "categories": [
+      "in_match_usability",
+      "economy_loot",
+      "equipment"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式",
+      "街头乱斗"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-street-brawl-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "局内血条不直接展示耐力余量、复生石可用图标与实时数值；商店缺少实时玩家热门出装与多词条组合筛选；技能与物品按键需等待下一判定窗口触发。",
+    "after": "9 月 29 日更新首先在首名新英雄上线前限时投放黑市商人「掮客（The Broker）」：对局约 30 分钟进货（此后约每 15 分钟补货），可用高阶装备兑换强化正属性但附带当局全员统一随机负面词条的「腐化物品（Corrupted Items）」（街头乱斗第 5 回合亦发放一件）；常驻重做全套 HUD 与操作：新血条集成实时血量数字、耐力格、大招就绪、复生石标记及祟灵赏金难度，准星旁显示格挡冷却，顶部栏与场地内新增中区头目/祟灵重生倒计时；击杀事件流拆解致死技能与个人赏金分成；商店接入基于实时大数据的分阶段「热门物品」与多属性筛选，支持边逛店边看击杀流与聊天；底层将技能与物品释放改为按下按键瞬间生效。",
+    "playerImpact": "团战中可直接看穿敌方剩余闪避耐力与格挡空窗决定追击，新老玩家在商店找针对装与按键连招的响应速度明显提升。",
+    "designObservation": "设计推断：把敌方耐力格与大招状态公开到血条上，大幅降低了第三人称高频位移射击中的信息黑箱，使博弈集中在明牌算招而非盲猜冷却。",
+    "versionLabel": "City Never Sleeps（2026-09-29）",
+    "publishedDate": "2026-09-29",
+    "effectiveDate": "2026-09-29",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 9 月 29 日大更新即日上线；官网注明「掮客」在三线街头仅限时停留数日至 10 月 2 日首名新英雄登场。",
+    "scopeNote": "HUD、商店、标记与瞬发输入为常驻核心更新；掮客街头现身为版本初期限时机制（沙盒与街头乱斗第 5 回合仍保留腐化物品机制）。",
+    "sourceUrl": "https://www.playdeadlock.com/cityneversleeps",
+    "sourceHeading": "The Broker / New Healthbars / HUD Enhancements / The Shop / Additional Update Notes",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-cns-broker-shop-2026-09.webp",
+    "imageSource": "《Deadlock》「City Never Sleeps」官网黑市商人掮客（The Broker）与腐化物品界面图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cdn.fastly.steamstatic.com/apps/deadlock/images/react/cityneversleeps/broker_shop.webp",
+    "imageSourcePageUrl": "https://www.playdeadlock.com/cityneversleeps",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方机制配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-oct30-halloween-cauldrons-and-midboss-2026-10-30",
+    "objectKey": "deadlock-midboss-rejuvenator",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "中区头目三水晶分散复生石常驻重做与万圣节糖果坩埚限时交互",
+    "categories": [
+      "map_interactable",
+      "revive_teamplay",
+      "traversal"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式"
+    ],
+    "mapNames": [
+      "诅咒苹果（The Cursed Apple）"
+    ],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-ranked-mode-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "中区头目（Mid-Boss）在 50% 生命值时发出全图咆哮，击杀后仅在场地正中央降落 1 枚复生石水晶（全队共享 3 次复生石）；地下隧道移速加成为 +70%，治疗零食回复 10% 最大生命。",
+    "after": "2026 年 10 月 30 日常驻重做中区头目战：头目场地扩大并增加掩体，基础生命与每分钟成长各提高 20%，减抗效果对其减半，咆哮警报血线由 50% 延后至 25%；击杀赏金减半（3000→1500），但复生石改为在坑内随机均匀分布降落 3 枚独立水晶（降落时间 6s→7.5s），每枚水晶由 1 次重近战击碎即可为所属队伍赢得 1 份复生石、满血回复及碎晶赏金（全队总计仍为 3 份）；地下隧道移速加成由 70% 降至 50%，治疗零食回复提至 14% 最大生命，蒸汽喷口额外提供 +150% 耐力恢复。同补丁在 10 月 30 日至 11 月 2 日限时投放万圣节坩埚，重近战打破拾取糖果可随时食用获得临时加速（Sugar Rush）。",
+    "playerImpact": "抢夺复生石不再是「一拳定胜负的全拿或全丢」，单名潜入敌阵的抢盾英雄通常只能抢走其中 1 枚水晶，打龙方的容错更可控但需三人分站坑内守点。",
+    "designObservation": "设计推断：把单颗大水晶拆成三颗分散水晶，将「0 或 3」的极端翻盘赌局拆解为可按人数与站位部分止损或分食的渐进博弈。",
+    "versionLabel": "Halloween 2026 + Gameplay Update（2026-10-30）",
+    "publishedDate": "2026-10-30",
+    "effectiveDate": "2026-10-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Steam 公告于 UTC 2026-10-30 20:51 发布并生效；万圣节坩埚明确于 2026-11-02 结束，中区头目与地图数值为常驻改动。",
+    "scopeNote": "中区头目、隧道与蒸汽喷口为常规三线更新；糖果坩埚为为期四天的节日叠加内容。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680765564125186045",
+    "sourceHeading": "New this year - Halloween Cauldrons / Gameplay Update > General",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-halloween-cauldron-2026-10.png",
+    "imageSource": "《Deadlock》2026 万圣节与玩法更新公告中的街头糖果坩埚实机配图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/74c75f698993f653082fa1bfed91b2f9f5ce25d4.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680765564125186045",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方机制配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-nov26-boon-health-comeback-damage-amp-2026-11-26",
+    "objectKey": "deadlock-boon-scaling-and-damage-stacking",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "11 月下旬重分配英雄基础生命至恩赐、分流富人追赶灵魂并统一增减伤递减叠乘",
+    "categories": [
+      "combat_rules",
+      "economy_loot",
+      "in_match_usability"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式",
+      "街头乱斗"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-ranked-mode-2026",
+      "deadlock-street-brawl-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "英雄前期基础生命较高；追赶灵魂按是否高于敌方平均经济一刀切分走 70%；武器增伤与减伤词条遗漏固定伤害与部分武器加成技能，且仅技能增减伤按递减叠乘；耐力条旁不显示剩余二段跳与空冲次数。",
+    "after": "2026 年 11 月 26 日大补丁将全英雄基础生命下调 8% 并转入恩赐成长（满级总血量不变），多数英雄每级恩赐枪伤成长 +5%，士兵对英雄伤害 +10%，个人首杀奖励 125→175；高于己方平均经济玩家的追赶灵魂按超出幅度（0%–20%）将最高 80% 自动分流给队内最穷的两名队友；所有增伤与减伤修饰统一覆盖武器、近战、元灵固定及加成伤害并全部改为递减叠乘；连续失败空跳增加落地空气阻力以抑制连跳宏；击碎复生石改为驱散非大招减益且赏金全队平分，水晶旁标出序号并在顶栏显示剩余时长；耐力条旁新增剩余空中跳跃与空中冲刺指示器，按住 Alt 可在地图旁查看滑索加速冷却。",
+    "playerImpact": "对线期容错变薄、单杀回报提高，肥核参团吃到的追赶钱会自动托底辅助位经济，混合增伤出装不再存在加法叠乘漏洞。",
+    "designObservation": "设计推断：按「相对本队均值」而非「相对敌方均值」分流追赶经济，能防止劣势方唯一肥核吸干全队翻盘资源导致队友整局脱节。",
+    "versionLabel": "Minor Update - 11-26-2026",
+    "publishedDate": "2026-11-26",
+    "effectiveDate": "2026-11-26",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Steam 官方补丁公告于 UTC 2026-11-26 17:21 发布并即时实装（感恩节当日同时包含游行彩蛋与沙盒 16 套人机特训课目）。",
+    "scopeNote": "全局战斗、经济与 HUD 改动适用于标准与排位对局；街头乱斗同步将决胜局上限调至满级 35 恩赐。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678032838",
+    "sourceHeading": "Minor Update - 11-26-2026 > [ General ]",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-minor-update-cover.png",
+    "imageSource": "《Deadlock》11-26 补丁官方头图；版本配图，未展示本条局内耐力指示器与数值细节（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678032838",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "deadlock-update-nov29-30-midboss-roar-and-trooper-obj-2026-11-30",
+    "objectKey": "deadlock-midboss-rejuvenator",
+    "contentKind": "core_update",
+    "game": "Deadlock",
+    "title": "11 月底中区头目咆哮血线按经济差动态浮动、复生石降落缩至 6.5 秒及士兵推塔增伤",
+    "categories": [
+      "map_interactable",
+      "combat_rules",
+      "economy_loot"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "标准三线模式",
+      "排位竞技模式"
+    ],
+    "mapNames": [
+      "诅咒苹果（The Cursed Apple）"
+    ],
+    "sourceModeIds": [
+      "deadlock-standard-three-lane-2025",
+      "deadlock-ranked-mode-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "11 月 26 日补丁后中区头目咆哮警报固定在 30% 血量触发，复生石水晶降落时间为 7.5 秒；士兵对防御建筑伤害不随比赛时长额外递增；不稳定裂隙为落后方提供额外抗性光环。",
+    "after": "11 月 29 日补丁将中区头目咆哮触发血线改为随开打方经济领先幅度（-15% 至 +15%）动态浮动——落后 15% 时直到剩余 10% 血量才报警，均势为 30%，领先 15% 时在 60% 血量即提早全图咆哮，并在头目血条标出己方触发刻度；同日全英雄基础生命 +25、多数英雄基础枪伤 +4%，10 分钟后士兵对建筑（不含神主）伤害随时间线性提高至 30 分钟的 +25%，建筑附近击破分成由 25% 提至 40%，排位英雄解锁积分由 35 降至 30。11 月 30 日热修紧接着取消复生石降落时间与经济差的挂钩，统一将水晶降落时间从 7.5 秒缩短至 6.5 秒，并移除不稳定裂隙落后方的抗性加成。",
+    "playerImpact": "劣势方偷打中区头目直到最后 10% 血量才会惊动对手，而大优势方开龙过半即全图报警给足防守方集结时间；中后期兵线进塔后的自然拆塔速度明显加快。",
+    "designObservation": "设计推断：让全图咆哮情报时机与经济差挂钩（优势早报、劣势晚报），比直接给头目加减血量更巧妙地调节了偷龙翻盘与优势逼团的博弈空间。",
+    "versionLabel": "Minor Update 11-29 & 11-30-2026",
+    "publishedDate": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "11-29 补丁于 UTC 2026-11-30 02:04 发布，11-30 跟进热修于同日 UTC 15:26 发布并生效（截至 2026-12-06 最新正式补丁）。",
+    "scopeNote": "适用于三线标准与排位对局；排位英雄 30 分解锁同步降低第 2 赛季扩池门槛。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678033485",
+    "sourceHeading": "Minor Update - 11-29-2026 & Minor Update - 11-30-2026",
+    "previousUpdateIds": [
+      "deadlock-update-oct30-halloween-cauldrons-and-midboss-2026-10-30"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/deadlock-ranked-s2-2026-11-05.png",
+    "imageSource": "《Deadlock》2026 年 11 月排位第 2 赛季官方配图；版本配图，未展示本条中区头目血条与复生石改动（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/128f6aad08d9391a99f7e91565ea3a4b8dbef37e.png",
+    "imageSourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680766201707627248",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1300-summit-and-sentinel-initiator-pass-2026-06-23",
+    "objectKey": "val-map-summit-and-role-cooldowns",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "新地图「巅峰（Summit）」可降落墙体机制上线及哨卫强化与先锋冷却回调",
+    "categories": [
+      "map_poi",
+      "map_interactable",
+      "combat_rules"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "死斗模式",
+      "回防模式"
+    ],
+    "mapNames": [
+      "巅峰（Summit）"
+    ],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022",
+      "valorant-retake-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "先锋特工（猎枭、黑梦、斯凯、铁臂、KAY/O）自 11.08 版本起招牌技能冷却为 60 秒；零绊线生效前摇 0.9 秒，贤者治疗法球自疗为 50，钢锁重力捕网冷却 60 秒。",
+    "after": "2026 年 6 月 23 日（13.00 版本）上线设于中国高山源能训练学院的三线双包点新爆破地图「巅峰（Summit）」，核心机关为可在回合中途降落以改变掩体与通道结构的动态墙门，首发即进入竞技图池（前两周战败扣分减半，裂变峡谷与深海明珠轮出）；哨卫集体强化：零震慑绊线触发前摇由 0.9 秒缩至 0.7 秒，奇乐炮台射速与全面封锁移速各 +50%、纳米蜂群持续 4→5 秒，否决（Veto）拦截器回收冷却 30→20 秒、横切范围 24→30 米且布设时间减半，贤者自疗 50→100，钢锁捕网冷却 60→50 秒；五大先锋招牌技能冷却统一由 60 秒回调至 50 秒，盖可回收伙伴冷却由 20 秒缩至 15 秒；匪徒手枪（Bandit）与幽影暗影步音效同步优化。",
+    "playerImpact": "进攻方无信息五人硬冲包点更容易受到哨卫高速陷阱惩罚，而先锋在残局后半段重新拿回了二次探点技能节奏；新图 Summit 的中途落墙要求双方预留穿点或绕行方案。",
+    "designObservation": "设计推断：同步上调哨卫单点拦截力与先锋中后期二次探点频率，旨在把回合节奏从无脑提速刚枪拉回「先骗道具探信息、再组织转点」的战术循环。",
+    "versionLabel": "13.00 版本（V26 第四幕）",
+    "publishedDate": "2026-06-23",
+    "effectiveDate": "2026-06-23",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 6 月 23 日随 V26 第四幕（13.00 版本）全平台更新上线。",
+    "scopeNote": "特工与武器改动适用于全平台各模式；Summit 与日落之城移入竞技与死斗图池。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+    "sourceHeading": "AGENTS UPDATES / MAP UPDATES > NEW MAP: SUMMIT / WEAPONS UPDATES",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1300-summit-map-2026-06.jpg",
+    "imageSource": "《无畏契约》13.00 版本补丁正文中的新地图「巅峰（Summit）」官方实机图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ff7f89ff681da27cfec24bf61986c23fb2aba543-1920x1080.jpg",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方地图配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1301-iso-yoru-and-outlaw-tuning-2026-07-14",
+    "objectKey": "val-outlaw-iso-yoru-1301",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "7 月中旬上调莽侠狙击枪次发散布后坐力并优化壹决切枪与夜露假身持枪表现",
+    "categories": [
+      "equipment",
+      "combat_rules"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "团队乱斗"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022",
+      "valorant-team-deathmatch-2023"
+    ],
+    "sourceMapIds": [],
+    "before": "双管狙击枪「莽侠（Outlaw）」首发射击后的恢复时间为 0.1、散布为 0、后坐力为 0，可近乎无偏移速点第二发；壹决取消「双生猎杀」存在切枪前摇；夜露「不请自来」信标持续 15 秒，「障眼法」分身默认手持夜露身上最强武器。",
+    "after": "2026 年 7 月 14 日（13.01 版本）将「莽侠」第一枪后的恢复时间从 0.1 增至 0.15、散布从 0 增至 2.25、后坐力从 0 增至 4.0；壹决取消装备「双生猎杀」后的切回武器速度改为瞬间完成；夜露「不请自来」激活信标持续时间从 15 秒延长至 20 秒，「障眼法」假身改为手持夜露最后装备的武器（如手枪或短枪）而非强制展示主武器。",
+    "playerImpact": "使用莽侠连开两枪需要主动压枪或稍作停顿控散布；夜露在存钱局或副武器混起时放出假身不再因模型穿帮而暴露真假，传送留点窗口也更宽裕。",
+    "designObservation": "设计推断：保留双发狙高伤上限但补回次发后坐力与散布，能把中远距离连射命中重新挂钩到控枪技巧上，而非零成本连按两下。",
+    "versionLabel": "13.01 版本",
+    "publishedDate": "2026-07-14",
+    "effectiveDate": "2026-07-14",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 7 月 14 日发布 13.01 补丁并按赛区惯例上线（Discord 组队互通功能另于 7 月 21 日全球开放）。",
+    "scopeNote": "适用于全平台；同补丁还修复了暮蝶、Miks、斯凯在购买阶段反复买卖技能异常多获一层充能及 Summit 落门压杀判定问题。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-01/",
+    "sourceHeading": "ALL PLATFORMS > AGENTS UPDATES & WEAPONS UPDATES",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1301-cover-2026-07.jpg",
+    "imageSource": "《无畏契约》13.01 版本官方头图；版本配图，未展示本条莽侠后坐力与特工技能实机细节（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/04c6b3aab17969ae9a74294b0692dda88aade451-1920x1080.jpg",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-01/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1302-phoenix-ult-and-retake-maps-2026-07-28",
+    "objectKey": "val-phoenix-ult-and-retake-pool",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "7 月下旬上调不死鸟终极技能点数至 7 点并为回防模式扩充三张地图",
+    "categories": [
+      "combat_rules",
+      "map_poi",
+      "in_match_usability"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "回防模式（Retake）"
+    ],
+    "mapNames": [
+      "霓虹町（Split）",
+      "盐蚀（Corrode）",
+      "莲华古城（Lotus）",
+      "巅峰（Summit）"
+    ],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-retake-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "不死鸟终极技能「再火一回（Run it Back）」仅需 6 点终极技能点即可释放；限时回防模式（Retake）仅包含首发 5 张地图点位；幽影「暗影步」受阻指示器在 13.01 缺失。",
+    "after": "2026 年 7 月 28 日（13.02 版本）将不死鸟终极技能「再火一回」所需点数由 6 点上调至 7 点；限时「回防模式（Retake）」新增霓虹町（Split）、盐蚀（Corrode）与莲华古城（Lotus）三张地图包点（原计划同版推出的 AROS: Replication 延期）；修复新图 Summit 门扉已完全闭合后仍会压毁特工道具、幽影「暗影步」落点受阻指示器缺失及钢锁终极技能误抓传送中幽影等局内问题。",
+    "playerImpact": "不死鸟不能再以全场最低的 6 点充能频繁用大招无伤探点换命，半场攒出大招的回合数与其他决斗位趋同；回防模式覆盖了三包点与双包点共 8 张主流地图。",
+    "designObservation": "设计推断：零风险双命探点大招若充能门槛过低，会在经济局与长枪局之间频繁打破首杀风险对称；上调 1 点充能即可在不削弱技能强度下平抑释放频率。",
+    "versionLabel": "13.02 版本",
+    "publishedDate": "2026-07-28",
+    "effectiveDate": "2026-07-28",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 7 月 28 日发布 13.02 版本补丁并全平台实装（8 月 18 日 13.04 另将幽邃地窟换入排位图池替换微风岛屿）。",
+    "scopeNote": "不死鸟与 BUG 修复适用于全模式；回防模式扩充随该限时模式持续至 13.06 版本。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+    "sourceHeading": "ALL PLATFORMS > AGENTS UPDATES / MODES UPDATES / BUG FIXES",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1302-cover-2026-07.jpg",
+    "imageSource": "《无畏契约》13.02 版本官方头图；版本配图，未展示本条不死鸟充能与回防图池画面（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/eab3b72e56a8283926507e3b5e0de58084fc1086-1920x1080.jpg",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1306-warden-rifle-launch-2026-09-22",
+    "objectKey": "val-weapon-warden",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "2900 信誉币主力档位新增全自动高单发伤害步枪「典狱长（Warden）」",
+    "categories": [
+      "equipment",
+      "economy_loot"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "团队乱斗",
+      "死斗模式"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022",
+      "valorant-team-deathmatch-2023"
+    ],
+    "sourceMapIds": [],
+    "before": "2900 信誉币长枪主战档位长期仅由「狂徒（Vandal）」与「幻象（Phantom）」两把全自动步枪构成。",
+    "after": "2026 年 9 月 22 日（13.06 版本）新增售价 2900 信誉币的全自动步枪「典狱长（Warden）」：配备 2 倍放大瞄准镜，弹匣容量 18 发（备弹 36 发），首发射速 6.5 发/秒，换弹 2.5 秒、标准切枪 1.0 秒，全距离无衰减造成爆头 200 / 身体 50 / 腿部 42 点高额单发伤害，初始墙体穿透力为中等（Medium）。同版本上线排队期间进入训练场热身功能及 0–500 分综合表现评分系统。",
+    "playerImpact": "全起局在狂徒与幻象之外多了「全距离 3 枪身体击杀满甲目标、但弹匣更小射速更慢」的重型点射步枪选择，对远距离架枪与控弹要求更高。",
+    "designObservation": "设计推断：在 2900 核心价格带引入第三把步枪时，用 50 点身体伤害（三枪倒满甲）配合 18 发小弹匣与低射速，能在不取代狂徒一枪头定位的前提下切出重火力中远距生态位。",
+    "versionLabel": "13.06 版本",
+    "publishedDate": "2026-09-22",
+    "effectiveDate": "2026-09-22",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 9 月 22 日随 13.06 大更新全平台同步上线。",
+    "scopeNote": "适用于全平台购买菜单与武器池；排队进训练场在 13.08 因队列状态异常曾临时关闭检修。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+    "sourceHeading": "WEAPONS UPDATES > Introducing the Warden",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1306-cover-warden-2026-09.png",
+    "imageSource": "《无畏契约》13.06 版本官方头图（展示新步枪典狱长 Warden）本地归档",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4854460e10c1dcdab319c6ab9e7136af7e0310d6-1920x1080.png",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方机制配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1308-corrode-defender-rotations-and-mid-rework-2026-10-13",
+    "objectKey": "val-map-corrode",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "「盐蚀（Corrode）」缩短防守回防路径、重做中路金属墙与跳点并调整 A 包点安包区",
+    "categories": [
+      "map_poi"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "死斗模式"
+    ],
+    "mapNames": [
+      "盐蚀（Corrode）"
+    ],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022"
+    ],
+    "sourceMapIds": [],
+    "before": "盐蚀防守方从出生点转往 A/B 包点后方的回防路程偏长；进攻方进入中路下段挤在单一窄口且易被穿透半高墙压制，A 包点安包后进攻方可稳居 A 连架枪。",
+    "after": "2026 年 10 月 13 日（13.08 版本）盐蚀与源工重镇重返竞技与死斗图池（亚海悬城与霓虹町轮出），并完成盐蚀结构改造：调整防守方出生点通往 A 包点与 B 包点后方的路线以缩短转点回防耗时；将中路半高墙改为金属材质并前移 1 米减少穿射，使进攻方可不被中路上段发现潜入 A 连；将中路下段后方木箱向 B 方向移动并增加跳点，同时加高墙体防止站箱偷窥；调整 A 包点安包范围以削弱从 A 连远端看包优势。",
+    "playerImpact": "防守方异侧回防赶到包点的时间更充裕，而进攻方在中路下段拥有更安全的防穿掩体与摸进 A 连的夹击路线，安包后则需更多留在包点周边接战。",
+    "designObservation": "设计推断：一边给进攻方拓宽中路摸排空间，一边缩短防守方家后回防动线并收窄远程看包位，能让包点易手更顺畅但残局拆包对抗更激烈。",
+    "versionLabel": "13.08 版本（V26 第六幕）",
+    "publishedDate": "2026-10-13",
+    "effectiveDate": "2026-10-13",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 10 月 13 日随 V26 第六幕开启实装；13.10 版本后续同步修复了盐蚀死斗模式 A 包点扎堆出生问题。",
+    "scopeNote": "适用于所有包含盐蚀地图的模式；同版本上线单图熟练度「地图评分（Map Rating，0–500 分 / C–S 级）」。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+    "sourceHeading": "MAP UPDATES > CORRODE MAP UPDATE & MAP POOL UPDATES",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1308-corrode-rework-2026-10.png",
+    "imageSource": "《无畏契约》13.08 版本补丁正文中的盐蚀（Corrode）改造前后对比官方图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0cb6b26bd029bbb7431f332d3bf9a65f56da9549-3840x2160.png",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方地图配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1309-hush-telekinesis-and-haste-buffs-2026-10-27",
+    "objectKey": "val-agent-hush-and-buff-terms",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "新决斗特工「遐思（Hush）」远距念力拾包与空轨折向机制上线并统一「疾行」增益规则",
+    "categories": [
+      "combat_rules",
+      "in_match_usability",
+      "equipment"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "团队乱斗",
+      "乱斗擂台：故障超载"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022"
+    ],
+    "sourceMapIds": [],
+    "before": "拾取地面爆能器、枪械及开关机关均需贴近交互；移动速度加成与攻速/换弹「战斗振奋（Combat Stim）」未在提示词严格区分；暮蝶「提神（Pick-me-up）」移速加成为 15%，且开启大招复活后再被击杀不给敌方大招点；典狱长步枪第 2/3 发散布误差为 0.25/0.60。",
+    "after": "2026 年 10 月 27 日（13.09 版本）上线广东籍决斗特工「遐思（Hush）」：被动「念力（Telekinesis）」可在更远距离拾取武器、进攻方爆能器并触发地图开关；「错位（Displacement，聚拢撞墙震荡，每两杀刷新）」与「闪泡（Flashbulb）」均支持投出后二次激活向准星方向半空变轨，「流转（Flow）」滞空设锚延迟突进，终极技能「悬滞（Suspension）」可操控弹体引爆使范围内全体玩家浮空；全局重构技能提示面板，正式拆分纯移速「疾行（Haste）」与「定格显影（Snapshot）」术语；暮蝶移速由 15% 降至 10% 且复活后被杀会给击杀者提供 1 点大招点与招牌充能；典狱长步枪平滑前几发上跳并将第 2/3 发误差降至 0.20/0.50。",
+    "playerImpact": "进攻方掉包在危险交叉火力下时，遐思可隔空安全收回爆能器并通过半空折向闪光/聚拢强拆死角架枪；击杀开大暮蝶的回报与其他战斗击杀对齐。",
+    "designObservation": "设计推断：远距离隔空捡包直接改写了爆破模式经典的「守掉包」架枪距离，而将移速统一剥离为独立「疾行」词条则为后续跨特工加速平衡建立了统一标尺。",
+    "versionLabel": "13.09 版本",
+    "publishedDate": "2026-10-27",
+    "effectiveDate": "2026-10-27",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 10 月 27 日随 13.09 版本在国际服全平台上线。",
+    "scopeNote": "适用于全平台；典狱长步枪散布优化为该枪械首轮手感回调。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1309/",
+    "sourceHeading": "AGENTS UPDATES > New Agent Hush / Updated Buffs / Clove / WEAPONS UPDATES > Warden",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1309-hush-cover-2026-10.png",
+    "imageSource": "《无畏契约》13.09 版本新特工「遐思（Hush）」官方公告主视觉（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b8299cbf36d68d63a8d359d513ae1619a98b38c9-1920x1080.png",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1309/",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方机制配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1310-sentinel-cooldowns-and-assist-rules-2026-11-10",
+    "objectKey": "val-sentinel-destroyed-cd-and-assists",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "哨卫核心装置被毁冷却由 60 秒缩短至 45 秒并改版伤害与治疗助攻判定窗口",
+    "categories": [
+      "combat_rules",
+      "revive_teamplay"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022"
+    ],
+    "sourceMapIds": [],
+    "before": "零的战术监控、奇乐的炮台与维斯的电弧玫瑰被摧毁后冷却均为 60 秒（零主动回收冷却为 15 秒）；此前伤害助攻要求累计至少 50 伤害，治疗助攻不设治疗结束后的 10 秒时效上限。",
+    "after": "2026 年 11 月 10 日（13.10 版本）将零的战术监控、奇乐的炮台与维斯的电弧玫瑰被敌方摧毁后的冷却统一从 60 秒缩短至 45 秒（略低于先锋 50 秒招牌技能冷却），并将零主动回收摄像头的冷却从 15 秒调至与其他哨卫一致的 20 秒；贤者治疗法球提高瞄准队友精度并保留准星显示；官方同时补列在 13.08 已随表现评分生效的助攻新规：队友完成击杀前 3 秒内对目标造成超过 10 点伤害即可获得伤害助攻（累计 ≥50 伤害不限时助攻保留），治疗助攻改为仅在治疗效果结束后 10 秒窗口内受疗队友取得击杀时授予。",
+    "playerImpact": "哨卫开局前置的信息装置即使被第一时间打掉，也能比敌方先锋第二轮探点早 5 秒转好重布防线；双人同步拉枪补枪哪怕只蹭到一枪（>10 伤害）也能计入助攻与表现评分。",
+    "designObservation": "设计推断：把哨卫装置被毁冷却压到 45 秒（比先锋 50 秒快半拍），精确创造了中残局二次接战时的先手布防时间差；3 秒 >10 伤害助攻则直接量化奖励了战术射击最核心的补枪协同。",
+    "versionLabel": "13.10 版本",
+    "publishedDate": "2026-11-10",
+    "effectiveDate": "2026-11-10",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "哨卫与贤者调整随 2026-11-10 的 13.10 版本生效；助攻判定规则由官方明确说明已于 13.08（2026-10-13）实际上线、本版补记。",
+    "scopeNote": "适用于全平台常规模式；同版乱斗擂台：故障超载开放五人组排与持枪摄像头/袋狼故障词条。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+    "sourceHeading": "AGENTS UPDATES / GAMEPLAY SYSTEMS UPDATES",
+    "previousUpdateIds": [
+      "val-update-1300-summit-and-sentinel-initiator-pass-2026-06-23"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1310-cover-2026-11.png",
+    "imageSource": "《无畏契约》13.10 版本官方头图；版本配图，未展示本条哨卫冷却与助攻结算界面（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/296cff0d10e916f8a529ec9b60da134f0c80a448-1920x1080.png",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1310-replay-bookmarks-2026-11-10",
+    "objectKey": "val-replay-bookmarking",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "上线局内实时回放书签（Replay Bookmarking）打点功能",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "自定义对局"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022"
+    ],
+    "sourceMapIds": [],
+    "before": "观看赛后回放时只能手动拖动时间轴或依靠击杀节点寻找某回合的道具落点与站位疑问，无法在局内即时打点标记。",
+    "after": "2026 年 11 月 10 日（13.10 版本）新增「回放书签（Replay Bookmarking）」：PC 端可在「设置 → 控制 → 界面」绑定快捷键（默认留空），主机端可在局内选项菜单点击新增按钮，随时在对局中标记当前时刻；赛后打开该局回放时，时间轴上会直接显示仅自己可见的书签锚点供一键跳转。",
+    "playerImpact": "局内遇到疑似穿点、特殊道具反弹或失误回合时随手按一下快捷键，赛后复盘即可秒跳对应秒数，无需破坏当局专注去记回合与时间。",
+    "designObservation": "设计推断：复盘工具最大的摩擦在于「赛后想不起第几回合第几秒」；把零干扰的一键打点放进局内，才能真正提高回放系统的日常复盘使用率。",
+    "versionLabel": "13.10 版本",
+    "publishedDate": "2026-11-10",
+    "effectiveDate": "2026-11-10",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 11 月 10 日随 13.10 版本全平台实装。",
+    "scopeNote": "同时支持 PC 与主机端所有提供回放功能的对局模式，书签仅标记人自己可见。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+    "sourceHeading": "GENERAL UPDATES > Replay Bookmarking",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1310-replay-bookmark-2026-11.png",
+    "imageSource": "《无畏契约》13.10 版本补丁正文中的回放书签（Replay Bookmarking）官方设置示意图（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b82a949ebb16a143bbbf5e4b279eafeb0c697cf2-986x937.png",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方机制配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "val-update-1311-warden-penetration-firerate-and-vo-clarity-2026-12-01",
+    "objectKey": "val-weapon-warden",
+    "contentKind": "core_update",
+    "game": "无畏契约",
+    "title": "12 月收官补丁提升典狱长步枪射速至 7 发/秒并将墙体穿透升级为「高」",
+    "categories": [
+      "equipment",
+      "in_match_usability"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb",
+      "casual"
+    ],
+    "affectedModes": [
+      "竞技模式",
+      "标准模式",
+      "极速模式",
+      "团队乱斗",
+      "死斗模式"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "valorant-standard-competitive-spike-2020",
+      "valorant-swiftplay-2022",
+      "valorant-team-deathmatch-2023"
+    ],
+    "sourceMapIds": [],
+    "before": "「典狱长（Warden）」在 13.06 上线及 13.09 降低前 3 发散布后，射速仍为 6.5 发/秒，墙体穿透力为「中（Medium）」；部分老特工语音中包含英文“hush”一词，易与新特工遐思（Hush）报点混淆。",
+    "after": "2026 年 12 月 1 日年度最后一次更新（13.11 版本）再次增强 2900 信誉币步枪「典狱长（Warden）」：射速由 6.5 发/秒提升至 7 发/秒，墙体穿透等级由「中（Medium）」升级至「高（High）」；删除其他特工台词中含有“hush”字样的语音以保障局内清晰度，并修复遐思念力拾取武器/爆能器距离不一致、悬滞助攻提前终止及 Summit 落门碰撞导致悬空残留的问题。",
+    "playerImpact": "典狱长成为 2900 主战步枪中唯一具备「高穿透（等同战神/奥丁级穿墙）」的全自动步枪，配合索瓦、零等透视道具在深海、盐蚀、莲华古城等可穿掩体地图的穿墙击杀威慑大幅增强。",
+    "designObservation": "设计推断：赋予典狱长狂徒与幻象都不具备的「高墙体穿透」属性，比单纯继续堆面板更能确立其作为重型战术破掩体步枪的不可替代性。",
+    "versionLabel": "13.11 版本（年度收官补丁）",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-01",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "2026 年 12 月 1 日发布 13.11 补丁并实装枪械与特工改动；同篇公告另预告自 2026 年 12 月 11 日起 PC 端 Windows 10 超凡及以上段位玩家须开启 TPM 2.0 与安全启动。",
+    "scopeNote": "典狱长与语音清晰度改动适用于全平台（截至 2026-12-06 最新正式补丁）。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+    "sourceHeading": "ALL PLATFORMS > AGENTS UPDATES & WEAPONS UPDATES",
+    "previousUpdateIds": [
+      "val-update-1306-warden-rifle-launch-2026-09-22"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-06",
+    "imageUrl": "assets/core-updates/val-1311-cover-2026-12.jpg",
+    "imageSource": "《无畏契约》13.11 版本官方头图；版本配图，未展示本条典狱长射速与高穿透实机对比（本地归档）",
+    "imageStatus": "verified_official",
+    "imageAssetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/251811e3a630dfc25ed619104f37d072fd18910f-1920x1080.jpg",
+    "imageSourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageReviewedAt": "2026-12-06"
+  },
+  {
+    "id": "fortnite-4400-infinite-run",
+    "objectKey": "fortnite-4400-infinite-run",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "连胜者携装备空降正在进行的对局",
+    "categories": [
+      "combat_rules",
+      "economy_loot"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [
+      "fortnite-barrier-bay"
+    ],
+    "before": "",
+    "after": "获胜后可带着配装和额外护盾进入另一场已经开始的比赛。可以先回大厅，下次接续连胜。入场会开启上锁宝箱和金库，连胜等级影响新一局能找到的奖励。被淘汰会结束连胜，使用 Infinite Anchor 可在本局保留等级与起始配装。",
+    "playerImpact": "行为推断：胜者可以继续承担带装入场的风险，场内其他玩家也能争夺解锁的物资。",
+    "designObservation": "设计推断：将胜局奖励与下一局入场方式绑定，会让继续连胜和结束本轮具有不同风险。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "sourceHeading": "Infinite Royale / Gizmos",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-infinite-4400.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-barrier-bay-storm",
+    "objectKey": "fortnite-4400-barrier-bay-storm",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "屏障湾单排、双排可能出现多个胜者圈",
+    "categories": [
+      "map_poi",
+      "combat_rules"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "大逃杀"
+    ],
+    "mapNames": [
+      "屏障湾（Barrier Bay）"
+    ],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [
+      "fortnite-barrier-bay"
+    ],
+    "before": "",
+    "after": "新地图有农田、海岸城镇、山地和高墙。单排与双排的风暴可随机分成多个安全区，各区分别决出胜者。",
+    "playerImpact": "行为推断：转点除了考虑距离，还要选择进入哪个安全区。",
+    "designObservation": "设计推断：多个安全区可各自产生胜者，转点选择也决定了玩家会遇到哪一批对手。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "sourceHeading": "Barrier Bay Beckons",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/maps/fortnite-barrier-bay.jpg",
+    "imageAssetSourceUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmxamlj9m0cbe07oiazkga7mm",
+    "imageSourcePageUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节图",
+    "imageSource": "Epic 首发地图标出了屏障湾的命名地点。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-heals-crowns",
+    "objectKey": "fortnite-4400-heals-crowns",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "小盾与绷带可补满，胜利皇冠拾取即回复",
+    "categories": [
+      "equipment",
+      "combat_rules"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [
+      "fortnite-barrier-bay"
+    ],
+    "before": "小盾只能补到 50 护盾，绷带只能补到 75 生命。",
+    "after": "小型护盾药水与绷带可以分别补满护盾与生命。皇冠由携带改为拾取即消耗，恢复全部生命和护盾。",
+    "playerImpact": "行为推断：低阶补给可留作后段恢复，拾取皇冠的时机也有了治疗价值。",
+    "designObservation": "设计推断：降低常见消耗品的回复上限约束后，背包配置会少受高阶治疗品刷新影响。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "sourceHeading": "Gameplay Updates",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-infinite-4400.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-wall-walkers",
+    "objectKey": "fortnite-4400-wall-walkers",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "机械臂支持攀墙时射击",
+    "categories": [
+      "traversal",
+      "equipment"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [
+      "fortnite-barrier-bay"
+    ],
+    "before": "",
+    "after": "装备 Wall Walkers 后可沿墙面和物体攀爬，攀爬时仍能开火。冲刺中跳跃可大幅跃起。",
+    "playerImpact": "行为推断：贴墙转点时仍可对另一条路线进行火力压制。",
+    "designObservation": "设计推断：攀墙与射击可同时进行，高处路线也能成为交战路线。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "sourceHeading": "New and Returning Arsenal > Wall Walkers",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-wall-walkers.jpg",
+    "imageAssetSourceUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmx9gq83a9rws07mva2jg8tmi",
+    "imageSourcePageUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节图",
+    "imageSource": "Epic 赛季新装备章节原图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-infinite-arsenal",
+    "objectKey": "fortnite-4400-infinite-arsenal",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "新武器分别以冲刺、击倒与弹匣余量改变输出",
+    "categories": [
+      "equipment",
+      "combat_rules"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [
+      "fortnite-barrier-bay"
+    ],
+    "before": "",
+    "after": "Stampede 冲锋枪可在冲刺中开火和换弹，冲刺时射速提高。Knock Tally 全自动霰弹枪每击倒一人会扩大弹匣。Last Gasp 五发转轮手枪的最后一发伤害最高。无限品质武器可从金库与高塔取得。",
+    "playerImpact": "行为推断：交战时需要权衡移动、提前换弹和保留弹匣末发。",
+    "designObservation": "设计推断：给不同装备设置不同的触发条件，可以让同一套移动或换弹习惯产生不同收益。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "sourceHeading": "New and Returning Arsenal / Getting an Infinite-Tier Weapon",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-infinite-4400.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-sprite-extraction",
+    "objectKey": "fortnite-4400-sprite-extraction",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "可投掷回收箱就地提取精灵",
+    "categories": [
+      "map_interactable",
+      "economy_loot"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [
+      "fortnite-barrier-bay"
+    ],
+    "before": "",
+    "after": "投掷 Deployable Extractor 后会在当前位置呼叫回收箱，可在箱子离开前提取全部精灵。便携回收器用于已装备的精灵。Fin 达到最高等级后可让连胜者同时装备两件无限品质物品。",
+    "playerImpact": "行为推断：队伍可以选择提前回收，或带着精灵继续争夺装备。",
+    "designObservation": "设计推断：自选回收位置会改变玩家为了保住收集进度所需承担的转点风险。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "sourceHeading": "Gizmos / New Sprites",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-infinite-4400.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-blitz-cache",
+    "objectKey": "fortnite-update-treasure-blitz-loot-2026-11-01",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "闪电战调整开局口袋道具与金色补给",
+    "categories": [
+      "economy_loot",
+      "equipment"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "闪电战"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-blitz-royale-2025"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "开局口袋位由冲击手雷改为护盾泡。金箱可得史诗新武器、攀墙机械臂与恢复道具。金色空投提供传奇新武器、机械臂和护盾药水。绷带与医疗箱回归，小盾和绷带可补到 100。",
+    "playerImpact": "行为推断：争抢金箱或金色空投可以同时获得移动装备和恢复品。",
+    "designObservation": "设计推断：把恢复品与移动道具纳入同类补给目标，可以集中短局内的争夺。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-blitz-royale-update-notes/8Y4E",
+    "sourceHeading": "Loot Locations / More Changes to Know",
+    "previousUpdateIds": [
+      "fortnite-update-treasure-blitz-loot-2026-11-01"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-4400-blitz.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/9d16ec14-ec56-4a45-825e-792570aab583/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/v44-00-blitz-royale-update-notes/8Y4E",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-4400-reload-loot",
+    "objectKey": "fortnite-4400-reload-loot",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "重装上阵轮换物资并减少返场时的卡顿",
+    "categories": [
+      "economy_loot",
+      "in_match_usability"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "重装上阵（Reload）"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-reload-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "翼装、黏弹发射器与战斗冲锋枪回归，火箭发射器、虚空面具以及多种联动物品离开物资池。小盾与绷带可补到 100。玩家返场时相关动画开销从约 4–5 毫秒降到 0.5 毫秒。",
+    "playerImpact": "行为推断：可用的转点工具改变，返场的短时卡顿也受该调整影响。",
+    "designObservation": "设计推断：返场后的移动工具影响玩家重新加入小队的速度。",
+    "versionLabel": "Infinite 第一赛季 · v44.00",
+    "publishedDate": "2026-12-05",
+    "effectiveDate": "2026-12-06",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Epic 美国官网 12 月 5 日公布新赛季。v44.00 维护于 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/fortnite-reload-44-00-update-notes/610p",
+    "sourceHeading": "New Features / Reload Loot Pool Updates / Bug Fixes",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "imageUrl": "assets/core-updates/fn-4400-reload.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/cddd6a47-f4f9-459e-b75a-f32a666479b3/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/fortnite-reload-44-00-update-notes/610p",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-repeating-crossbow",
+    "objectKey": "pubg-442-repeating-crossbow",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "全地图场景物资加入连射十字弩",
+    "categories": [
+      "equipment",
+      "economy_loot"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "战术竞技"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "一次装入最多 7 支弩箭，射击间隔 0.75 秒，弹速 160 米/秒，基础伤害 71。全地图刷新，可装最高 6 倍镜和战术枪托，无弹匣配件。",
+    "playerImpact": "行为推断：玩家可在首发未命中时继续射击。",
+    "designObservation": "设计推断：改变单次装填可提供的后续射击机会，会改变这类装备在近距离失手后的代价。",
+    "versionLabel": "44.2",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "KRAFTON 于 12 月 2 日确认 PC 版本已上线。主机为 12 月 10 日排期。",
+    "scopeNote": "本条已确认日期适用于 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+    "sourceHeading": "枪械玩法 > 新武器：连射十字弩",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442-crossbow.png",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0LrSFnPW.png",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方对象图",
+    "imageSource": "44.2 连射十字弩专图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-crossbow-loot",
+    "objectKey": "pubg-442-crossbow-loot",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "普通十字弩内置箭袋效果，弩箭减重",
+    "categories": [
+      "equipment",
+      "economy_loot"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "战术竞技"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "弩箭初速由 160 升至 180 米/秒，普通弩内置装填加成，装填时间缩短约 23%。单组弩箭从 5 支增至 10 支，随弩刷新从 5–15 支增至 20–30 支，单箭重量从 2 降至 1。箭袋退出地图刷新。",
+    "playerImpact": "行为推断：相同背包容量可携带更多弩箭。",
+    "designObservation": "设计推断：降低弹药重量，同时取消独立箭袋需求，可以减少携带该装备占用的背包资源。",
+    "versionLabel": "44.2",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "KRAFTON 于 12 月 2 日确认 PC 版本已上线。主机为 12 月 10 日排期。",
+    "scopeNote": "本条已确认日期适用于 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+    "sourceHeading": "枪械玩法 > 十字弩",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442.jpg",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0VnqDiS0.jpeg",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-melee-execution",
+    "objectKey": "pubg-442-melee-execution",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "近战栏已装备即可触发处决",
+    "categories": [
+      "combat_rules",
+      "in_match_usability"
+    ],
+    "changeType": "rework",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "战术竞技"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "镐新增专属处决。近战栏内有合适武器时，手持其他武器或空手也能发动，结束后切回原武器。既有普通处决动作平均缩短约 20%，竞争者专属动作时长保持原值。",
+    "playerImpact": "行为推断：处决前少一次手动换武器操作。",
+    "designObservation": "设计推断：自动切换把手持状态与触发条件分开，使近战栏本身也有操作价值。",
+    "versionLabel": "44.2",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "KRAFTON 于 12 月 2 日确认 PC 版本已上线。主机为 12 月 10 日排期。",
+    "scopeNote": "本条已确认日期适用于 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+    "sourceHeading": "近战武器处决",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442-pickaxe.png",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/Nk9aZLpr.png",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方对象图",
+    "imageSource": "44.2 镐的处决章节配图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-map-info",
+    "objectKey": "pubg-442-map-info",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "大地图按模式显示分页，任务完成后仍可回看",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "战术竞技"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "大地图只显示本模式支持的地图、日志、任务或排行榜分页。只有一页时直接打开。任务全部完成后仍保留任务页并显示完成提示。",
+    "playerImpact": "行为推断：玩家可在同一局内复核任务是否已经完成。",
+    "designObservation": "设计推断：保留完成状态使大地图也能承担对局记录的作用。",
+    "versionLabel": "44.2",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "KRAFTON 于 12 月 2 日确认 PC 版本已上线。主机为 12 月 10 日排期。",
+    "scopeNote": "本条已确认日期适用于 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+    "sourceHeading": "UX/UI > 大地图信息分页优化",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442.jpg",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0VnqDiS0.jpeg",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-match-fixes",
+    "objectKey": "pubg-442-match-fixes",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "修复入圈后继续受伤、售货机掉落卡住等问题",
+    "categories": [
+      "combat_rules",
+      "economy_loot",
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "战术竞技"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修复部分情况下进安全区后继续受蓝圈伤害、售货机物品无法拾取、换队后残留在原队语音频道，以及迫击炮信息标记的弹药数不准。修复混合瞄具倾斜和 1 倍时缺少受击反馈。",
+    "playerImpact": "行为推断：安全区判定影响恢复时机，物资与队伍信息也能按当前状态读取。",
+    "designObservation": "设计推断：圈内外判定与视觉位置一致，有助于玩家判断何时可以安全恢复。",
+    "versionLabel": "44.2",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "KRAFTON 于 12 月 2 日确认 PC 版本已上线。主机为 12 月 10 日排期。",
+    "scopeNote": "本条已确认日期适用于 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+    "sourceHeading": "BUG 修复 > 游戏性 / UX/UI",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442.jpg",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0VnqDiS0.jpeg",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "apex-cipher-drain-gain-blur",
+    "objectKey": "apex-cipher-drain-gain-blur",
+    "contentKind": "core_update",
+    "game": "Apex Legends",
+    "title": "外卡修复装备 Drain Gain 后的画面模糊",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "外卡"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "apex-wildcard-2025"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "装备 Drain Gain 外卡时，画面不再出现异常模糊。",
+    "playerImpact": "行为推断：装备这张外卡后可以正常观察场景。",
+    "designObservation": "设计推断：移除与画面清晰度相关的副作用，有助于玩家依据外卡本身的效果作选择。",
+    "versionLabel": "破译天机 · 11 月热修",
+    "publishedDate": "2026-11-17",
+    "effectiveDate": "2026-11-17",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Respawn 当日 Steam 热修公告在 FIXED 小节列出已完成的修正。",
+    "scopeNote": "",
+    "sourceUrl": "https://store.steampowered.com/news/app/1172470/view/708914425087657818",
+    "sourceHeading": "FIXED",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+    "imageSourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "apex-cipher-upgrade-trees-nov18",
+    "objectKey": "apex-cipher-upgrade-trees-nov18",
+    "contentKind": "core_update",
+    "game": "Apex Legends",
+    "title": "纠正三个传奇升级树中放错位置的选项",
+    "categories": [
+      "combat_rules",
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "含传奇升级树的对局"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "纠正变幻、希尔和沃特森升级树内放置错误的升级项。公告未公布具体选项和位置。",
+    "playerImpact": "行为推断：玩家按更正后的升级树选择能力。",
+    "designObservation": "设计推断：升级项位于哪一层，会影响玩家在本局哪个阶段做选择。",
+    "versionLabel": "破译天机 · 11 月热修",
+    "publishedDate": "2026-11-18",
+    "effectiveDate": "2026-11-18",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "EA 社区经理于 11 月 18 日确认升级树放置问题已修复。",
+    "scopeNote": "",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-18-11-2026/13885172",
+    "sourceHeading": "FIXED",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+    "imageSourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "apex-cipher-edistrict-night-return",
+    "objectKey": "apex-edistrict-cipher-rotation",
+    "contentKind": "core_update",
+    "game": "Apex Legends",
+    "title": "电流区夜版恢复轮换并调整雾效",
+    "categories": [
+      "map_poi",
+      "in_match_usability"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "地图轮换"
+    ],
+    "mapNames": [
+      "电流区"
+    ],
+    "sourceModeIds": [],
+    "sourceMapIds": [
+      "apex-e-district"
+    ],
+    "before": "",
+    "after": "夜版恢复轮换。基础曝光与环境亮度提高，色彩校正更中性。雾密度约降低 20%，雾亮度约降低 40%，雾绘制距离加倍。",
+    "playerImpact": "行为推断：夜间观察远处轮廓时，雾和底色对视野的影响发生变化。",
+    "designObservation": "设计推断：分别调整雾的亮度、密度和距离，可以在保留夜景时改善远处轮廓辨识。",
+    "versionLabel": "破译天机 · 11 月热修",
+    "publishedDate": "2026-11-25",
+    "effectiveDate": "2026-11-25",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "EA 社区经理于 11 月 25 日发布当次地图变更与热修结果。",
+    "scopeNote": "",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
+    "sourceHeading": "MAP CHANGE",
+    "previousUpdateIds": [
+      "apex-update-cipher-edistrict-day-rotation"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+    "imageSourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "apex-cipher-crypto-pilot-battery",
+    "objectKey": "apex-update-crypto",
+    "contentKind": "core_update",
+    "game": "Apex Legends",
+    "title": "密客更快进入无人机，仅驾驶时耗电",
+    "categories": [
+      "combat_rules",
+      "in_match_usability"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "包含密客的对局"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "放出并进入无人机的时间由 2.2 秒缩短至 1.3 秒。无人机只在密客驾驶期间消耗电池。",
+    "playerImpact": "行为推断：密客可以先放置无人机，把电量留给需要手动操作的时段。",
+    "designObservation": "设计推断：把耗电绑定到驾驶状态，会把无人机侦察成本集中到手动操作时段。",
+    "versionLabel": "破译天机 · 11 月热修",
+    "publishedDate": "2026-11-25",
+    "effectiveDate": "2026-11-25",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "EA 社区经理于 11 月 25 日发布当次地图变更与热修结果。",
+    "scopeNote": "",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
+    "sourceHeading": "ADJUSTED",
+    "previousUpdateIds": [
+      "apex-update-cipher-crypto-glass"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/apex-crypto-2026-11-01.jpg",
+    "imageAssetSourceUrl": "https://drop-assets.ea.com/images/4JZSZYhNcauO6bysVQNEG7/e918ac130d826e30b96dbfc8295730e2/Apex_S31-Season_Crypto-Rewired-16x9.jpg",
+    "imageSourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-game-updates",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节图",
+    "imageSource": "EA 第 31 赛季的密客无人机配图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "apex-cipher-nov25-match-info",
+    "objectKey": "apex-cipher-nov25-match-info",
+    "contentKind": "core_update",
+    "game": "Apex Legends",
+    "title": "局内显示封禁踢出消息，修复血条开关与击杀提示",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "适用对局与能力"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "被封禁而离开对局时会出现对应消息。修复敌方血条不能关闭、Goliath 状态播报重复和暴雷绝招 Breach 模式引起的崩溃。",
+    "playerImpact": "行为推断：玩家可以区分被封禁离场与其他离场情况，并按设置查看血条。",
+    "designObservation": "设计推断：把局内人数变化的原因显示出来，可减少队伍对异常离场的误判。",
+    "versionLabel": "破译天机 · 11 月热修",
+    "publishedDate": "2026-11-25",
+    "effectiveDate": "2026-11-25",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "EA 社区经理于 11 月 25 日发布当次地图变更与热修结果。",
+    "scopeNote": "",
+    "sourceUrl": "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
+    "sourceHeading": "FIXED / ADDED",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+    "imageSourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "delta-aurora-mgs-containers",
+    "objectKey": "delta-aurora-mgs-containers",
+    "contentKind": "core_update",
+    "game": "三角洲行动",
+    "title": "潜龙谍影联动纸箱可搜出限定手办",
+    "categories": [
+      "map_interactable",
+      "economy_loot"
+    ],
+    "changeType": "addition",
+    "updateScope": "event_overlay",
+    "duration": "limited",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "烽火地带"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "delta-force-operations-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "烽火地带新增可搜查的联动纸箱。国服公告明确，除零号大坝黑夜行动与潮汐监狱外，各地图固定出现多个纸箱，可搜出夏娃或裸蛇手办。",
+    "playerImpact": "行为推断：选择地图与搜索路线时可将纸箱纳入沿途目标。",
+    "designObservation": "设计推断：在既有地图放置专属纸箱，可以把限时收藏目标接入日常搜刮路线。",
+    "versionLabel": "微光 · 11 月 26–27 日更新",
+    "publishedDate": "2026-11-26",
+    "effectiveDate": null,
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "国服与 Garena 公布纸箱掉落期为 11 月 27 日至 12 月 17 日。全球服官方频道已确认联动与可搜集战利品上线，具体首日待核。",
+    "scopeNote": "Garena 英文公告。国服有对应说明的项目另列中文发布方来源。",
+    "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "sourceHeading": "OPERATIONS EVENTS > CARDBOARD BOX",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "eventStartDate": "2026-11-27",
+    "eventEndDate": "2026-12-17",
+    "imageUrl": "assets/core-updates/delta-mgs-box.png",
+    "imageAssetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261126_update/image5.png",
+    "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方对象图",
+    "imageSource": "Garena 联动纸箱活动图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "secondarySourceUrls": [
+      "https://steamcommunity.com/games/2507950/announcements/detail/676264505051709564?l=schinese"
+    ],
+    "scheduledEffectiveDate": "2026-11-27",
+    "releaseProofUrl": "https://www.youtube.com/post/UgkxSYKD6OJbypivHZ1EHnAq0kh-yHvEOanO",
+    "availabilityConfirmedBy": "2026-12-07"
+  },
+  {
+    "id": "delta-aurora-special-drink",
+    "objectKey": "delta-aurora-special-drink",
+    "contentKind": "core_update",
+    "game": "三角洲行动",
+    "title": "烽火地带限时调饮可由队友分享",
+    "categories": [
+      "economy_loot",
+      "equipment"
+    ],
+    "changeType": "rework",
+    "updateScope": "event_overlay",
+    "duration": "limited",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "烽火地带"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "delta-force-operations-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "活动要求完成撤离、带出物资等目标，取得调饮原料。解锁配方后可调制有不同效果的饮料并与队友分享。12 月 3 日续篇列出用哈夫币折价购买原料、调制后带入对局的安排。",
+    "playerImpact": "行为推断：行动所得可以投入下一次行动的队伍消耗品。",
+    "designObservation": "设计推断：共享消耗品让个人搜刮所得也能用于队友下一次行动。",
+    "versionLabel": "微光 · 11 月 26–27 日更新",
+    "publishedDate": "2026-11-26",
+    "effectiveDate": null,
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "11 月 27 日为原定首日。12 月 2 日发行方称烽火地带 Happy Hour 持续进行，12 月 4 至 10 日为第二阶段。",
+    "scopeNote": "Garena 英文公告。国服有对应说明的项目另列中文发布方来源。",
+    "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "sourceHeading": "SPECIAL DRINK CRAFTING / BLACK FRIDAY MIXOLOGY SALE",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "eventStartDate": "2026-11-27",
+    "eventEndDate": "2026-12-10",
+    "imageUrl": "assets/core-updates/delta-nov-drink.jpg",
+    "imageAssetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261126_update/image7.jpg",
+    "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方对象图",
+    "imageSource": "Garena 调饮活动专图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "secondarySourceUrls": [
+      "https://deltaforce.garena.com/en/news/announcement/8QP3VB"
+    ],
+    "scheduledEffectiveDate": "2026-11-27",
+    "releaseProofUrl": "https://steamcommunity.com/games/2507950/announcements/detail/676265139769442425?l=english",
+    "availabilityConfirmedBy": "2026-12-02"
+  },
+  {
+    "id": "delta-aurora-warfare-nov26",
+    "objectKey": "delta-aurora-warfare-nov26",
+    "contentKind": "core_update",
+    "game": "三角洲行动",
+    "title": "全面战场调整温压弹灼烧和火神炮耐久",
+    "categories": [
+      "combat_rules",
+      "equipment"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "warfare"
+    ],
+    "affectedModes": [
+      "全面战场"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "delta-force-warfare-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "温压弹灼烧半径 30→40 米，每次灼烧伤害 5→6。固定火神炮生命值 1,000→700。QCQ171 新增弹鼓。修复团队死斗中温压弹与制导导弹可同时释放的问题。",
+    "playerImpact": "行为推断：步兵穿过灼烧区和队伍守固定炮位时，需要重新估计可停留时间。",
+    "designObservation": "设计推断：同时修改范围和固定火力点耐久，会改变争夺据点时的压制与反压制条件。",
+    "versionLabel": "微光 · 11 月 26–27 日更新",
+    "publishedDate": "2026-11-26",
+    "effectiveDate": null,
+    "effectiveDateStatus": "unverified",
+    "timingNote": "Garena 将补丁分在 11 月 26、27 日推送，未逐项给出部署日。",
+    "scopeNote": "Garena 英文公告。国服有对应说明的项目另列中文发布方来源。",
+    "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "sourceHeading": "WARFARE BALANCE ADJUSTMENTS / OPTIMIZATIONS",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/delta-martelo-2026-11-15.png",
+    "imageAssetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+    "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "secondarySourceUrls": [
+      "https://steamcommunity.com/games/2507950/announcements/detail/676264505051709564?l=schinese"
+    ]
+  },
+  {
+    "id": "delta-aurora-detonation-nov26",
+    "objectKey": "delta-aurora-detonation-nov26",
+    "contentKind": "core_update",
+    "game": "三角洲行动",
+    "title": "黑潮爆破后移 A 点防守光幕并修正 B 点屋顶",
+    "categories": [
+      "map_poi",
+      "combat_rules"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "affectedModes": [
+      "黑潮爆破"
+    ],
+    "mapNames": [
+      "航天中转站",
+      "蓝水屋电站"
+    ],
+    "sourceModeIds": [
+      "delta-force-black-tide-bomb-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "航天中转站 A 包点的防守方光幕后移。蓝水屋电站调整 B 点屋顶的非预期优势点位。",
+    "playerImpact": "行为推断：防守方从光幕出发时的首轮接敌位置会改变。",
+    "designObservation": "设计推断：移动开局边界可以改变抵达目标的先后顺序。",
+    "versionLabel": "微光 · 11 月 26–27 日更新",
+    "publishedDate": "2026-11-26",
+    "effectiveDate": null,
+    "effectiveDateStatus": "unverified",
+    "timingNote": "Garena 将补丁分在 11 月 26、27 日推送，未逐项给出部署日。",
+    "scopeNote": "Garena 英文公告。国服有对应说明的项目另列中文发布方来源。",
+    "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "sourceHeading": "OPTIMIZATIONS AND BUG FIXES > Detonation",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/delta-martelo-2026-11-15.png",
+    "imageAssetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+    "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "secondarySourceUrls": [
+      "https://steamcommunity.com/games/2507950/announcements/detail/676264505051709564?l=schinese"
+    ]
+  },
+  {
+    "id": "delta-aurora-nov26-operations-map-fixes",
+    "objectKey": "delta-aurora-nov26-operations-map-fixes",
+    "contentKind": "core_update",
+    "game": "三角洲行动",
+    "title": "烽火地带修复碰撞、任务卡住和曼德尔砖掉落位置",
+    "categories": [
+      "map_poi",
+      "economy_loot",
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "烽火地带"
+    ],
+    "mapNames": [
+      "航天基地",
+      "长弓溪谷",
+      "AZ3",
+      "零号大坝",
+      "巴克什"
+    ],
+    "sourceModeIds": [
+      "delta-force-operations-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修正航天基地总裁室碰撞、长弓溪谷钻石皇后酒店卡位、AZ3 越界点位以及零号大坝地下通道曼德尔砖掉落错位。唐吉「风声未止」任务可继续推进。国服另列巴克什蓝汀旅馆碰撞。",
+    "playerImpact": "行为推断：玩家可沿原定路线取回掉落物并继续任务。",
+    "designObservation": "设计推断：让掉落位置与可通行区域一致，可避免资源因场景几何而无法取得。",
+    "versionLabel": "微光 · 11 月 26–27 日更新",
+    "publishedDate": "2026-11-26",
+    "effectiveDate": null,
+    "effectiveDateStatus": "unverified",
+    "timingNote": "Garena 将补丁分在 11 月 26、27 日推送，未逐项给出部署日。",
+    "scopeNote": "Garena 英文公告。国服有对应说明的项目另列中文发布方来源。",
+    "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+    "sourceHeading": "OPTIMIZATIONS AND BUG FIXES",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/delta-martelo-2026-11-15.png",
+    "imageAssetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+    "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "secondarySourceUrls": [
+      "https://steamcommunity.com/games/2507950/announcements/detail/676264505051709564?l=schinese"
+    ]
+  },
+  {
+    "id": "delta-aurora-dec03-rope-traps",
+    "objectKey": "delta-aurora-dec03-rope-traps",
+    "contentKind": "core_update",
+    "game": "三角洲行动",
+    "title": "零号大坝修复弱网绳索越界，移动端修复陷阱交互",
+    "categories": [
+      "traversal",
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "烽火地带"
+    ],
+    "mapNames": [
+      "零号大坝",
+      "AZ3"
+    ],
+    "sourceModeIds": [
+      "delta-force-operations-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修正弱网时使用大坝坝顶绳索能抵达非预期位置的问题；修正移动端陷阱类道具偶发的回收与激活异常，以及 AZ3 部分点位的显示异常。",
+    "playerImpact": "行为推断：绳索落点受地图边界约束，放置陷阱后可按预期回收。",
+    "designObservation": "设计推断：移动与交互在弱网下是否一致，会影响队伍能否复现同一条路线。",
+    "versionLabel": "微光 · 12 月 3 日更新",
+    "publishedDate": "2026-12-03",
+    "effectiveDate": "2026-12-03",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "Garena 12 月 3 日不停机更新公告将三项列为已修复。国服 12 月 2 日发布同批次的次日更新说明。",
+    "scopeNote": "Garena 英文公告。国服有对应说明的项目另列中文发布方来源。",
+    "sourceUrl": "https://deltaforce.garena.com/en/news/announcement/8QP3VB",
+    "sourceHeading": "BUG FIXES & OPTIMIZATIONS",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/delta-martelo-2026-11-15.png",
+    "imageAssetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+    "imageSourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "secondarySourceUrls": [
+      "https://steamcommunity.com/games/2507950/announcements/detail/676265139769442425?l=schinese"
+    ]
+  },
+  {
+    "id": "pubgm-47-jp-gyro-markers",
+    "objectKey": "pubgm-47-jp-gyro-markers",
+    "contentKind": "core_update",
+    "game": "PUBG Mobile",
+    "title": "日服修复射击陀螺仪灵敏度延迟生效和标记收藏键消失",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "经典与主题对局"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修改射击时的陀螺仪灵敏度后会立即生效。修复滚动快捷标记列表后收藏键消失的问题。",
+    "playerImpact": "行为推断：玩家可以边试射边调整灵敏度，也能在滚动列表后继续选收藏标记。",
+    "designObservation": "设计推断：设置变更能即时生效，玩家才容易辨别手感变化来自哪次调整。",
+    "versionLabel": "4.7.0 日服修正",
+    "publishedDate": "2026-11-12",
+    "effectiveDate": "2026-11-14",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "日服 11 月 12 日公告后续补记 11 月 14 日修正时间。",
+    "scopeNote": "适用于 PUBG MOBILE 日本运营公告所列版本。",
+    "sourceUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+    "sourceHeading": "修正された現象／11月14日 01:25",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
+    "imageAssetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
+    "imageSourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubgm-47-jp-beast-portal",
+    "objectKey": "pubgm-update-47-arctic-hotfix",
+    "contentKind": "core_update",
+    "game": "PUBG Mobile",
+    "title": "日服修复巨兽尾部禁射、石碑误拾武器及传送视角",
+    "categories": [
+      "in_match_usability",
+      "map_interactable"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "极地纪事主题模式"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "pubgm-arctic-chronicles-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修复巨兽尾部蛇身旁错误禁止开火、从内部石碑取物时自动拾枪，以及背负倒地队友穿过传送门时该队友视角异常切换的问题。跳离滑轨时动作和特效中断也已修复。",
+    "playerImpact": "行为推断：小队可以在巨兽内部按需取物，并在搬运倒地队友时维持正常视角。",
+    "designObservation": "设计推断：将选取物资和搬运队友时的输入结果保持稳定，可以减少非自愿操作。",
+    "versionLabel": "4.7.0 日服修正",
+    "publishedDate": "2026-11-12",
+    "effectiveDate": "2026-11-14",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "日服 11 月 12 日公告后续补记 11 月 14 日修正时间。",
+    "scopeNote": "适用于 PUBG MOBILE 日本运营公告所列版本。",
+    "sourceUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+    "sourceHeading": "修正された現象／11月14日 01:25、18:37",
+    "previousUpdateIds": [
+      "pubgm-update-47-arctic-hotfix"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
+    "imageAssetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
+    "imageSourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubgm-47-jp-seal-city-enemies",
+    "objectKey": "pubgm-update-47-pve-seal-city",
+    "contentKind": "core_update",
+    "game": "PUBG Mobile",
+    "title": "海豹市基础难度下调普通丧尸生命与伤害",
+    "categories": [
+      "combat_rules"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "pve",
+      "extraction"
+    ],
+    "affectedModes": [
+      "地铁逃生 · 海豹市基础模式"
+    ],
+    "mapNames": [
+      "海豹市"
+    ],
+    "sourceModeIds": [
+      "pubgm-metro-royale-2020"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "海豹市基础模式降低普通丧尸生命值与伤害，精英敌人与首领维持原数值。官方未列具体降幅。",
+    "playerImpact": "行为推断：常规清怪的弹药和治疗压力降低，遭遇精英和首领时仍需按原有强度准备。",
+    "designObservation": "设计推断：单独降低普通敌人强度，可以减少清场成本，同时保留首领战的资源压力。",
+    "versionLabel": "4.7.0 日服修正",
+    "publishedDate": "2026-11-12",
+    "effectiveDate": "2026-11-14",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "日服 11 月 12 日公告后续补记 11 月 14 日修正时间。",
+    "scopeNote": "适用于 PUBG MOBILE 日本运营公告所列版本。",
+    "sourceUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+    "sourceHeading": "バランス調整／11月14日 18:37",
+    "previousUpdateIds": [
+      "pubgm-update-47-pve-seal-city"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
+    "imageAssetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
+    "imageSourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-altay-nov18",
+    "objectKey": "hpjy-13913-altay-nov18",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "龙脊山缩圈避开非作战区，修复隔墙开箱和窗口弹道",
+    "categories": [
+      "map_poi",
+      "map_interactable",
+      "combat_rules"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "阿勒泰主题玩法"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修复龙脊山山坡信号圈与非作战区重叠、靠墙物资箱可隔墙开启和窗口射击落点偏离瞄点。修复牵引空投箱异常移动、蹲卧点火动作和捕鱼提前失效。",
+    "playerImpact": "行为推断：玩家能依据可进入区域规划转移，并从箱子所在一侧搜刮。",
+    "designObservation": "设计推断：对齐安全圈边界与可通行地形，会减少地图提示与可选路线的冲突。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-17",
+    "effectiveDate": "2026-11-18",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18955133.html",
+    "sourceHeading": "11 月 18 日／主题玩法",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-metro-nov18",
+    "objectKey": "hpjy-13913-metro-nov18",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "地铁逃生调低战蛛技能音量，修复合作容器读条和空投拾取",
+    "categories": [
+      "in_match_usability",
+      "economy_loot"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "地铁逃生"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "hpjy-ditie-taosheng-2024"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "调低异变战蛛技能音量，修复开启合作容器干扰其他容器读条、空投无法拾取和动力装甲使用榴弹时移动表现异常。",
+    "playerImpact": "行为推断：搜刮者可根据各自容器读条判断开启进度。",
+    "designObservation": "设计推断：容器各自显示进度，有利于多人同时搜刮时区分各自的操作。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-17",
+    "effectiveDate": "2026-11-18",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18955133.html",
+    "sourceHeading": "11 月 18 日／地铁逃生玩法",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-mutation-key",
+    "objectKey": "hpjy-13913-mutation-key",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "突变团竞单局淘汰超过 3 人才有机会获得密钥",
+    "categories": [
+      "combat_rules",
+      "economy_loot"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "affectedModes": [
+      "突变团竞"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "当局淘汰数必须大于 3 才有机会获得密钥。公告未列触发概率。",
+    "playerImpact": "行为推断：前三次淘汰还不能触发密钥掉落。",
+    "designObservation": "设计推断：概率奖励增加最低淘汰门槛，会把争取密钥的机会留给已参与多次战斗的玩家。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-17",
+    "effectiveDate": "2026-11-20",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18955133.html",
+    "sourceHeading": "11 月 20 日／团队竞技玩法",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-tomb-vendor",
+    "objectKey": "hpjy-tomb-resource-cycle",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "古墓商店新增玄黄果、地灵果，每日限购 5 个",
+    "categories": [
+      "economy_loot"
+    ],
+    "changeType": "addition",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "古墓迷途"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "hpjy-gumu-mitu-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "商店消耗品新增两种特殊用法变卖物。玄黄果是黄小仙喜爱的食物，地灵果是小蝾螈喜爱的食物。公告同时列出每日限购 5 个。",
+    "playerImpact": "行为推断：玩家需要把当天购买机会留给计划进入的轮回。",
+    "designObservation": "设计推断：商店的每日限购把资源获取节奏延伸到多次对局之间。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-23",
+    "effectiveDate": "2026-11-23",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18959424.html",
+    "sourceHeading": "11 月 23 日／古墓迷途玩法",
+    "previousUpdateIds": [
+      "hpjy-update-13913-tomb-resource-cycle"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-snowboard-cooldown",
+    "objectKey": "hpjy-13913-snowboard-cooldown",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "阿勒泰调整滑雪板冷却并略降轨迹加速",
+    "categories": [
+      "traversal"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "阿勒泰主题玩法"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "调整滑雪板使用后的冷却时间，略微降低滑雪板轨迹的加速效果。公告未列冷却变化方向、秒数或加速幅度。",
+    "playerImpact": "行为推断：沿滑雪板轨迹转移时，可获得的加速略有减少。",
+    "designObservation": "设计推断：同时调整使用间隔与轨迹加速，会分别影响起步和后续跟进的节奏。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-23",
+    "effectiveDate": "2026-11-25",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18959424.html",
+    "sourceHeading": "11 月 25 日／主题玩法",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-island-traversal",
+    "objectKey": "hpjy-13913-island-traversal",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "海岛修复二楼翻窗落地、S 城教堂台阶和船坞塔吊卡位",
+    "categories": [
+      "traversal",
+      "map_poi"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "经典模式"
+    ],
+    "mapNames": [
+      "海岛"
+    ],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修复翻越二楼窗户无法正常落地、S 城教堂入口楼梯旁卡住，以及跳伞至船坞塔吊后趴在栏杆下无法起身。",
+    "playerImpact": "行为推断：翻窗和高处落点重新成为可用的转移路线。",
+    "designObservation": "设计推断：翻越、落地和起身都能正常衔接，地图中的备用路线才可实际使用。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18963780.html",
+    "sourceHeading": "经典模式－海岛地图",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-metro-nov30",
+    "objectKey": "hpjy-13913-metro-nov30",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "地铁修复商人交互重叠、战蛛下方卡位和列车回温",
+    "categories": [
+      "map_interactable",
+      "traversal",
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "extraction"
+    ],
+    "affectedModes": [
+      "地铁逃生",
+      "冰封列车"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "hpjy-ditie-taosheng-2024",
+      "hpjy-icebound-train-2026"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修复云游商人与物资箱交互重叠、战蛛炮塔面板显示异常、战蛛下方无法移动、实验基地部分苏尔南钻宝箱不能拾取，以及冰封列车回温和攻击强袭战蛛的伤害异常。",
+    "playerImpact": "行为推断：遇到重叠物件时能操作对应目标，并能从战蛛下方继续移动。",
+    "designObservation": "设计推断：当商人和箱子相邻时，交互目标的可区分性直接影响搜刮和交易。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18963780.html",
+    "sourceHeading": "地铁逃生玩法",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-phantom-decoy",
+    "objectKey": "hpjy-update-13913-superbody-phantom",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "时空魅影分身提高减伤和开火伤害，调整索敌与召回",
+    "categories": [
+      "combat_rules",
+      "revive_teamplay"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "超体对抗"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "hpjy-chaoti-duikang-2023"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "小幅提高分身减伤和开火伤害，分身战斗更激进。修复分身到达基站却未召回队友、偶尔不寻敌，以及部分人物状态不能释放技能。",
+    "playerImpact": "行为推断：分身在掩护交战和召回队友时更可靠。",
+    "designObservation": "设计推断：分身同时承担战斗和召回任务，需要分别核对其索敌与抵达基站后的行为。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18963780.html",
+    "sourceHeading": "超体对抗玩法／时空魅影",
+    "previousUpdateIds": [
+      "hpjy-update-13913-superbody-phantom"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-gunslinger-dodge",
+    "objectKey": "hpjy-superbody-operator-balance",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "孤胆枪手开大后主动技能冷却缩短，开镜也能释放",
+    "categories": [
+      "combat_rules",
+      "traversal"
+    ],
+    "changeType": "tuning",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "超体对抗"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "hpjy-chaoti-duikang-2023"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "开启终极技能后缩短主动技能冷却，瞄准时可释放主动技能。修复多段闪避不能连续使用，以及落地自动掏出和平使者。官方未列冷却秒数。",
+    "playerImpact": "行为推断：角色可在瞄准中衔接主动技能，并在终极技能期间更频繁地闪避。",
+    "designObservation": "设计推断：允许开镜中释放主动技能，可减少瞄准与位移之间的操作切换。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18963780.html",
+    "sourceHeading": "超体对抗玩法／孤胆枪手",
+    "previousUpdateIds": [
+      "hpjy-update-13913-superbody-operator-balance"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "hpjy-13913-footstep-markers",
+    "objectKey": "hpjy-13913-footstep-markers",
+    "contentKind": "core_update",
+    "game": "和平精英",
+    "title": "主题玩法修复淘汰后地图脚步标志异常",
+    "categories": [
+      "in_match_usability"
+    ],
+    "changeType": "qol",
+    "updateScope": "core",
+    "duration": "unspecified",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "主题玩法"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "修复人物被淘汰后地图上脚步标志显示异常。公告未细分异常表现或提供数值。",
+    "playerImpact": "行为推断：淘汰后的地图声音提示能正常显示。",
+    "designObservation": "设计推断：声音标记需要随淘汰状态同步，否则观战时也可能读到错误的位置提示。",
+    "versionLabel": "1.39.13 热更",
+    "publishedDate": "2026-12-04",
+    "effectiveDate": "2026-12-04",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "热更公告逐日列出已调整和修复的内容。",
+    "scopeNote": "和平精英国服。",
+    "sourceUrl": "https://gp.qq.com/gicp/news/1134/18966451.html",
+    "sourceHeading": "主题玩法",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+    "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+    "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+    "imageScope": "version",
+    "imageScopeLabel": "官方版本配图",
+    "imageSource": "官方版本配图，未展示本条具体机制。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-the-squad-locations",
+    "objectKey": "pubg-442-the-squad-locations",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "艾伦格军事基地设置首秀舞台，七处咖啡馆可点播歌曲",
+    "categories": [
+      "map_poi",
+      "map_interactable"
+    ],
+    "changeType": "addition",
+    "updateScope": "event_overlay",
+    "duration": "limited",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "普通比赛",
+      "竞技比赛",
+      "休闲模式",
+      "自定义比赛"
+    ],
+    "mapNames": [
+      "艾伦格"
+    ],
+    "sourceModeIds": [],
+    "sourceMapIds": [
+      "pubg-erangel"
+    ],
+    "before": "",
+    "after": "军事基地布置首秀舞台与涂鸦展区。G 港、S 城、Y 城、L 港、M 城、P 港和 Boatyard 七处咖啡馆可通过 CD 播放器听歌。",
+    "playerImpact": "行为推断：途经上述区域的玩家可在地图内参观舞台或操作播放器。",
+    "designObservation": "设计推断：有明确到访目标的限时地点可以改变玩家的落点选择。",
+    "versionLabel": "44.2 · THE SQUAD feat. IVE",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "12 月 2 日 PC 维护后生效，官方称场景持续至下次更新前。",
+    "scopeNote": "本次实装确认针对 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11404",
+    "sourceHeading": "场景／首秀舞台、出道庆祝咖啡厅",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442-military-base-stage.png",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/lbPq053h.png",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11404",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方对象图",
+    "imageSource": "KRAFTON 公告的军事基地首秀舞台原图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "pubg-442-the-squad-boards",
+    "objectKey": "pubg-442-the-squad-boards",
+    "contentKind": "core_update",
+    "game": "PUBG",
+    "title": "六张地图的出生点发放 10 个鸡仔玩偶，可投向翻纸板",
+    "categories": [
+      "map_interactable"
+    ],
+    "changeType": "addition",
+    "updateScope": "event_overlay",
+    "duration": "limited",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "普通比赛",
+      "竞技比赛",
+      "休闲模式",
+      "自定义比赛"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [],
+    "sourceMapIds": [
+      "pubg-erangel",
+      "pubg-rondo",
+      "pubg-miramar",
+      "pubg-taego",
+      "pubg-deston",
+      "pubg-vikendi"
+    ],
+    "before": "",
+    "after": "在艾伦格、荣都、米拉玛、泰戈、帝斯顿和维寒迪的起始地点获得 10 个鸡仔玩偶。击中舞台纸板即可翻面，全部翻开后显示图案。起始地点舞台在登机后消失。",
+    "playerImpact": "行为推断：等待登机时，玩家可利用有限的投掷次数共同翻开整幅图案。",
+    "designObservation": "设计推断：把互动限制在起飞前，可为等待阶段提供短目标。",
+    "versionLabel": "44.2 · THE SQUAD feat. IVE",
+    "publishedDate": "2026-12-01",
+    "effectiveDate": "2026-12-02",
+    "effectiveDateStatus": "confirmed",
+    "timingNote": "12 月 2 日 PC 维护后生效，官方称场景持续至下次更新前。",
+    "scopeNote": "本次实装确认针对 PC。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11404",
+    "sourceHeading": "表情舞台／鸡仔玩偶和翻纸板",
+    "previousUpdateIds": [],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "releaseProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "imageUrl": "assets/core-updates/pubg-442-flip-boards.png",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/f8x306iz.png",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11404",
+    "imageScope": "specific",
+    "imageScopeLabel": "官方对象图",
+    "imageSource": "KRAFTON 官方鸡仔玩偶和翻纸板章节图。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
+  },
+  {
+    "id": "fortnite-treasure-captain-oscar",
+    "objectKey": "fortnite-update-treasure-captain-days",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "奥斯卡船长日提高专属精灵掉率，第四块地图碎片出现",
+    "categories": [
+      "equipment",
+      "economy_loot"
+    ],
+    "changeType": "tuning",
+    "updateScope": "event_overlay",
+    "duration": "limited",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "夺宝猎人大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "虎眼据点的奥斯卡可掉落狂怒自动霰弹枪和专属精灵。该精灵提高采集工具伤害，护盾破裂时提供短时加速。11 月 22 日 14:00 UTC 起的 24 小时内，变体掉率提高，并加入金色变体。第四块地图碎片于该周末出现。",
+    "playerImpact": "行为推断：想收集变体的玩家有明确的 24 小时窗口，可以前往虎眼据点寻找首领。",
+    "designObservation": "设计推断：限定掉率提升窗口，会把收集目标集中到特定时间和地点。",
+    "versionLabel": "夺宝猎人 · 船长日",
+    "publishedDate": "2026-11-21",
+    "effectiveDate": "2026-11-22",
+    "effectiveDateStatus": "scheduled",
+    "timingNote": "日期按官方活动页的排期记录，公告发布于活动前一日。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+    "sourceHeading": "Captain’s Day",
+    "previousUpdateIds": [
+      "fortnite-update-treasure-captain-days-2026-11-01"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/fortnite-captain-day-oscar.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/4376b2cd-e331-4eb2-add5-6eaeda239cf0/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节图",
+    "imageSource": "Epic 官方船长日活动卡面。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07",
+    "eventStartDate": "2026-11-22",
+    "eventEndDate": "2026-11-23"
+  },
+  {
+    "id": "fortnite-treasure-captain-week5",
+    "objectKey": "fortnite-update-treasure-captain-days",
+    "contentKind": "core_update",
+    "game": "Fortnite",
+    "title": "第五周船长日返还三种战利品，并放出第五块地图碎片",
+    "categories": [
+      "equipment",
+      "economy_loot"
+    ],
+    "changeType": "tuning",
+    "updateScope": "event_overlay",
+    "duration": "limited",
+    "gameplayTypes": [
+      "br"
+    ],
+    "affectedModes": [
+      "夺宝猎人大逃杀"
+    ],
+    "mapNames": [],
+    "sourceModeIds": [
+      "fortnite-battle-royale-2017"
+    ],
+    "sourceMapIds": [],
+    "before": "",
+    "after": "活动页安排 11 月 29 日 14:00 UTC 开始。弧光闪电枪（Arc-Lightning Gun）、Seven Sliders 和 Slapperoni Pizza 在该周回到战利品池，同期可寻找第五块地图碎片。",
+    "playerImpact": "行为推断：原有的移动、补给和作战道具重新进入搜刮选择。",
+    "designObservation": "设计推断：将碎片投放与战利品轮换同步，可让玩家用不同装备重访旧地点。",
+    "versionLabel": "夺宝猎人 · 船长日",
+    "publishedDate": "2026-11-28",
+    "effectiveDate": "2026-11-29",
+    "effectiveDateStatus": "scheduled",
+    "timingNote": "日期按官方活动页的排期记录，公告发布于活动前一日。",
+    "scopeNote": "",
+    "sourceUrl": "https://communities.epicgames.com/thread/captains-day-november-29/hL2S",
+    "sourceHeading": "Captain’s Day",
+    "previousUpdateIds": [
+      "fortnite-update-treasure-captain-days-2026-11-01"
+    ],
+    "reviewStatus": "source_verified",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageUrl": "assets/core-updates/fortnite-captain-day-week5.webp",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/9e208843-3fc4-4681-ba21-3e6091096f83/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/captains-day-november-29/hL2S",
+    "imageScope": "section",
+    "imageScopeLabel": "官方章节图",
+    "imageSource": "Epic 官方船长日活动卡面。",
+    "imageStatus": "verified_official",
+    "imageReviewedAt": "2026-12-07"
   }
 ]

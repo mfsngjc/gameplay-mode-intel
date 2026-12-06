@@ -97,3 +97,15 @@
 主题道具目录加入橡胶果实、索隆的三刀流、烧烧果实、乌索普弹弓和特别巴基弹。各项详录分别记录大逃杀的动作、闪电战的掉落和日期。两种恶魔果实每局各一颗是闪电战的规则。该模式的三刀流可从三类金色容器取得，乌索普弹弓属于金色补给空投中的传说物资。[大逃杀首发说明](https://communities.epicgames.com/thread/set-sail-for-fortnite-treasure-hunters-the-greatest-adventure-of-all-time/Pmud) · [闪电战 43.00](https://communities.epicgames.com/thread/v43-00-blitz-royale-update-notes/RnOd) · [43.10 更新说明](https://communities.epicgames.com/thread/v43-10-fortnite-treasure-hunters-update-notes/CoOG)
 
 五段演示来自 Epic 公开媒体包的游戏内镜头。按实际动作截取约 1.1 至 3.7 秒，保留公开原片和源画面时间。巴基弹镜头的归档日在道具开放前，机制与上线依据另指向 43.10 公告。伤害、冷却、半径或概率未获官方公布时在相应道具中明示。现有 141 项带图和可播放媒体，其中 13 项有关联版本详录。141 段视频和封面通过 FFmpeg 解码。[Epic 官方媒体包入口](https://epic-games-france.prezly.com/one-piece-aap-rocky-et-bien-dautres-rejoignent-la-chasse-aux-tresors-de-fortnite-pour-la-plus-grande-aventure-de-tous-les-temps)
+
+## 自托管新站的高清演示
+
+2026-11-24 为现有 141 项制作新站版。140 段沿用已审核原片的起止时间，保留片源的分辨率、画幅和帧率。氮气拳套旧片源最高为 480p，新版采用 Bodil40 的 1080p、60 帧实机录像，截取 3 分 22 秒至 3 分 32 秒的上勾拳和落地冲击。画面中的道具为 Megalo Don 的神话拳套，作者、版本和时间点已写进详情与导出。[氮气拳套原片](https://www.youtube.com/watch?v=2sCx2iDwybk&t=202s)
+
+视频合计 4,287,091,738 字节，约 4.29 GB（3.99 GiB）。其中 5 段为 2160p，7 段为 1440p，92 段为 1920 × 1080，3 段为宽 1920 像素的宽银幕画幅，34 段为 720p。90 段保留 60 或 59.94 帧/秒。冰脚手雷、朱尔斯滑翔枪、大型便携堡垒、御水术、战争机器悬浮喷气和土精灵使用此前归档的 720p 原片。
+
+独立迁移包位于 `local-only/item-demo-hd/release/`。包内的 `assets/tactical-demos/` 和 `data/tactical-items.json` 可按原相对路径一同放入新站，包含视频、对应取帧封面和道具目录。视频仍为无声 H.264 MP4，点击后加载。
+
+运行 `python scripts/build_public_site.py --tactical-hd` 可生成完整的 `_site-self-hosted/`。媒体包保存在其他磁盘时，将包目录作为 `--tactical-hd` 的参数传入。构建按旧片哈希和来源时间核对条目，沿用主目录里最新的道具说明，并核验复制的视频和封面。GitHub Pages 的常规构建继续使用小体积版本。
+
+用 `node scripts/validate_tactical_items.cjs --site-dir _site-self-hosted` 核对目录、出处、链接、文件哈希和导出。用 `python scripts/validate_tactical_clips.py --site-dir _site-self-hosted` 完整解码视频和封面，核对分辨率、实际帧率、时长及总字节数。

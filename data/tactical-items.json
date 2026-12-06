@@ -87,6 +87,12 @@
       "label": "地图交互物",
       "description": "场景机关与可交互生物",
       "icon": "map"
+    },
+    {
+      "id": "ink-control",
+      "label": "涂地与区域控制",
+      "description": "用墨汁铺路、覆盖地面或控制通道",
+      "icon": "layers"
     }
   ],
   "items": [
@@ -10591,6 +10597,1907 @@
           "reviewedBy": "primary-agent"
         }
       ]
+    },
+    {
+      "id": "splatoon-1-seeker",
+      "game": "喷射战士（初代）",
+      "name": "追踪炸弹",
+      "englishName": "Seeker",
+      "category": "ink-control",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "锁定前方对手后沿地面追过去，沿途铺出一条可以潜游的墨路。",
+      "sourceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 1",
+        "Splatoon1",
+        "斯普拉遁 1",
+        "斯普拉遁1",
+        "喷射战士 1",
+        "喷射战士1",
+        "喷射战士一代",
+        "漆弹大作战 1",
+        "追踪雷",
+        "追踪弹",
+        "追迹炸弹",
+        "チェイスボム"
+      ],
+      "catalogOrder": 142,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "Wii U 初代于 2015 年 5 月 28 日在日本发售，官方联网对战于 2024 年 4 月 9 日（日本时间）结束。初代中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Seeker",
+        "role": "追踪与铺路",
+        "operation": "面对目标放出追踪炸弹。玩家可以变成鱿鱼，沿炸弹刚涂出的墨路跟进。",
+        "effect": "炸弹贴地前进，追向锁定的对手，爆炸时给落点周围涂墨。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "锁定范围在使用者前方，行进路线取决于地形。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "初代 Wii U 电子说明书 · 第 15 节「次要武器与特殊武器」",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf"
+        },
+        {
+          "label": "任天堂初代游戏页 · 发售及联网服务日期",
+          "url": "https://www.nintendo.co.jp/wiiu/agmj/index.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-1-seeker.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · Wii U 初代武器页",
+        "kind": "art",
+        "caption": "任天堂初代武器页展示的追踪炸弹外观。",
+        "alt": "喷射战士（初代）的追踪炸弹官方配图",
+        "sourcePageUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/images/item_img_sub06.png",
+        "width": 326,
+        "height": 317,
+        "sha256": "8d194061e9d5dd15de2590ed867c957ee794b699fdd872a666497a7b4d26509a",
+        "originalSha256": "1841445b2c2642079f8cafbcfc32af1da794723abe46f6a7d42d4309750692ab",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-1-seeker.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-1-seeker-poster.jpg",
+          "caption": "从巷口放出炸弹，镜头跟随它沿平台转弯，观察留下的黄绿色墨路和终点的爆炸。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=LpD3CLxrNBc",
+          "sourceTitle": "【Splatoon】ブキ「チェイスボム」",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2015-05-19",
+          "sourceDurationSeconds": 6.95695,
+          "sourceStartSeconds": 0.5,
+          "sourceEndSeconds": 6.5,
+          "versionLabel": "Wii U 版 · 初代官方武器演示（原片发布于 2015-05-19）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 6.0,
+          "byteSize": 165378,
+          "sha256": "fa93fe2c037e87ddfa02e95e2f8d3cee897a804961bde7bb046e815fe4acc8b5",
+          "posterSha256": "827adfbc3815bd8984530fab580388fa6c47407a0ccc37eece289a59eaeb7caa",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.625,
+          "capturedAt": "2026-11-24T08:14:24+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-1-splash-wall",
+      "game": "喷射战士（初代）",
+      "name": "斯普拉防护墙",
+      "englishName": "Splash Wall",
+      "category": "defense",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "投出装置，在身前拉起一道墨幕，挡住从另一侧接近的对手和射来的墨汁。",
+      "sourceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 1",
+        "Splatoon1",
+        "斯普拉遁 1",
+        "斯普拉遁1",
+        "喷射战士 1",
+        "喷射战士1",
+        "喷射战士一代",
+        "漆弹大作战 1",
+        "水帘",
+        "墨墙",
+        "斯普拉防护墙",
+        "スプラッシュシールド"
+      ],
+      "catalogOrder": 143,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "Wii U 初代于 2015 年 5 月 28 日在日本发售，官方联网对战于 2024 年 4 月 9 日（日本时间）结束。初代中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Splash Wall",
+        "role": "临时掩护",
+        "operation": "向身前投出装置，等它落地展开横杆。",
+        "effect": "一排向下喷出的墨流隔开通道两侧，玩家可以躲在墨幕后。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "每人同时只能布置一道墙。对手持续攻击会让墨幕提前消失。",
+        "parameters": [
+          {
+            "label": "同时设置",
+            "value": "每人 1 道"
+          }
+        ]
+      },
+      "evidenceLinks": [
+        {
+          "label": "初代 Wii U 电子说明书 · 第 15 节「次要武器与特殊武器」",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf"
+        },
+        {
+          "label": "任天堂初代游戏页 · 发售及联网服务日期",
+          "url": "https://www.nintendo.co.jp/wiiu/agmj/index.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-1-splash-wall.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · Wii U 初代武器页",
+        "kind": "art",
+        "caption": "任天堂初代武器页展示的斯普拉防护墙外观。",
+        "alt": "喷射战士（初代）的斯普拉防护墙官方配图",
+        "sourcePageUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/images/item_img_sub02.png",
+        "width": 320,
+        "height": 317,
+        "sha256": "b7bbe8836e88e0dbcd2fad937e44fb3e7448ab6dbc4bba76b19fb431ec2fa931",
+        "originalSha256": "0706ae4580bab87f8a4d7205ec6e709b7dc94fdc226de9f350af04740d85b178",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-1-splash-wall.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-1-splash-wall-poster.jpg",
+          "caption": "装置落地后展开成墨墙，紫色墨弹打在墙上，玩家站在墙后还击。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=i369szQgqk8",
+          "sourceTitle": "【Splatoon】スプラッシュシールド",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2015-04-01",
+          "sourceDurationSeconds": 17.716667,
+          "sourceStartSeconds": 0.5,
+          "sourceEndSeconds": 6.5,
+          "versionLabel": "Wii U 版 · 初代官方武器演示（原片发布于 2015-04-01）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 6.0,
+          "byteSize": 156351,
+          "sha256": "9f738efb5e27d1183970e453df069ec905e477f0d514d8d0a20bd585d005db81",
+          "posterSha256": "16781990602bdece621e2921b2878e96634a6a603e5451068dc8a0c81df9bbc0",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 2.75,
+          "capturedAt": "2026-11-24T08:14:23+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-1-squid-beakon",
+      "game": "喷射战士（初代）",
+      "name": "跳跃信标",
+      "englishName": "Squid Beakon",
+      "category": "flight-rift",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "在地图上留下一个超级跳跃落点，队友可以直接跳到信标处。",
+      "sourceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 1",
+        "Splatoon1",
+        "斯普拉遁 1",
+        "斯普拉遁1",
+        "喷射战士 1",
+        "喷射战士1",
+        "喷射战士一代",
+        "漆弹大作战 1",
+        "雷达",
+        "跳点",
+        "超级跳跃",
+        "Squid Beacon",
+        "ジャンプビーコン"
+      ],
+      "catalogOrder": 144,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "Wii U 初代于 2015 年 5 月 28 日在日本发售，官方联网对战于 2024 年 4 月 9 日（日本时间）结束。初代中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Squid Beakon",
+        "role": "队友转场",
+        "operation": "把信标放在希望队友抵达的位置。队友在 Wii U GamePad 地图上点选信标，发动超级跳跃。",
+        "effect": "信标出现在队友地图上。队友跳到这个预设的落点后，信标随即消失。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "初代的信标使用一次即损坏。同一名玩家最多同时设置三个。",
+        "parameters": [
+          {
+            "label": "同时设置",
+            "value": "每人最多 3 个"
+          },
+          {
+            "label": "单个信标",
+            "value": "1 次跳跃"
+          }
+        ]
+      },
+      "evidenceLinks": [
+        {
+          "label": "初代 Wii U 电子说明书 · 第 15 节「次要武器与特殊武器」",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf"
+        },
+        {
+          "label": "任天堂初代游戏页 · 发售及联网服务日期",
+          "url": "https://www.nintendo.co.jp/wiiu/agmj/index.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-1-squid-beakon.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · Wii U 初代武器页",
+        "kind": "art",
+        "caption": "任天堂初代武器页展示的跳跃信标外观。",
+        "alt": "喷射战士（初代）的跳跃信标官方配图",
+        "sourcePageUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/images/item_img_sub09.png",
+        "width": 320,
+        "height": 317,
+        "sha256": "310887a5fb97e25b1d74979ed2785831aa4db606091858c3f425614e186057f9",
+        "originalSha256": "d6747dd1b87b3800127145dbe041c7c63891952f6341e4e3fb6ff11c66712b90",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-1-squid-beakon.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-1-squid-beakon-poster.jpg",
+          "caption": "橙方玩家在高台放下三脚信标，队友随后从空中落到信标所在的位置。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=6opKVk97n3Q",
+          "sourceTitle": "【Splatoon】ブキ「ジャンプビーコン」",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2015-05-21",
+          "sourceDurationSeconds": 9.65965,
+          "sourceStartSeconds": 0.75,
+          "sourceEndSeconds": 9,
+          "versionLabel": "Wii U 版 · 初代官方武器演示（原片发布于 2015-05-21）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 8.25,
+          "byteSize": 223829,
+          "sha256": "845c08d7b853f083611b1320b47909af8c176f2e84b357f5dc0f6868e4cfd9fc",
+          "posterSha256": "a50d3f7b7dcdb821cefdc95998f1ba314176dd3312f4a64cb952a85977cd8c96",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 6.0,
+          "capturedAt": "2026-11-24T08:14:24+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-1-inkstrike",
+      "game": "喷射战士（初代）",
+      "name": "墨汁龙卷风",
+      "englishName": "Inkstrike",
+      "category": "ink-control",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "在 GamePad 地图上点选位置，发射一枚导弹，让目标区卷起墨汁龙卷风。",
+      "sourceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 1",
+        "Splatoon1",
+        "斯普拉遁 1",
+        "斯普拉遁1",
+        "喷射战士 1",
+        "喷射战士1",
+        "喷射战士一代",
+        "漆弹大作战 1",
+        "墨水龙卷风",
+        "墨汁空袭",
+        "龙卷",
+        "トルネード"
+      ],
+      "catalogOrder": 145,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "Wii U 初代于 2015 年 5 月 28 日在日本发售，官方联网对战于 2024 年 4 月 9 日（日本时间）结束。初代中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Inkstrike",
+        "role": "远程指定区域涂地",
+        "operation": "准备好特殊武器后，在 Wii U GamePad 的地图上触碰目标位置。",
+        "effect": "导弹升空，再落到指定位置，形成一股持续片刻的墨汁旋风，覆盖周围地面。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "每次发动选择一个落点。发射与落地之间有时间差。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "初代 Wii U 电子说明书 · 第 15 节「次要武器与特殊武器」",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf"
+        },
+        {
+          "label": "任天堂初代游戏页 · 发售及联网服务日期",
+          "url": "https://www.nintendo.co.jp/wiiu/agmj/index.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-1-inkstrike.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · Wii U 初代武器页",
+        "kind": "art",
+        "caption": "任天堂初代武器页展示的墨汁龙卷风外观。",
+        "alt": "喷射战士（初代）的墨汁龙卷风官方配图",
+        "sourcePageUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/images/item_img_special02.png",
+        "width": 320,
+        "height": 317,
+        "sha256": "6205863183cf50e4da7eeda88ab66e79884963af087e6515a557cbca9ded6789",
+        "originalSha256": "1415d79944a25c662ef846be1839b2d29b8f08bcf15466918f323c04e21094fe",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-1-inkstrike.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-1-inkstrike-poster.jpg",
+          "caption": "绿色导弹从玩家身前升空，随后落在前方平台，竖起墨旋风并把平台涂绿。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=iYwW8afeA_s",
+          "sourceTitle": "【Splatoon】ブキ「トルネード」",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2015-04-01",
+          "sourceDurationSeconds": 13.016667,
+          "sourceStartSeconds": 2.75,
+          "sourceEndSeconds": 11.75,
+          "versionLabel": "Wii U 版 · 初代官方武器演示（原片发布于 2015-04-01）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 9.0,
+          "byteSize": 244485,
+          "sha256": "c7ac6b784dbfa377dca83a86ad6626c5c88d9350e572155ad3ce2bbcc11abede",
+          "posterSha256": "6b7b3364a1ed9246c6e532b9c742bb093a534c5e94e301e2c103c15ca5329243",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 5.75,
+          "capturedAt": "2026-11-24T08:14:30+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-1-bubbler",
+      "game": "喷射战士（初代）",
+      "name": "防护罩",
+      "englishName": "Bubbler",
+      "category": "defense",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "在自己身上展开随人移动的球形护罩，靠近队友可把保护传给他们。",
+      "sourceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 1",
+        "Splatoon1",
+        "斯普拉遁 1",
+        "斯普拉遁1",
+        "喷射战士 1",
+        "喷射战士1",
+        "喷射战士一代",
+        "漆弹大作战 1",
+        "泡泡盾",
+        "无敌罩",
+        "防护泡泡",
+        "バリア"
+      ],
+      "catalogOrder": 146,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "Wii U 初代于 2015 年 5 月 28 日在日本发售，官方联网对战于 2024 年 4 月 9 日（日本时间）结束。初代中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Bubbler",
+        "role": "短时团队防护",
+        "operation": "在需要承受攻击时发动，再靠近需要保护的队友。",
+        "effect": "护罩在有限时间内挡住对手的攻击。接触到的队友也会各自获得一个护罩。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "共享需要队友靠近，保护随持续时间结束。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "初代 Wii U 电子说明书 · 第 15 节「次要武器与特殊武器」",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf"
+        },
+        {
+          "label": "任天堂初代游戏页 · 发售及联网服务日期",
+          "url": "https://www.nintendo.co.jp/wiiu/agmj/index.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-1-bubbler.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · Wii U 初代武器页",
+        "kind": "art",
+        "caption": "任天堂初代武器页展示的防护罩外观。",
+        "alt": "喷射战士（初代）的防护罩官方配图",
+        "sourcePageUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/images/item_img_special04.png",
+        "width": 320,
+        "height": 317,
+        "sha256": "39be94b3f7eb11d66fb2ecdb1a0d36d5a9290b0d0d23e943ef0d8459fb9b0993",
+        "originalSha256": "dfa481f8b4102b6cd09e66a04d585beb820edfe0b054e7e86faf12c96647a941",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-1-bubbler.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-1-bubbler-poster.jpg",
+          "caption": "从高处观察球形护罩展开，几名靠在一起的玩家各自带着护罩沿通道推进。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=7kKP-0XZ7zg",
+          "sourceTitle": "【Splatoon】ブキ「バリア」",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2015-05-19",
+          "sourceDurationSeconds": 16.399717,
+          "sourceStartSeconds": 8.375,
+          "sourceEndSeconds": 15.375,
+          "versionLabel": "Wii U 版 · 初代官方武器演示（原片发布于 2015-05-19）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 7.0,
+          "byteSize": 173998,
+          "sha256": "f3a614f40a834a156052b682e4125d2edc2c68fe7e067fefa9144a1d23d005f9",
+          "posterSha256": "47921f8a1c0f43a7d90e4f07df4c7a17fa21aadab29ce22095319a6f24df46ba",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.125,
+          "capturedAt": "2026-11-24T08:14:29+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-1-kraken",
+      "game": "喷射战士（初代）",
+      "name": "大王乌贼",
+      "englishName": "Kraken",
+      "category": "transformation",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "暂时变成大王乌贼，穿过敌方墨地并染出自己的移动路线，跳起可作旋转攻击。",
+      "sourceUrl": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 1",
+        "Splatoon1",
+        "斯普拉遁 1",
+        "斯普拉遁1",
+        "喷射战士 1",
+        "喷射战士1",
+        "喷射战士一代",
+        "漆弹大作战 1",
+        "大王鱿鱼",
+        "无敌大王乌贼",
+        "ダイオウイカ"
+      ],
+      "catalogOrder": 147,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "Wii U 初代于 2015 年 5 月 28 日在日本发售，官方联网对战于 2024 年 4 月 9 日（日本时间）结束。初代中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Kraken",
+        "role": "变身突进",
+        "operation": "发动后控制巨型乌贼移动，接近对手时跳起旋转。",
+        "effect": "巨型乌贼一路铺下己方墨汁，即使前方地面被对手染色也能继续游动。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "旋转攻击需要靠近目标。变身结束后，玩家恢复原来的武器组合。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "初代 Wii U 电子说明书 · 第 15 节「次要武器与特殊武器」",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/splatoon_3/ElectronicManual_WiiU_Splatoon_EN.pdf"
+        },
+        {
+          "label": "任天堂初代游戏页 · 发售及联网服务日期",
+          "url": "https://www.nintendo.co.jp/wiiu/agmj/index.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-1-kraken.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · Wii U 初代武器页",
+        "kind": "art",
+        "caption": "任天堂初代武器页展示的大王乌贼外观。",
+        "alt": "喷射战士（初代）的大王乌贼官方配图",
+        "sourcePageUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.co.jp/wiiu/agmj/customize/images/item_img_special06.png",
+        "width": 320,
+        "height": 317,
+        "sha256": "d52be6042acbaf49b348ad658e8139d8f6bd432f1640658269d6ecdf033700ff",
+        "originalSha256": "017911a00b665413d1fce9be27adf0ac8dfcd992e21a8c83847d1dd30f15b64d",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-1-kraken.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-1-kraken-poster.jpg",
+          "caption": "玩家从粉色墨地边缘变成绿色大乌贼，穿过敌墨，在台阶附近跃起旋转。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=LixP-LwhjHY",
+          "sourceTitle": "【Splatoon】ブキ「ダイオウイカ」",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2015-05-19",
+          "sourceDurationSeconds": 9.9099,
+          "sourceStartSeconds": 1.5,
+          "sourceEndSeconds": 8.875,
+          "versionLabel": "Wii U 版 · 初代官方武器演示（原片发布于 2015-05-19）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 7.375,
+          "byteSize": 178499,
+          "sha256": "f8244c704571b17448296fdb7e126a7deef1cdc564a47dec071475855259b9f8",
+          "posterSha256": "45bf7f1b5c87db7c473662c7693e292a05ed5c3245aa323838a4555c04d7a2c9",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 5.875,
+          "capturedAt": "2026-11-24T08:14:30+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-2-autobomb",
+      "game": "喷射战士 2",
+      "name": "机器人炸弹",
+      "englishName": "Autobomb",
+      "category": "recon",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "把炸弹扔到怀疑有人的位置，它会搜寻落点附近的对手，迈步追上去后爆炸。",
+      "sourceUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 2",
+        "Splatoon2",
+        "斯普拉遁 2",
+        "斯普拉遁2",
+        "喷射战士 2",
+        "喷射战士2",
+        "喷射战士二代",
+        "漆弹大作战 2",
+        "小鸡",
+        "自走炸弹",
+        "ロボットボム"
+      ],
+      "catalogOrder": 148,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 版《Splatoon 2》的对战用法。游戏于 2017 年 7 月 21 日在日本发售，中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Autobomb",
+        "role": "搜索掩体与逼位",
+        "operation": "把机器人炸弹抛向掩体旁或通道出口。",
+        "effect": "炸弹落地后检查周围，找到对手便自行走过去，在目标附近引爆。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "搜索从投掷落点开始。炸弹步行接近目标，给对手留下离开爆点的时间。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《Splatoon 2》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html"
+        },
+        {
+          "label": "任天堂《Splatoon 2》游戏页 · 发售日期",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/index.html"
+        },
+        {
+          "label": "任天堂 · 2017 年 7 月 6 日《Splatoon 2》直面会",
+          "url": "https://www.nintendo.com/us/nintendo-direct/07-06-2017/"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-2-autobomb.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · 二代武器与装备",
+        "kind": "art",
+        "caption": "二代装备卡上的机器人炸弹模型。",
+        "alt": "喷射战士 2的机器人炸弹官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/jp/switch/aab6a/assets/images/customize_sec02_sub-weapon02.png",
+        "width": 556,
+        "height": 514,
+        "sha256": "4afeab9da635b5a7662cac274f3665de8233a206b5f2ee7d7ae0f9203ff5128c",
+        "originalSha256": "63076f40efdca50e46005f840dfbca1ba340403118fd6fb8ad31c6506a45065a",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-2-autobomb.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-2-autobomb-poster.jpg",
+          "caption": "追踪贴墙的紫方玩家，留意白色机器人移动、停下以及随后涌出的墨汁。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "Nintendo of America",
+          "sourceUrl": "https://www.youtube.com/watch?v=GnIAN06eSAE",
+          "sourceTitle": "Splatoon 2 Direct - Everything You Need to Know!",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCGIY_O-8vW4rfX98KlMkvRg",
+          "sourcePublishedAt": "2017-07-06",
+          "sourceDurationSeconds": 1601.466533,
+          "sourceStartSeconds": 432.875,
+          "sourceEndSeconds": 440.375,
+          "versionLabel": "Nintendo Switch 版 · 二代直面会（原片发布于 2017-07-06）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 7.5,
+          "byteSize": 195225,
+          "sha256": "233171b8f864669ef4064f306d1e1c28d5841571ec1d7d3ef7792be4969f2fdc",
+          "posterSha256": "a523303b21866fc20e5a20270747684174afbd7f994d924ee3809f5641970760",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 3.0,
+          "capturedAt": "2026-11-24T08:14:35+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-2-curling-bomb",
+      "game": "喷射战士 2",
+      "name": "冰壶炸弹",
+      "englishName": "Curling Bomb",
+      "category": "ink-control",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "冰壶沿地面滑行并一路涂墨，碰墙会反弹。投出前握得越久，放手后越快爆炸。",
+      "sourceUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 2",
+        "Splatoon2",
+        "斯普拉遁 2",
+        "斯普拉遁2",
+        "喷射战士 2",
+        "喷射战士2",
+        "喷射战士二代",
+        "漆弹大作战 2",
+        "冰壶雷",
+        "カーリングボム"
+      ],
+      "catalogOrder": 149,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 版《Splatoon 2》的对战用法。游戏于 2017 年 7 月 21 日在日本发售，中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Curling Bomb",
+        "role": "铺路与弹墙",
+        "operation": "按住投掷键可以缩短放手后剩余的引爆时间，松开后冰壶沿地面滑出。",
+        "effect": "冰壶滑过的地方留下一道墨迹，碰墙会改变方向，计时结束时爆炸。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "出手时剩余的时间决定冰壶还能滑多远。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《Splatoon 2》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html"
+        },
+        {
+          "label": "任天堂《Splatoon 2》游戏页 · 发售日期",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/index.html"
+        },
+        {
+          "label": "任天堂研究所的冰壶炸弹演示说明",
+          "url": "https://www.nintendo.com/en-gb/News/2017/April/Update-from-the-Squid-Research-Lab-check-out-footage-of-Special-weapons-in-action--1212545.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-2-curling-bomb.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · 二代武器与装备",
+        "kind": "art",
+        "caption": "二代装备卡上的冰壶炸弹模型。",
+        "alt": "喷射战士 2的冰壶炸弹官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/jp/switch/aab6a/assets/images/customize_sec02_sub-weapon06.png",
+        "width": 556,
+        "height": 514,
+        "sha256": "7977d0b6774252841bd8dc41b888b592e74ccaf5c040d8d46d712eb52b12ea1b",
+        "originalSha256": "d25616451e828103e36440b7560514e57227e1f77de8bae20b84cd4c465b8a12",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-2-curling-bomb.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-2-curling-bomb-poster.jpg",
+          "caption": "镜头先给出手中的冰壶，再切到出手后的粉色墨路，玩家顺着墨路跟进，前方随后爆炸。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=TFRa0aj100o",
+          "sourceTitle": "『スプラトゥーン2 先行試射会』カーリングボム紹介動画",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2017-03-23",
+          "sourceDurationSeconds": 39.58955,
+          "sourceStartSeconds": 14.75,
+          "sourceEndSeconds": 22.25,
+          "versionLabel": "Nintendo Switch 版 · 二代先行试射会演示（原片发布于 2017-03-23）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 7.5,
+          "byteSize": 215779,
+          "sha256": "36ac12fd5d60af2710b37124b8ed91452df556de5a3626bb684a4e42b92a8bfe",
+          "posterSha256": "20648b9dcf69f47e4fe48799595bcf0967c4f729783f9822abb9ee4061b91871",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.625,
+          "capturedAt": "2026-11-24T08:14:36+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-2-toxic-mist",
+      "game": "喷射战士 2",
+      "name": "毒雾",
+      "englishName": "Toxic Mist",
+      "category": "disruption",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "投掷容器，在落点放出一团雾。对手留在雾中时移动变慢，墨水槽也会逐渐减少。",
+      "sourceUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 2",
+        "Splatoon2",
+        "斯普拉遁 2",
+        "斯普拉遁2",
+        "喷射战士 2",
+        "喷射战士2",
+        "喷射战士二代",
+        "漆弹大作战 2",
+        "毒瓶",
+        "毒气",
+        "ポイズンミスト"
+      ],
+      "catalogOrder": 150,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 版《Splatoon 2》的对战用法。游戏于 2017 年 7 月 21 日在日本发售，中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Toxic Mist",
+        "role": "限制移动与消耗墨汁",
+        "operation": "把毒雾投到对手的行进路线或正在停留的位置。",
+        "effect": "烟雾在落点停留一段时间。进入雾区的敌方玩家无论站立还是潜游，移动都会变慢。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "减速和墨汁流失作用于雾内的对手，离开雾区即可脱离这一影响。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《Splatoon 2》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html"
+        },
+        {
+          "label": "任天堂《Splatoon 2》游戏页 · 发售日期",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/index.html"
+        },
+        {
+          "label": "任天堂 · 2017 年 7 月 6 日《Splatoon 2》直面会",
+          "url": "https://www.nintendo.com/us/nintendo-direct/07-06-2017/"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-2-toxic-mist.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · 二代武器与装备",
+        "kind": "art",
+        "caption": "二代装备卡上的毒雾模型。",
+        "alt": "喷射战士 2的毒雾官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/jp/switch/aab6a/assets/images/customize_sec02_sub-weapon01.png",
+        "width": 556,
+        "height": 514,
+        "sha256": "a9b021216579728ec2b11b91a55a20fd61138c88daa715e2b51cdf3894d53df3",
+        "originalSha256": "0e2ccaa8271d8810105a9b9fe3aba335f39d1bde5b3924535c14c3b6964db8c8",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-2-toxic-mist.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-2-toxic-mist-poster.jpg",
+          "caption": "容器越过窄桥，在对手脚下形成盘旋的紫雾，随后用另一个角度重放这次投掷。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "Nintendo of America",
+          "sourceUrl": "https://www.youtube.com/watch?v=GnIAN06eSAE",
+          "sourceTitle": "Splatoon 2 Direct - Everything You Need to Know!",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCGIY_O-8vW4rfX98KlMkvRg",
+          "sourcePublishedAt": "2017-07-06",
+          "sourceDurationSeconds": 1601.466533,
+          "sourceStartSeconds": 440.75,
+          "sourceEndSeconds": 450.625,
+          "versionLabel": "Nintendo Switch 版 · 二代直面会（原片发布于 2017-07-06）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 9.875,
+          "byteSize": 246345,
+          "sha256": "31591a581745f252fa7f40f12172c3f2d9907db2434ab73acb45f5edf473a2a6",
+          "posterSha256": "fdbffcd46855f08ca45e4f277faedfbe22918517bfc638c2c7a0fba622ec5bf2",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 2.375,
+          "capturedAt": "2026-11-24T08:14:39+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-2-inkjet",
+      "game": "喷射战士 2",
+      "name": "喷射背包",
+      "englishName": "Inkjet",
+      "category": "flight-rift",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "从背包喷出两股墨流升空，在空中用附带的发射器打击远处，结束时返回起飞点。",
+      "sourceUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 2",
+        "Splatoon2",
+        "斯普拉遁 2",
+        "斯普拉遁2",
+        "喷射战士 2",
+        "喷射战士2",
+        "喷射战士二代",
+        "漆弹大作战 2",
+        "飞机",
+        "喷气背包",
+        "ジェットパック"
+      ],
+      "catalogOrder": 151,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 版《Splatoon 2》的对战用法。游戏于 2017 年 7 月 21 日在日本发售，中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Inkjet",
+        "role": "空中移动与涂墨",
+        "operation": "发动后在空中移动，用背包配套的发射器瞄准并射出墨弹。",
+        "effect": "升空后可以从高处越过部分遮挡，墨弹落点会溅开墨汁。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "悬空时对手仍然可以攻击玩家，飞行结束后玩家返回起飞位置。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《Splatoon 2》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html"
+        },
+        {
+          "label": "任天堂《Splatoon 2》游戏页 · 发售日期",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/index.html"
+        },
+        {
+          "label": "任天堂研究所的喷射背包演示说明",
+          "url": "https://www.nintendo.com/en-gb/News/2017/April/Update-from-the-Squid-Research-Lab-check-out-footage-of-Special-weapons-in-action--1212545.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-2-inkjet.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · 二代武器与装备",
+        "kind": "art",
+        "caption": "二代装备卡上的喷射背包模型。",
+        "alt": "喷射战士 2的喷射背包官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/jp/switch/aab6a/assets/images/customize_sec02_sp-weapon01.png",
+        "width": 556,
+        "height": 514,
+        "sha256": "7f119add6049660b184bbff10d507301709bfb02013dccaadb72925fbb7a56dc",
+        "originalSha256": "272b1e9106e516daffc75fcb52ad071ba046b95417ac561a7287e9ced95aa468",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-2-inkjet.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-2-inkjet-poster.jpg",
+          "caption": "角色从街角起飞，脚下喷出两道粉色墨流，空中射出墨弹后，镜头回到起飞位置。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂日本",
+          "sourceUrl": "https://www.youtube.com/watch?v=S8_AyydpkiE",
+          "sourceTitle": "『スプラトゥーン2 先行試射会』ジェットパック紹介動画",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTGrY8-f-oywn7QRTKyKllg",
+          "sourcePublishedAt": "2017-03-23",
+          "sourceDurationSeconds": 28.244883,
+          "sourceStartSeconds": 4.75,
+          "sourceEndSeconds": 16.25,
+          "versionLabel": "Nintendo Switch 版 · 二代先行试射会演示（原片发布于 2017-03-23）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 11.5,
+          "byteSize": 310764,
+          "sha256": "1c0456f3cac920933e27de4fde16c49d9eb41879d50540add2c4c37ea84a6df7",
+          "posterSha256": "c4819b3d2a6b2c2c5fb020aa2956b97bc4f2c199f56ea5cb486666cf785d50d5",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.0,
+          "capturedAt": "2026-11-24T08:14:42+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-2-ink-storm",
+      "game": "喷射战士 2",
+      "name": "墨雨云",
+      "englishName": "Ink Storm",
+      "category": "ink-control",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "投出装置，让落点上空出现一团移动的雨云。墨雨沿云的行进路线陆续染色。",
+      "sourceUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 2",
+        "Splatoon2",
+        "斯普拉遁 2",
+        "斯普拉遁2",
+        "喷射战士 2",
+        "喷射战士2",
+        "喷射战士二代",
+        "漆弹大作战 2",
+        "墨水雨",
+        "雨云",
+        "アメフラシ"
+      ],
+      "catalogOrder": 152,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 版《Splatoon 2》的对战用法。游戏于 2017 年 7 月 21 日在日本发售，中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Ink Storm",
+        "role": "移动的涂地区域",
+        "operation": "发动后朝想要覆盖的方向投出装置。",
+        "effect": "雨云在落点上方形成并继续向前移动，零散的墨雨落在云下。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "投出后雨云沿既定方向移动。覆盖范围会随云一起移走。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《Splatoon 2》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html"
+        },
+        {
+          "label": "任天堂《Splatoon 2》游戏页 · 发售日期",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/index.html"
+        },
+        {
+          "label": "任天堂 · 2017 年 7 月 6 日《Splatoon 2》直面会",
+          "url": "https://www.nintendo.com/us/nintendo-direct/07-06-2017/"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-2-ink-storm.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · 二代武器与装备",
+        "kind": "art",
+        "caption": "二代装备卡上的墨雨云模型。",
+        "alt": "喷射战士 2的墨雨云官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/jp/switch/aab6a/assets/images/customize_sec02_sp-weapon05.png",
+        "width": 556,
+        "height": 514,
+        "sha256": "8163648cc7696b6b34fef4b6ac4caf74458a02429b2d57d91ba222ed7ab787ab",
+        "originalSha256": "816faa8a5b2ba274b28234bf23c60911f742970279a288fcc456d949b909ebbf",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-2-ink-storm.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-2-ink-storm-poster.jpg",
+          "caption": "紫方玩家抛出装置，随后从侧面和远处观察雨云移动，以及落到下层通道的墨雨。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "Nintendo of America",
+          "sourceUrl": "https://www.youtube.com/watch?v=GnIAN06eSAE",
+          "sourceTitle": "Splatoon 2 Direct - Everything You Need to Know!",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCGIY_O-8vW4rfX98KlMkvRg",
+          "sourcePublishedAt": "2017-07-06",
+          "sourceDurationSeconds": 1601.466533,
+          "sourceStartSeconds": 517.875,
+          "sourceEndSeconds": 525.5,
+          "versionLabel": "Nintendo Switch 版 · 二代直面会（原片发布于 2017-07-06）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 7.625,
+          "byteSize": 208329,
+          "sha256": "eb37e6255c14f60e523f1dd7dc2ef11033ddee312422cc1c181b2b32d6028898",
+          "posterSha256": "54ede405927056bd76875f14864df455484e2158395d304b7698a578d4c71f0d",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 3.625,
+          "capturedAt": "2026-11-24T08:14:40+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-2-baller",
+      "game": "喷射战士 2",
+      "name": "乌贼球",
+      "englishName": "Baller",
+      "category": "transformation",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "进入透明球壳后可以滚动、爬墙，到达目标附近再让球体爆开涂墨。",
+      "sourceUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 2",
+        "Splatoon2",
+        "斯普拉遁 2",
+        "斯普拉遁2",
+        "喷射战士 2",
+        "喷射战士2",
+        "喷射战士二代",
+        "漆弹大作战 2",
+        "仓鼠球",
+        "鱿鱼球",
+        "墨鱼球",
+        "イカスフィア"
+      ],
+      "catalogOrder": 153,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 版《Splatoon 2》的对战用法。游戏于 2017 年 7 月 21 日在日本发售，中文名含说明性译法。",
+      "tacticalProfile": {
+        "englishName": "Baller",
+        "role": "带防护的滚动突进",
+        "operation": "发动后操纵球体滚向目标，借助墙面爬上高处。",
+        "effect": "球壳在滚动期间为玩家抵挡攻击，爆开时向周围泼墨。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "球壳能承受的攻击有限，滚动期间主武器无法使用。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《Splatoon 2》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html"
+        },
+        {
+          "label": "任天堂《Splatoon 2》游戏页 · 发售日期",
+          "url": "https://www.nintendo.com/jp/switch/aab6a/index.html"
+        },
+        {
+          "label": "任天堂 · 2017 年 7 月 6 日《Splatoon 2》直面会",
+          "url": "https://www.nintendo.com/us/nintendo-direct/07-06-2017/"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-2-baller.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂日本 · 二代武器与装备",
+        "kind": "art",
+        "caption": "二代装备卡上的乌贼球模型。",
+        "alt": "喷射战士 2的乌贼球官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/jp/switch/aab6a/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/jp/switch/aab6a/assets/images/customize_sec02_sp-weapon08.png",
+        "width": 556,
+        "height": 514,
+        "sha256": "19b5552352abb75413bbac8e7b6a2ee25d995c026922907d32ac3f5c0ade2593",
+        "originalSha256": "ef5da7e6b47de52b78e3cc1ac67c4d460360ef3b2ec979ef7058710b7e36ba21",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-2-baller.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-2-baller-poster.jpg",
+          "caption": "黄方玩家进入透明球体，沿墙翻上平台，靠近紫方玩家后引爆球壳。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "Nintendo of America",
+          "sourceUrl": "https://www.youtube.com/watch?v=GnIAN06eSAE",
+          "sourceTitle": "Splatoon 2 Direct - Everything You Need to Know!",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCGIY_O-8vW4rfX98KlMkvRg",
+          "sourcePublishedAt": "2017-07-06",
+          "sourceDurationSeconds": 1601.466533,
+          "sourceStartSeconds": 543.875,
+          "sourceEndSeconds": 552.625,
+          "versionLabel": "Nintendo Switch 版 · 二代直面会（原片发布于 2017-07-06）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 8.75,
+          "byteSize": 214027,
+          "sha256": "c87c5d2832116f87dbb9f5c1850c5ee7946334d51fbbef896e0da4118fe58cc1",
+          "posterSha256": "0027c4bc8ee88748000584a682663773e4c0642de2b15a742efff7efb7b01818",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.375,
+          "capturedAt": "2026-11-24T08:14:46+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-3-angle-shooter",
+      "game": "喷射战士 3",
+      "name": "标线器",
+      "englishName": "Angle Shooter",
+      "category": "recon",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "朝准星方向射出一道能沿墙反射的墨线，碰到残留线条的对手会被标记。",
+      "sourceUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 3",
+        "Splatoon3",
+        "斯普拉遁 3",
+        "斯普拉遁3",
+        "喷射战士 3",
+        "喷射战士3",
+        "喷射战士三代",
+        "漆弹大作战 3",
+        "划线器",
+        "标记笔",
+        "ラインマーカー"
+      ],
+      "catalogOrder": 154,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 游戏《斯普拉遁 3》的对战用法。本作于 2022 年 9 月 9 日发售。",
+      "tacticalProfile": {
+        "englishName": "Angle Shooter",
+        "role": "直线侦察与标记",
+        "operation": "对准通道释放标线器，也可以利用转角墙面改变它的路径。",
+        "effect": "标线器直击对手可以造成伤害，经过的路线会短暂留在空中，让碰线的对手暴露位置。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "线条只保留片刻，覆盖的位置取决于出手方向和地形的反射角度。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《斯普拉遁 3》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html"
+        },
+        {
+          "label": "任天堂香港 · 2022 年 9 月 9 日发售公告",
+          "url": "https://www.nintendo.com/hk/topics/article/a_220909_02.html"
+        },
+        {
+          "label": "任天堂鱿鱼研究所 · 官方实机记录",
+          "url": "https://x.com/SplatoonJP/status/1526126997671673856"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-3-angle-shooter.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂香港 · 三代武器与装备",
+        "kind": "art",
+        "caption": "三代中文武器图卡中的标线器和对战画面。",
+        "alt": "喷射战士 3的标线器官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/sub_weapon_1.png",
+        "width": 644,
+        "height": 705,
+        "sha256": "2bdcc732ff96a99cfca28be849d3da4f8eccf8fbd4f82b0fad0f1028e772a58f",
+        "originalSha256": "5da976c3708a3ff2468ca002949806e18164ff34e9f82723902d36f903b7e5e9",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-3-angle-shooter.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-3-angle-shooter-poster.jpg",
+          "caption": "从两次交手看黄色标线碰墙折返，留意转角处的折线和对手身上的标记。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂 · @SplatoonJP",
+          "sourceUrl": "https://x.com/SplatoonJP/status/1526126997671673856",
+          "sourceTitle": "ラインマーカーを使っている様子を記録した動画を入手したぞ。",
+          "sourceChannelUrl": "https://x.com/SplatoonJP",
+          "sourcePublishedAt": "2022-05-16",
+          "sourceDurationSeconds": 11.3,
+          "sourceStartSeconds": 0.125,
+          "sourceEndSeconds": 11,
+          "versionLabel": "三代发售前的鱿鱼研究所演示（原片发布于 2022-05-16）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 10.875,
+          "byteSize": 302675,
+          "sha256": "b912cbf7c75b4d9d3e84e0b5b4fb5f913bf45880a84c3f53650cafc670cca888",
+          "posterSha256": "bdf27d49465de32ff7634514c5a5dbdfab2aef6aaae7d59b047a544059eee1af",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.375,
+          "capturedAt": "2026-11-24T08:14:46+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-3-torpedo",
+      "game": "喷射战士 3",
+      "name": "鱼雷",
+      "englishName": "Torpedo",
+      "category": "recon",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "将鱼雷抛到对手附近，它会在空中变形并飞向目标，在落点向四周溅墨。",
+      "sourceUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 3",
+        "Splatoon3",
+        "斯普拉遁 3",
+        "斯普拉遁3",
+        "喷射战士 3",
+        "喷射战士3",
+        "喷射战士三代",
+        "漆弹大作战 3",
+        "追踪鱼雷",
+        "トーピード"
+      ],
+      "catalogOrder": 155,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 游戏《斯普拉遁 3》的对战用法。本作于 2022 年 9 月 9 日发售。",
+      "tacticalProfile": {
+        "englishName": "Torpedo",
+        "role": "搜索目标与散布墨汁",
+        "operation": "向疑似有对手的位置抛出鱼雷，让它在空中寻找目标。",
+        "effect": "找到目标后，鱼雷改变形态并飞过去。着弹点附近也会被炸开的墨滴覆盖。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "让鱼雷直接碰地也可以在短暂延迟后引爆。出手高度会影响它有没有机会在空中索敌。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《斯普拉遁 3》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html"
+        },
+        {
+          "label": "任天堂香港 · 2022 年 9 月 9 日发售公告",
+          "url": "https://www.nintendo.com/hk/topics/article/a_220909_02.html"
+        },
+        {
+          "label": "任天堂武器指南中的鱼雷落地用法",
+          "url": "https://www.nintendo.com/jp/topics/article/2e33bbea-9aec-4df5-a5bc-3d062051bce4"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-3-torpedo.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂香港 · 三代武器与装备",
+        "kind": "art",
+        "caption": "三代中文武器图卡中的鱼雷和对战画面。",
+        "alt": "喷射战士 3的鱼雷官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/sub_weapon_2.png",
+        "width": 644,
+        "height": 705,
+        "sha256": "946c9e1952a65f2e0648fad0e0b6e91b83c0a19af453f7c18bf35a7226d06ee3",
+        "originalSha256": "0d1a72b4df587416351cefcb22193d8c1655c471b4b2900fcd94c817b317ff2a",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-3-torpedo.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-3-torpedo-poster.jpg",
+          "caption": "训练场从两个角度向坡上假人抛出鱼雷，可以看到它升起变形，飞向假人并在落点散开。",
+          "footageKind": "gameplay",
+          "sourceType": "community",
+          "sourceName": "Fusion Splatoon",
+          "sourceUrl": "https://www.youtube.com/watch?v=HnaaP0o_-SY",
+          "sourceTitle": "How to Use EVERY Sub Weapon in Splatoon 3",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTPQkGpZ94HgQ13hhlsdUVA",
+          "sourcePublishedAt": "2022-12-27",
+          "sourceDurationSeconds": 2440.666667,
+          "sourceStartSeconds": 2093,
+          "sourceEndSeconds": 2099.375,
+          "versionLabel": "三代发售后的社区教学（原片发布于 2022-12-27）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 6.375,
+          "byteSize": 174736,
+          "sha256": "e78416f29d1d6926aaf457d58ef3087d57a0ac17ff585bbd6b24b3298f230c63",
+          "posterSha256": "22f016b46b0323c91a822fe0f98a0cf3f1a26131f3b800e0877c301f4831946c",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 4.375,
+          "capturedAt": "2026-11-24T08:14:46+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-3-sprinkler",
+      "game": "喷射战士 3",
+      "name": "洒墨器",
+      "englishName": "Sprinkler",
+      "category": "ink-control",
+      "objectType": "次要武器（副武器）",
+      "objectGroup": "sub_weapon",
+      "mechanic": "把洒墨器贴在地面或墙壁上，它会持续向周围喷墨，刚放下时喷得最密。",
+      "sourceUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 3",
+        "Splatoon3",
+        "斯普拉遁 3",
+        "斯普拉遁3",
+        "喷射战士 3",
+        "喷射战士3",
+        "喷射战士三代",
+        "漆弹大作战 3",
+        "洒水器",
+        "花洒",
+        "喷淋器",
+        "スプリンクラー"
+      ],
+      "catalogOrder": 156,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 游戏《斯普拉遁 3》的对战用法。本作于 2022 年 9 月 9 日发售。",
+      "tacticalProfile": {
+        "englishName": "Sprinkler",
+        "role": "自动涂地",
+        "operation": "把洒墨器投向能附着的表面，装置固定后会自行转动喷墨。",
+        "effect": "墨汁从安装处向周围洒落，高处放置时也能涂到下方的地面。",
+        "acquisition": "选择带有这项次要武器的固定武器组合。使用时消耗墨水槽中的墨汁。",
+        "limits": "安装后的喷墨量会逐渐减少，选择落点会影响能涂到哪些地面。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《斯普拉遁 3》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html"
+        },
+        {
+          "label": "任天堂香港 · 2022 年 9 月 9 日发售公告",
+          "url": "https://www.nintendo.com/hk/topics/article/a_220909_02.html"
+        },
+        {
+          "label": "任天堂武器指南中的洒墨器用法",
+          "url": "https://www.nintendo.com/jp/topics/article/2e33bbea-9aec-4df5-a5bc-3d062051bce4"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-3-sprinkler.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂香港 · 三代武器与装备",
+        "kind": "art",
+        "caption": "三代中文武器图卡中的洒墨器和对战画面。",
+        "alt": "喷射战士 3的洒墨器官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/sub_weapon_6.png",
+        "width": 644,
+        "height": 705,
+        "sha256": "c21c84c29c97a037ef17195fe425ddbe57d6a9ecab45e71ec322b67b3ce9f3ed",
+        "originalSha256": "f232471302bb57ba1d5eea96481e3dc4d55783165c973eed3bd1ecce72b7d3e8",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-3-sprinkler.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-3-sprinkler-poster.jpg",
+          "caption": "向上看固定在场馆顶部的洒墨器，再观察旋转喷头落下的蓝墨和地面的墨迹。",
+          "footageKind": "gameplay",
+          "sourceType": "community",
+          "sourceName": "Fusion Splatoon",
+          "sourceUrl": "https://www.youtube.com/watch?v=HnaaP0o_-SY",
+          "sourceTitle": "How to Use EVERY Sub Weapon in Splatoon 3",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCTPQkGpZ94HgQ13hhlsdUVA",
+          "sourcePublishedAt": "2022-12-27",
+          "sourceDurationSeconds": 2440.666667,
+          "sourceStartSeconds": 1474.75,
+          "sourceEndSeconds": 1485.5,
+          "versionLabel": "三代发售后的社区教学（原片发布于 2022-12-27）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 10.75,
+          "byteSize": 246243,
+          "sha256": "6d70224d1a0659fc88fd8c7bac6c845f6dc2770c721aab21dfef927b1c880936",
+          "posterSha256": "27a2107e35d9fa28666eb6b7d611b6ca11eb75c470a10391264ad55676557a4c",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 7.5,
+          "capturedAt": "2026-11-24T08:14:55+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-3-zipcaster",
+      "game": "喷射战士 3",
+      "name": "触手喷射",
+      "englishName": "Zipcaster",
+      "category": "grapple-dash",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "变身后可以把长触手黏在远处墙面，把自己拉过去。墨汁耗尽时会跳回发动地点。",
+      "sourceUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 3",
+        "Splatoon3",
+        "斯普拉遁 3",
+        "斯普拉遁3",
+        "喷射战士 3",
+        "喷射战士3",
+        "喷射战士三代",
+        "漆弹大作战 3",
+        "触手侠",
+        "伸缩触手",
+        "ショクワンダー"
+      ],
+      "catalogOrder": 157,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 游戏《斯普拉遁 3》的对战用法。本作于 2022 年 9 月 9 日发售。",
+      "tacticalProfile": {
+        "englishName": "Zipcaster",
+        "role": "牵引移动",
+        "operation": "发动后瞄准远处的墙面伸出触手，附着成功便会被拉到墙边。",
+        "effect": "玩家能借墙面快速跨过空隙或登上高处，也能在变身期间使用主武器。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "移动受可附着表面和剩余墨汁限制。变身结束后会回到最初发动的位置。 三代 12.0.0 版本调整：抓附移动时的护甲耐久由 30 提高至 60。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《斯普拉遁 3》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html"
+        },
+        {
+          "label": "任天堂香港 · 2022 年 9 月 9 日发售公告",
+          "url": "https://www.nintendo.com/hk/topics/article/a_220909_02.html"
+        },
+        {
+          "label": "任天堂研究所关于触手移动和回跳的说明",
+          "url": "https://www.nintendo.com/en-ca/whatsnew/new-splatoon-3-details-from-the-squid-research-lab/"
+        },
+        {
+          "label": "任天堂 · 12.0.0 对战平衡调整（2026-11-18，日本）",
+          "url": "https://support.nintendo.com/jp/switch/software_support/av5ja/1200.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-3-zipcaster.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂香港 · 三代武器与装备",
+        "kind": "art",
+        "caption": "三代中文武器图卡中的触手喷射和对战画面。",
+        "alt": "喷射战士 3的触手喷射官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/sp_weapon_3.png",
+        "width": 644,
+        "height": 705,
+        "sha256": "f4ddf70273ada3f85f8b1284670bd5afc10f2316590bc4b1443418d8796a721e",
+        "originalSha256": "0f213ebd881203901450efa12b6e50b9468a86a2e1d506b99c07a178c8cdfc18",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-3-zipcaster.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-3-zipcaster-poster.jpg",
+          "caption": "紫色角色伸出触手黏住高处墙面，身体随之拉过去，再从高处切入对手所在的平台。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂香港",
+          "sourceUrl": "https://www.youtube.com/watch?v=guQ9eokjWHo",
+          "sourceTitle": "《斯普拉遁 3》介紹影片（香港）",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCLl3d2fFXyh6V4A2hia25Kg",
+          "sourcePublishedAt": "2022-09-08",
+          "sourceDurationSeconds": 434.300533,
+          "sourceStartSeconds": 150.375,
+          "sourceEndSeconds": 155.75,
+          "versionLabel": "三代香港版介绍影片（原片发布于 2022-09-08）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 5.375,
+          "byteSize": 131952,
+          "sha256": "8345398313e0d894ffbc2b8fdfd3675cc665bc56719866e8f13fbe7b9907db06",
+          "posterSha256": "8e8cc0f092c0feff2d180ea8e3846241bf2b16d6de9285292fbfc964eb0c22e6",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 1.75,
+          "capturedAt": "2026-11-24T08:14:51+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-3-tacticooler",
+      "game": "喷射战士 3",
+      "name": "能量站",
+      "englishName": "Tacticooler",
+      "category": "support",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "放下一台装有四瓶饮料的能量站。自己和队友靠近取用后，会在一段时间内获得能力提升。",
+      "sourceUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 3",
+        "Splatoon3",
+        "斯普拉遁 3",
+        "斯普拉遁3",
+        "喷射战士 3",
+        "喷射战士3",
+        "喷射战士三代",
+        "漆弹大作战 3",
+        "冰箱",
+        "饮料机",
+        "能量饮料",
+        "エナジースタンド"
+      ],
+      "catalogOrder": 158,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 游戏《斯普拉遁 3》的对战用法。本作于 2022 年 9 月 9 日发售。",
+      "tacticalProfile": {
+        "englishName": "Tacticooler",
+        "role": "队伍补给",
+        "operation": "把能量站部署在队友能够靠近的位置，自己也可以到站旁取一瓶。",
+        "effect": "饮用后会暂时提升移动能力等属性。队友要到装置附近取饮料才能获得效果。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "一台共四瓶，每位队员可取一瓶，增益有持续时间。 三代 12.0.0 版本调整：「特殊武器性能提升」带来的饮料额外持续时间减半。装备一个主能力时，延长时间由约 3 秒变为约 1.5 秒；堆到最大时由约 8 秒变为约 4 秒。",
+        "parameters": [
+          {
+            "label": "每台饮料",
+            "value": "4 瓶"
+          }
+        ]
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《斯普拉遁 3》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html"
+        },
+        {
+          "label": "任天堂香港 · 2022 年 9 月 9 日发售公告",
+          "url": "https://www.nintendo.com/hk/topics/article/a_220909_02.html"
+        },
+        {
+          "label": "任天堂武器指南中的能量站用法",
+          "url": "https://www.nintendo.com/jp/topics/article/2e33bbea-9aec-4df5-a5bc-3d062051bce4"
+        },
+        {
+          "label": "任天堂 · 12.0.0 对战平衡调整（2026-11-18，日本）",
+          "url": "https://support.nintendo.com/jp/switch/software_support/av5ja/1200.html"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-3-tacticooler.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂香港 · 三代武器与装备",
+        "kind": "art",
+        "caption": "三代中文武器图卡中的能量站和对战画面。",
+        "alt": "喷射战士 3的能量站官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/sp_weapon_4.png",
+        "width": 644,
+        "height": 705,
+        "sha256": "eb682b4300471fd989ce232fcbbc763c028e63aad1772a9d8da0185bb88d8bbf",
+        "originalSha256": "9db96b37c8e6ef292d28485f1ee8d9b1cce0e1a227b442f4796dc9cb540e318f",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-3-tacticooler.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-3-tacticooler-poster.jpg",
+          "caption": "装置从地面展开成饮料柜，镜头随后跟到走近柜子的队员和取饮后的移动。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂香港",
+          "sourceUrl": "https://www.youtube.com/watch?v=guQ9eokjWHo",
+          "sourceTitle": "《斯普拉遁 3》介紹影片（香港）",
+          "sourceChannelUrl": "https://www.youtube.com/channel/UCLl3d2fFXyh6V4A2hia25Kg",
+          "sourcePublishedAt": "2022-09-08",
+          "sourceDurationSeconds": 434.300533,
+          "sourceStartSeconds": 162.42,
+          "sourceEndSeconds": 167.42,
+          "versionLabel": "三代香港版介绍影片（原片发布于 2022-09-08）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 5.0,
+          "byteSize": 132864,
+          "sha256": "31ecc4f613807c408e7eb30cc94fb495122d9c9afaf49c28239f9b4981992c48",
+          "posterSha256": "e3c16d9e58435319a2c6cdafad26d0ff99a1234d4bb86cb73aab3d9fb9993e54",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 1.5800000000000125,
+          "capturedAt": "2026-11-24T08:14:49+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
+    },
+    {
+      "id": "splatoon-3-wave-breaker",
+      "game": "喷射战士 3",
+      "name": "弹跳声呐",
+      "englishName": "Wave Breaker",
+      "category": "recon",
+      "objectType": "特殊武器（大招）",
+      "objectGroup": "special_weapon",
+      "mechanic": "把装置插入地面，声波会一圈圈向外扩散。被扫到的对手会受伤并暴露位置。",
+      "sourceUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+      "sourceStatus": "official_reference",
+      "publicationStatus": "ready",
+      "researchStatus": "documented",
+      "coreUpdateIds": [],
+      "legacyIds": [],
+      "searchAliases": [
+        "Splatoon 3",
+        "Splatoon3",
+        "斯普拉遁 3",
+        "斯普拉遁3",
+        "喷射战士 3",
+        "喷射战士3",
+        "喷射战士三代",
+        "漆弹大作战 3",
+        "弹跳声纳",
+        "声呐",
+        "声波发生器",
+        "ホップソナー"
+      ],
+      "catalogOrder": 159,
+      "cataloguedAt": "2026-11-24",
+      "reviewedAt": "2026-11-24",
+      "scopeNote": "本条记录 Nintendo Switch 游戏《斯普拉遁 3》的对战用法。本作于 2022 年 9 月 9 日发售。",
+      "tacticalProfile": {
+        "englishName": "Wave Breaker",
+        "role": "区域侦察与跳跃判定",
+        "operation": "将声呐投向需要探查的位置，装置落地展开后自动发出波纹。",
+        "effect": "声波贴着地面向外扩散，碰到波纹的对手会被标记并受到伤害。",
+        "acquisition": "选择带有这项特殊武器的固定武器组合。对战中涂地积满特殊武器槽，按下右摇杆发动。",
+        "limits": "对手可以看准时机跳过波纹，避开该次探测。",
+        "parameters": []
+      },
+      "evidenceLinks": [
+        {
+          "label": "任天堂《斯普拉遁 3》武器与装备 · 次要武器和特殊武器",
+          "url": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html"
+        },
+        {
+          "label": "任天堂香港 · 2022 年 9 月 9 日发售公告",
+          "url": "https://www.nintendo.com/hk/topics/article/a_220909_02.html"
+        },
+        {
+          "label": "任天堂鱿鱼研究所 · 官方实机记录",
+          "url": "https://x.com/SplatoonJP/status/1559465235408310274"
+        }
+      ],
+      "image": {
+        "path": "assets/tactical-items/splatoon-3-wave-breaker.webp",
+        "sourceType": "official",
+        "sourceName": "任天堂香港 · 三代武器与装备",
+        "kind": "art",
+        "caption": "三代中文武器图卡中的弹跳声呐和对战画面。",
+        "alt": "喷射战士 3的弹跳声呐官方配图",
+        "sourcePageUrl": "https://www.nintendo.com/hk/switch/av5ja/customize/index.html",
+        "assetSourceUrl": "https://www.nintendo.com/hk/switch/av5ja/assets/images/customize/pc/buki/card/sp_weapon_5.png",
+        "width": 644,
+        "height": 705,
+        "sha256": "6ddf92c92c6fe03f9bbc948adbee2a0051ba23ebbbf1c79e2f689366cfdb9727",
+        "originalSha256": "35184d5b995ad611aefb8bd5f07e140d81da48d6e85abdee1a2a54fd692818f4",
+        "retrievedAt": "2026-11-24",
+        "background": "#edf0eb"
+      },
+      "clips": [
+        {
+          "id": "primary",
+          "title": "操作演示",
+          "path": "assets/tactical-demos/splatoon-3-wave-breaker.mp4",
+          "posterPath": "assets/tactical-demos/splatoon-3-wave-breaker-poster.jpg",
+          "caption": "从放下声呐看起，先看波纹扫过场地，再看对手跳过贴地的波纹。",
+          "footageKind": "in_engine_demo",
+          "sourceType": "official",
+          "sourceName": "任天堂 · @SplatoonJP",
+          "sourceUrl": "https://x.com/SplatoonJP/status/1559465235408310274",
+          "sourceTitle": "ホップソナーを使っている様子の動画をご紹介しよう。",
+          "sourceChannelUrl": "https://x.com/SplatoonJP",
+          "sourcePublishedAt": "2022-08-16",
+          "sourceDurationSeconds": 19.008,
+          "sourceStartSeconds": 0.5,
+          "sourceEndSeconds": 18.75,
+          "versionLabel": "三代发售前的鱿鱼研究所演示（原片发布于 2022-08-16）",
+          "width": 960,
+          "height": 540,
+          "frameRate": 24.0,
+          "durationSeconds": 18.25,
+          "byteSize": 495189,
+          "sha256": "8bc2be2b647e4a6396cea11cb8c7cdfc9a33c09def3ab0a4f96915af0e0963d1",
+          "posterSha256": "23f49097765aef0e5694e571ece96ce688d6c96ec84b6fef53022564689337eb",
+          "codec": "h264",
+          "hasAudio": false,
+          "posterTimeSeconds": 7.625,
+          "capturedAt": "2026-11-24T08:14:57+00:00",
+          "reviewedAt": "2026-11-24T08:15:43+00:00",
+          "reviewedBy": "primary-agent"
+        }
+      ]
     }
   ],
   "imagePolicy": {
@@ -10602,8 +12509,39 @@
     }
   },
   "clipPolicy": {
-    "coverage": 141,
-    "updatedAt": "2026-11-15T19:24:44.454685+00:00",
+    "coverage": 159,
+    "updatedAt": "2026-11-24T08:15:43+00:00",
     "sourcePolicy": "用户选择真实游戏素材节选；区分实机操作与游戏内演示，保留原片、作者、发布时间、区间与演示版本。视频无声，点击播放。短片不代表所有变体、参数或当前赛季可用性。"
+  },
+  "sourceReview": {
+    "reviewedAt": "2026-12-07",
+    "fortnite": {
+      "sourceUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "publishedDate": "2026-12-05",
+      "scope": "Battle Royale · Fortnite Infinite",
+      "pendingCandidates": [
+        {
+          "name": "Wall Walkers",
+          "mechanic": "可在持枪时攀附墙壁。"
+        },
+        {
+          "name": "Thor’s Stormbreaker",
+          "mechanic": "可以带动玩家飞行、投出并从空中落地。"
+        },
+        {
+          "name": "Gambit’s Deck",
+          "mechanic": "蓄力后投出触碰目标会爆炸的纸牌。"
+        },
+        {
+          "name": "Cyclops’ Visor",
+          "mechanic": "使用目镜发射光束。"
+        },
+        {
+          "name": "Mjolnir",
+          "mechanic": "全服首次达成 22 连胜后才触发开放条件，达成时间待核。"
+        }
+      ],
+      "pendingReason": "以上候选尚未归档对应的本地演示、封面与逐项审核记录。"
+    }
   }
 }

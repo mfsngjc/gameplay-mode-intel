@@ -1,0 +1,5386 @@
+{
+  "reviewedAt": "2026-12-07",
+  "categories": {
+    "hunt": "追猎与求生",
+    "hold": "占领与防守",
+    "search": "搜寻与收集",
+    "deliver": "运送与跑点",
+    "interact": "装置交互",
+    "chain": "多阶段与随机任务"
+  },
+  "games": [
+    {
+      "id": "redsec",
+      "name": "战地风云 6 · 禁区冲突",
+      "aliases": "战地6 战地风云6 Battlefield 6 REDSEC BF6",
+      "image": "redsec",
+      "intro": "首季的林登堡大逃杀开局数分钟后，罗盘旁会提示可接任务。一名队员在大地图上替全队接取，完成前不能再领另一项。只剩少数小队时，系统停止派发任务。",
+      "sources": [
+        "bfGuide",
+        "bfFirst"
+      ]
+    },
+    {
+      "id": "warzone",
+      "name": "使命召唤 · 战区",
+      "aliases": "COD Warzone 战争地带 WZ",
+      "image": "recon",
+      "intro": "经典合约从地图标出的设备接取，奖励可能改变小队的现金、装备、返场机会或安全区情报。2026 年的地面行动改由靠近点位发现，可以和合约同时进行。",
+      "sources": [
+        "wzClassic",
+        "wzNew"
+      ]
+    },
+    {
+      "id": "fortnite",
+      "name": "堡垒之夜",
+      "aliases": "Fortnite FN 堡垒之夜",
+      "image": "fortnite",
+      "intro": "岛上可以接悬赏、升旗占点、劫取列车。在 Infinite 赛季，也可以通过淘汰连胜玩家或提取满级精灵推进奖励。",
+      "sources": [
+        "fnMap",
+        "fnBounty",
+        "fnCapture",
+        "fnTrain",
+        "fnInfinite"
+      ]
+    },
+    {
+      "id": "free-fire",
+      "name": "Free Fire",
+      "aliases": "FF 我要活下去 自由之火",
+      "image": "ff39",
+      "intro": "OB33 的任务由玩家主动领取。OB39 加入随机对局任务，完成条件会触发全局事件，例如让安全区落下 15 个空投。",
+      "sources": [
+        "ff33",
+        "ff39"
+      ]
+    },
+    {
+      "id": "pubg",
+      "name": "PUBG",
+      "aliases": "绝地求生 PUBG BATTLEGROUNDS",
+      "image": "pubgStage",
+      "intro": "44.2 联动期间，艾伦格军事基地的首秀舞台成为每周任务的目的地。",
+      "sources": [
+        "pubgSquad",
+        "pubg442Live"
+      ]
+    }
+  ],
+  "versions": {
+    "redsec": {
+      "game": "redsec",
+      "label": "第 1 赛季 · 林登堡",
+      "scope": "林登堡大逃杀，首发双排、四排",
+      "timing": "禁区冲突于 2025-10-28 开放。EA 的任务表注明规则对应首季开局，指南页标注日期为 2026-04-14。",
+      "sources": [
+        "bfGuide",
+        "bfStart"
+      ],
+      "trigger": "任务提示出现后，由一名队员在全屏地图接取。",
+      "reward": "完成后领取接单界面显示的奖励。奖池包括稀有武器、自定义武器空投和载具钥匙卡，各任务没有公布固定掉落表。",
+      "season": "bf-s1",
+      "image": "archive-1f72608eeed"
+    },
+    "wet": {
+      "game": "redsec",
+      "label": "第 3 赛季 · 湿活行动",
+      "scope": "禁区冲突标准四排、休闲四排",
+      "timing": "限时活动为 2026-06-30 至 07-14。",
+      "sources": [
+        "bfWet"
+      ],
+      "season": "bf-s3"
+    },
+    "classic": {
+      "game": "warzone",
+      "label": "初代战区 · 维尔丹斯克",
+      "scope": "维尔丹斯克大逃杀",
+      "timing": "2020-07-22 攻略记录了当时在场的合约，此日期用于回查该版规则。",
+      "sources": [
+        "wzClassic"
+      ],
+      "trigger": "在战术地图找到该合约的图标，到现场与合约设备互动。",
+      "season": "mw-s4"
+    },
+    "contra": {
+      "game": "warzone",
+      "label": "初代战区 · 第 4 赛季",
+      "scope": "维尔丹斯克大逃杀",
+      "timing": "首见于 2020-06-10 第四赛季补丁说明。",
+      "sources": [
+        "wzContraband",
+        "wzReload"
+      ],
+      "season": "mw-s4"
+    },
+    "pacific": {
+      "game": "warzone",
+      "label": "太平洋战区 · 卡尔德拉",
+      "scope": "卡尔德拉大逃杀",
+      "timing": "2021-11-30 季前指南公布规则，并列出 12 月 8 日抢先进入地图、9 日全面开放的安排。合约未单列精确启用日。",
+      "sources": [
+        "wzPacific"
+      ],
+      "season": "vg-s1"
+    },
+    "sabo": {
+      "game": "warzone",
+      "label": "太平洋战区 · 机密武器",
+      "scope": "卡尔德拉大逃杀",
+      "timing": "2022-04-26 季前指南列为第 3 赛季内容，未单列合约启用时刻。",
+      "sources": [
+        "wzSab"
+      ],
+      "season": "vg-s3"
+    },
+    "almaz": {
+      "game": "warzone",
+      "label": "战区 2.0 · 第 1 赛季",
+      "scope": "阿尔马兹拉大逃杀（Al Mazrah）",
+      "timing": "2022-11-16 首发补丁的对局合约。",
+      "sources": [
+        "wz2"
+      ],
+      "trigger": "在地图上找到对应的合约手机，互动后查看目标。",
+      "season": "mw2-s1"
+    },
+    "champ": {
+      "game": "warzone",
+      "label": "黑色行动 7 · 第 4 赛季季中",
+      "scope": "标准大逃杀，阿瓦隆与维尔丹斯克",
+      "timing": "2026-06-22 公告列出季中版 06-25 开放，06-24 的补丁分节记载具体规则。",
+      "sources": [
+        "wzChamp26",
+        "wzChampMaps",
+        "wzChampFinish"
+      ],
+      "season": "bo7-s4"
+    },
+    "plant": {
+      "game": "warzone",
+      "label": "黑色行动 6 · 第 4 赛季季中",
+      "scope": "常规大逃杀，该版也开放给卷土重来与夺金",
+      "timing": "2025-06-26 公布扩展范围；季中版于 07-02 开放。",
+      "sources": [
+        "wzSearch",
+        "wzSearchPatch"
+      ],
+      "season": "bo6-s4"
+    },
+    "ground": {
+      "game": "warzone",
+      "label": "现代战争 4 · 地面行动",
+      "scope": "第 1 赛季大逃杀，含哈津（Hajin）",
+      "timing": "2026-11-05 的补丁分节收录，赛季于美东时间 11 月 6 日零时开放。",
+      "sources": [
+        "wzNew",
+        "wzNewSeason"
+      ],
+      "trigger": "接近行动点后，小地图会显出图标和奖励。队员可分头完成多项地面行动，也可同时推进合约。",
+      "season": "mw4-s1"
+    },
+    "fn8": {
+      "game": "fortnite",
+      "label": "第 1 章 · v8.01",
+      "scope": "大逃杀岛屿",
+      "timing": "2019-03-06 的 v8.01 补丁记载。",
+      "sources": [
+        "fnMap"
+      ]
+    },
+    "fn5": {
+      "game": "fortnite",
+      "label": "第 2 章 · 第 5 赛季",
+      "scope": "大逃杀岛屿",
+      "timing": "2020-12-02 的零点赛季攻略记录。",
+      "sources": [
+        "fnBounty"
+      ]
+    },
+    "fn4": {
+      "game": "fortnite",
+      "label": "第 4 章 · 第 1 赛季",
+      "scope": "有占领点的命名地点（POI）",
+      "timing": "2022-12-04 的赛季公告记录。",
+      "sources": [
+        "fnCapture"
+      ]
+    },
+    "fn6": {
+      "game": "fortnite",
+      "label": "第 6 章 · 第 2 赛季",
+      "scope": "LAWLESS 赛季大逃杀岛屿",
+      "timing": "该赛季公告日期为 2025-02-21，公告列出的赛季结束日为 05-02（美东）。",
+      "sources": [
+        "fnTrain"
+      ]
+    },
+    "ff33": {
+      "game": "free-fire",
+      "label": "OB33 · Heroes Arise",
+      "scope": "BR 大逃杀",
+      "timing": "2022-03-23 发布补丁，任务有局内倒计时，公告未列独立启用日或活动截止日。",
+      "sources": [
+        "ff33"
+      ]
+    },
+    "ff39": {
+      "game": "free-fire",
+      "label": "OB39 · 对局任务",
+      "scope": "BR 大逃杀",
+      "timing": "2023-03-21 发布补丁，未另列生效日。",
+      "sources": [
+        "ff39"
+      ]
+    },
+    "ff40": {
+      "game": "free-fire",
+      "label": "OB40 · 六周年预热",
+      "scope": "BR 大逃杀，六周年预热期间",
+      "timing": "2023-05-30 发布补丁。活动限于周年预热期，该任务小节未给起止日。",
+      "sources": [
+        "ff40"
+      ]
+    },
+    "bf-stashes": {
+      "game": "redsec",
+      "season": "bf-s1",
+      "label": "加州抵抗 · 备战储藏箱",
+      "scope": "林登堡大逃杀的装甲集装箱",
+      "timing": "2025-11-18 的首季季中更新说明将储藏箱列入林登堡。",
+      "sources": [
+        "season_1_california_resistance_mid_season_roadmap"
+      ],
+      "image": "archive-36e7a86ae4f"
+    },
+    "bf-counter": {
+      "game": "redsec",
+      "season": "bf-s1",
+      "label": "林登堡 · 反制任务",
+      "scope": "林登堡大逃杀，触发敌对任务的小队",
+      "timing": "首季 1.1.3.0 补丁记录了残骸任务反制方的互动；第五赛季补丁另载信标反制的结算。",
+      "sources": [
+        "battlefield_6_game_update_1_1_3_0"
+      ],
+      "image": "archive-b1620e19847"
+    },
+    "bf-ph": {
+      "game": "redsec",
+      "season": "bf-s4",
+      "label": "潮汐打击 · 幻影计划",
+      "scope": "林登堡大逃杀",
+      "timing": "2026-09-14 公布，09-15 开放。团队确认延续至第五赛季。",
+      "sources": [
+        "battlefield_season_4_update_event_guide",
+        "battlefield_6_community_update_siege_of_vegas_incoming"
+      ],
+      "image": "archive-f2cc01f4f09"
+    },
+    "bf-rapid": {
+      "game": "redsec",
+      "season": "bf-s5",
+      "label": "快速大逃杀 · 空投争夺",
+      "scope": "Rapid Royale，单排、三排",
+      "timing": "2026-10-09 发布玩法指南，10-13 随第五赛季开放。",
+      "sources": [
+        "battlefield_rapid_royale_mode_guide",
+        "battlefield_season_5_roadmap"
+      ],
+      "image": "archive-f74bc6cf90c"
+    },
+    "bf-interception": {
+      "game": "redsec",
+      "season": "bf-s5",
+      "label": "林登堡 · 信标拦截",
+      "scope": "林登堡大逃杀，解密任务反制方",
+      "timing": "第五赛季补丁 2.1.2.0 记录反制方的具体结算条件。",
+      "sources": [
+        "battlefield_6_game_update_2_1_2_0"
+      ],
+      "image": "archive-4300d71c654"
+    },
+    "wz-history": {
+      "game": "warzone",
+      "season": "mw-s5",
+      "label": "了解历史行动",
+      "scope": "维尔丹斯克限时特别列表",
+      "timing": "2020 年 8 月分时段开放，官方在行动简报中追加场次。",
+      "sources": [
+        "Black_Ops_Cold_War_Warzone_Reveal_Operation_Know_Your_History_Live_in_Warzone"
+      ],
+      "image": "archive-466f0e33027"
+    },
+    "wz-trick": {
+      "game": "warzone",
+      "season": "mw-s6",
+      "label": "闹鬼的维尔丹斯克",
+      "scope": "维尔丹斯克，指定的 16 个区域",
+      "timing": "2020-10-20 至 11-03。",
+      "sources": [
+        "The_Operators_Guide_to_Trick_or_Treating_in_Warzone",
+        "Season_Six_The_Haunting_of_Verdansk"
+      ],
+      "image": "archive-f0188fa614a"
+    },
+    "wz-outbreak": {
+      "game": "warzone",
+      "season": "cw-s2",
+      "label": "维尔丹斯克 · 感染区",
+      "scope": "维尔丹斯克疫情事件，感染点随版本变化",
+      "timing": "第二赛季先在沉船引入僵尸，2021-04-15 的感染通报确认了黄色通行卡用途。",
+      "sources": [
+        "Warzone_Mastery_Shipwreck_Missile_Silos_Zombies_Outbreak_Event",
+        "Warzone_Containment_Protocol_Alert_4_15_21"
+      ],
+      "image": "archive-38394ce08f6"
+    },
+    "wz-adler": {
+      "game": "warzone",
+      "season": "cw-s3",
+      "label": "追踪阿德勒",
+      "scope": "维尔丹斯克 1984，峰顶、工厂或农场",
+      "timing": "2021-04-23 的活动实战指南确认三个地点的情报合约均已开放。",
+      "sources": [
+        "prestige_primer_21_hunt_for_adler_call_of_duty_league_midseason_pack"
+      ],
+      "image": "archive-12d02fe1398"
+    },
+    "wz-action": {
+      "game": "warzone",
+      "season": "cw-s3",
+      "label": "八十年代动作英雄",
+      "scope": "维尔丹斯克 1984，中富广场、求生营地及 CIA 前哨站",
+      "timing": "2021-05-20 开放活动，中富广场的三项任务可以单独触发。",
+      "sources": [
+        "warzone_nakatomi_plaza_survival_camps_guide",
+        "80s_Action_Heroes_Rambo_and_John_McClane_across_Call_of_Duty"
+      ],
+      "image": "archive-eea9ee2a32e"
+    },
+    "wz-satlink": {
+      "game": "warzone",
+      "season": "cw-s4",
+      "label": "坠星行动",
+      "scope": "维尔丹斯克，卫星上行站和坠落点",
+      "timing": "2021 年 6 月第四赛季首周开展 Ground Fall 活动。",
+      "sources": [
+        "warzone_wednesday_june_17_satellite_crash_sites_hijacked_gulag_dirt_bike_guide",
+        "Prestige_Primer_26_Ground_Fall_Event_Double_XP"
+      ],
+      "image": "archive-474d9188350"
+    },
+    "wz-numbers": {
+      "game": "warzone",
+      "season": "cw-s5",
+      "label": "数字广播行动",
+      "scope": "维尔丹斯克，九处移动广播站",
+      "timing": "2021-09-21 10:00（太平洋时间）开放限时数字广播活动。",
+      "sources": [
+        "The_Numbers_Are_Coming_in_Season_Five_Reloaded_Heres_What_They_Mean_html"
+      ],
+      "image": "archive-903bc50520c"
+    },
+    "wz-pacific-intel": {
+      "game": "warzone",
+      "season": "cw-s6",
+      "label": "太平洋的秘密",
+      "scope": "维尔丹斯克，大逃杀中的太平洋遗物",
+      "timing": "2021-11-24 起，卡尔德拉开放前的限时活动。",
+      "sources": [
+        "vanguard_launch_pre_season_one_warzone_pacific_roadmap",
+        "call_of_duty_vanguard_season_one_pacific_warzone_battle_pass"
+      ],
+      "image": "archive-9e0fffeba9f"
+    },
+    "wz-festive": {
+      "game": "warzone",
+      "season": "vg-s1",
+      "label": "节日狂热",
+      "scope": "卡尔德拉；克朗普斯与花园地精也出现在重生岛",
+      "timing": "2021-12-16 开始，战区更新于太平洋时间当日 21:00 推出。",
+      "sources": [
+        "call_of_duty_festive_fervor_2021_gifts_bundles_deals_events_html"
+      ],
+      "image": "archive-9f64927794c"
+    },
+    "wz-labs": {
+      "game": "warzone",
+      "season": "vg-s2",
+      "label": "卡尔德拉 · 化学战",
+      "scope": "卡尔德拉大逃杀，实验室与运输路线",
+      "timing": "2022 年 2 月的第二赛季地图指南记录了两类物资争夺点。",
+      "sources": [
+        "call_of_duty_warzone_season_two_pois_caldera_nebula_v_tips",
+        "call_of_duty_vanguard_warzone_season_two_multiplayer_zombies"
+      ],
+      "image": "archive-40295b32338"
+    },
+    "wz-monarch": {
+      "game": "warzone",
+      "season": "vg-s3",
+      "label": "帝王行动",
+      "scope": "卡尔德拉限时大逃杀变体，金刚与哥斯拉登场",
+      "timing": "2022-05-11 至 05-25。",
+      "sources": [
+        "call_of_duty_warzone_operation_monarch_limited_time_mode_guide"
+      ],
+      "image": "archive-1b68a9878ed"
+    },
+    "wz-fortune": {
+      "game": "warzone",
+      "season": "vg-s4",
+      "label": "财富要塞 · 雇佣兵",
+      "scope": "财富要塞的复生模式",
+      "timing": "2022-06-22 开放第四赛季；地图指南详述黑市合约和现金转运事件。",
+      "sources": [
+        "call_of_duty_warzone_fortunes_keep_new_caldera_map_guide",
+        "call_of_duty_vanguard_warzone_mercenaries_of_fortune_season_four_reveal"
+      ],
+      "image": "archive-1303759f67a"
+    },
+    "wz-merc-vault": {
+      "game": "warzone",
+      "season": "vg-s4",
+      "label": "雇佣兵金库",
+      "scope": "卡尔德拉地下金库",
+      "timing": "2022 年第四赛季的卡尔德拉更新。",
+      "sources": [
+        "call_of_duty_vanguard_warzone_mercenaries_of_fortune_season_four_reveal"
+      ],
+      "image": "archive-ac06359ff55"
+    },
+    "wz-doomsday": {
+      "game": "warzone",
+      "season": "vg-s5",
+      "label": "背水一战 · 末日装置",
+      "scope": "卡尔德拉标准大逃杀，每局一台设备",
+      "timing": "2022-08-22 公布，08-24 随「背水一战」开季。",
+      "sources": [
+        "call_of_duty_warzone_season_five_caldera_last_stand_map_intel"
+      ],
+      "image": "archive-6baa85c5dca"
+    },
+    "wz-undead": {
+      "game": "warzone",
+      "season": "mw-s6",
+      "label": "僵尸大逃杀 · 返场目标",
+      "scope": "维尔丹斯克限时僵尸大逃杀；后续变体另列",
+      "timing": "2020 年万圣节活动开放；各次回归使用当季规则。",
+      "sources": [
+        "Season_Six_The_Haunting_of_Verdansk"
+      ],
+      "image": "archive-66cd0dfcb8f"
+    },
+    "wz-forts": {
+      "game": "warzone",
+      "season": "mw2-s1",
+      "label": "战区 2.0 · 要塞与黑色据点",
+      "scope": "阿尔马兹拉大逃杀标准规则",
+      "timing": "2022-11-14 发布指南，11-16 开服。",
+      "sources": [
+        "call_of_duty_warzone_2_0_season_01_dmz_battle_royale_overview",
+        "wz2"
+      ],
+      "image": "archive-31fff548d28"
+    },
+    "wz-ashika": {
+      "game": "warzone",
+      "season": "mw2-s2",
+      "label": "战区 2.0 · 海狮岛",
+      "scope": "阿什卡岛（Ashika Island）复生模式",
+      "timing": "2023-02-15 开季。拾取身份牌为开季内容，夺车合约与窃取数据列为季内更新。",
+      "sources": [
+        "call_of_duty_modern_warfare_II_warzone_2_0_season_02_launch_ashika_maps_modes",
+        "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_02_Patch_Notes"
+      ],
+      "image": "archive-77a89fef292"
+    },
+    "wz-vondel": {
+      "game": "warzone",
+      "season": "mw2-s4",
+      "label": "战区 2.0 · 冯德尔",
+      "scope": "冯德尔复生模式",
+      "timing": "2023 年 6 月第四赛季补丁列于冯德尔复生章节。",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_04_Patch_Notes"
+      ],
+      "image": "archive-67eb3586dea"
+    },
+    "wz-nightmare": {
+      "game": "warzone",
+      "season": "mw2-s6",
+      "label": "梦魇行动 · 夜间悬赏板",
+      "scope": "阿尔马兹拉夜间大逃杀；屠夫也出现在夜间冯德尔",
+      "timing": "2023-10-17，赛季季中万圣节活动开放。",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_Season_06_Patch_Notes",
+        "call_of_duty_modern_warfare_II_warzone_season_06_haunting_multiplayer_modes_zombies"
+      ],
+      "image": "archive-f0a4bfb30ea"
+    },
+    "wz-preview": {
+      "game": "warzone",
+      "season": "mw3-s1",
+      "label": "大逃杀预览 · 四排",
+      "scope": "乌兹克斯坦 Battle Royale Preview 限时四排",
+      "timing": "2024-02-01 补丁确认开启预览列表，早于这一天的季中预告曾暂缓实施。",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_1_patch_notes",
+        "call_of_duty_modern_warfare_iii_warzone_season_1_reloaded_multiplayer_zombies_content"
+      ],
+      "artSource": "call_of_duty_modern_warfare_iii_warzone_season_1_reloaded_multiplayer_zombies_content",
+      "image": "archive-5ba520e60ad"
+    },
+    "wz-fk24": {
+      "game": "warzone",
+      "season": "mw3-s2",
+      "label": "财富要塞 · 复生",
+      "scope": "财富要塞复生模式",
+      "timing": "2024 年 2 月第二赛季，根除合约于季内推出。",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_2_patch_notes",
+        "call_of_duty_modern_warfare_iii_warzone_season_2_announcement"
+      ],
+      "artSource": "call_of_duty_modern_warfare_iii_warzone_season_2_announcement",
+      "image": "archive-3a15a4ca4b0"
+    },
+    "wz-rebirth24": {
+      "game": "warzone",
+      "season": "mw3-s3",
+      "label": "重生岛 · 复生",
+      "scope": "重生岛，标准复生；排位的奖励可能不同",
+      "timing": "2024 年 4 月第三赛季补丁。",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_3_patch_notes"
+      ],
+      "image": "archive-aa30ba4a63f"
+    },
+    "wz-bunker24": {
+      "game": "warzone",
+      "season": "mw3-s4",
+      "label": "乌兹克斯坦 · 地堡",
+      "scope": "乌兹克斯坦大逃杀的地堡",
+      "timing": "2024 年 5 月至季中，公告分别记录通行卡、扩建区域与机密武器。",
+      "sources": [
+        "call_of_duty_modern_warfare_iii_warzone_wzm_season_4_maps_modes_zombies_announcement",
+        "call_of_duty_mwiii_warzone_season_4_patch_notes"
+      ],
+      "image": "archive-40a488cad2c"
+    },
+    "wz-elite24": {
+      "game": "warzone",
+      "season": "mw3-s5",
+      "label": "精英合约",
+      "scope": "战区常规合约池；头号通缉除外",
+      "timing": "2024 年第五赛季季中补丁，比例和奖励按该版记录。",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_5_patch_notes"
+      ],
+      "image": "archive-5596bd19574"
+    },
+    "wz-candy": {
+      "game": "warzone",
+      "season": "mw3-s6",
+      "label": "万圣节糖果狩猎",
+      "scope": "战区及同期其他模式共享的节庆收集活动",
+      "timing": "2024-10-02 至 10-16。",
+      "sources": [
+        "y_modern_warfare_iii_warzone_wzm_season_6_haunting_returns_maps_modes_zombies_announcement",
+        "call_of_duty_mwiii_warzone_season_6_patch_notes"
+      ],
+      "image": "archive-0ea14517ea1"
+    },
+    "wz-signals": {
+      "game": "warzone",
+      "season": "bo6-s1",
+      "label": "黑色行动 6 · 合约池",
+      "scope": "战区的标准合约系统，单／双排与三／四排需求不同",
+      "timing": "2024 年 11 月第一赛季补丁详述 BR 合约规则。",
+      "sources": [
+        "call_of_duty_bo6_warzone_season_01_patch_notes"
+      ],
+      "image": "archive-3efa2330685"
+    },
+    "wz-safes25": {
+      "game": "warzone",
+      "season": "bo6-s3",
+      "label": "重返维尔丹斯克",
+      "scope": "维尔丹斯克的 12 个活动分区",
+      "timing": "2025-04-03 至 04-15。",
+      "sources": [
+        "wzBack"
+      ],
+      "image": "archive-5fa4f221d49"
+    },
+    "wz-satellite25": {
+      "game": "warzone",
+      "season": "bo6-s5",
+      "label": "维尔丹斯克 · 体育场",
+      "scope": "维尔丹斯克，体育场及卫星目标",
+      "timing": "官方将该合约限定在 2025 年第五赛季首个完整周。",
+      "sources": [
+        "call_of_duty_black_ops_6_warzone_zombies_season_5_announcement",
+        "call_of_duty_warzone_verdansk_operators_alert"
+      ],
+      "image": "archive-5331e686214"
+    },
+    "bf-synthesis": {
+      "game": "redsec",
+      "season": "bf-s2",
+      "label": "化合行动 · 林登堡污染区",
+      "scope": "林登堡 · Battle Royale: Synthesis 限时变体",
+      "timing": "2026-02-17 随第二赛季开放。",
+      "sources": [
+        "battlefield_6_and_redsec_season_2_roadmap_everything_you_need_to_know",
+        "battlefield_6_game_update_1_2_1_0",
+        "season_2_nightfall_bonus_path_free_challenges_guide",
+        "battlefield_6_game_update_1_2_2_0"
+      ],
+      "image": "archive-71d39b3eeee"
+    },
+    "bf-respawn": {
+      "game": "redsec",
+      "season": "bf-s1",
+      "label": "首季林登堡 · 小队返场",
+      "scope": "林登堡组队大逃杀，户外返场点",
+      "timing": "首季大逃杀指南记录返场点与一次性使用限制。",
+      "sources": [
+        "bfGuide"
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    "bf-dropzone": {
+      "game": "redsec",
+      "season": "bf-s5",
+      "label": "休闲大逃杀 · 小队落点",
+      "scope": "Casual Battle Royale，人类玩家小队",
+      "timing": "2026-11-09 发布的 2.1.2.0 补丁列为休闲大逃杀新增内容。",
+      "sources": [
+        "battlefield_6_game_update_2_1_2_0"
+      ],
+      "image": "archive-4300d71c654"
+    },
+    "bf-evasion": {
+      "game": "redsec",
+      "season": "bf-s3",
+      "label": "林登堡 · 逃脱任务",
+      "scope": "林登堡大逃杀，遭到追踪的一方",
+      "timing": "第三赛季 1.3.2.0 和第四赛季 1.4.3.0 分别记载目标和追踪器的结算。",
+      "sources": [
+        "battlefield_6_game_update_1_3_2_0",
+        "battlefield_6_game_update_1_4_3_0"
+      ],
+      "image": "archive-2d9e4656f3e"
+    },
+    "wz-radar": {
+      "game": "warzone",
+      "season": "bo7-s1",
+      "label": "维尔丹斯克 · 信号站",
+      "scope": "维尔丹斯克，军事基地附近的信号站",
+      "timing": "2025 年 12 月第一赛季补丁列为新兴趣点的支线。",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_01_patch_notes"
+      ],
+      "image": "archive-df03d8bf012"
+    },
+    "wz-blackout": {
+      "game": "warzone",
+      "season": "bo7-s2",
+      "label": "黑色行动大逃杀 · 阿瓦隆",
+      "scope": "Black Ops Royale 独立 BR 列表，阿瓦隆地图",
+      "timing": "阿瓦隆 Black Ops Royale 于太平洋时间 2026-03-12 21:00 开放，对应北京时间 03-13 12:00。",
+      "sources": [
+        "black_ops_7_black_ops_royale_battle_royale_deep_dive",
+        "call_of_duty_bo7_warzone_season_02_reloaded_patch_notes"
+      ],
+      "image": "archive-f3a242fa560"
+    },
+    "wz-lab26": {
+      "game": "warzone",
+      "season": "bo7-s5",
+      "label": "维尔丹斯克 · 无人机实验室",
+      "scope": "维尔丹斯克，采石场和农场之间的 Drone Labs",
+      "timing": "2026 年第五赛季补丁在地图章节确认实验室支线。",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_05_patch_notes",
+        "call_of_duty_black_ops_7_warzone_season_05_announcement"
+      ],
+      "image": "archive-36b59044429"
+    },
+    "wz-jug-event": {
+      "game": "warzone",
+      "season": "bo7-s5",
+      "label": "重装护甲公共事件",
+      "scope": "大逃杀与复生模式",
+      "timing": "2026 年第五赛季补丁加入事件，第六赛季补丁记载停用。",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_05_patch_notes",
+        "call_of_duty_bo7_warzone_season_06_patch_notes"
+      ],
+      "image": "archive-36b59044429"
+    },
+    "wz-train26": {
+      "game": "warzone",
+      "season": "bo7-s6",
+      "label": "万圣节 · 幽灵列车",
+      "scope": "Haunted Hollow 地图，Operation Grave Rot 限时玩法",
+      "timing": "2026 年第六赛季的万圣节内容。",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_06_patch_notes",
+        "call_of_duty_black_ops_7_warzone_season_6_the_haunting_announcement"
+      ],
+      "image": "archive-f98a4da9e63"
+    },
+    "wz-vault21": {
+      "game": "warzone",
+      "season": "cw-s3",
+      "label": "八十年代动作英雄 · 中富广场金库",
+      "scope": "维尔丹斯克市中心，中富广场",
+      "timing": "2021 年 5 月广场活动及 11 月闪回版本均有官方记录。",
+      "sources": [
+        "warzone_nakatomi_plaza_survival_camps_guide",
+        "call_of_duty_warzone_operation_flashback_mode_intel"
+      ],
+      "image": "archive-eea9ee2a32e"
+    },
+    "wz-rebirth20": {
+      "game": "warzone",
+      "season": "cw-s1",
+      "label": "重生岛首发 · 限时挑战",
+      "scope": "重生岛，首发活动与复生列表",
+      "timing": "2020 年 12 月第一赛季的重生岛首发活动。详细指南将挑战按完成条件逐一列出。",
+      "sources": [
+        "prestige_primer_5_warzone_season_one_rebirth_island_event_guide"
+      ],
+      "image": "archive-98507912ded"
+    },
+    "wz-assemble": {
+      "game": "warzone",
+      "season": "mw3-s3",
+      "label": "小队集合 · 开局落点",
+      "scope": "组队大逃杀／复生；当季排位、封锁和夺金除外",
+      "timing": "2024 年 4 月更新加入同队落点判定。",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_3_patch_notes"
+      ],
+      "image": "archive-aa30ba4a63f"
+    },
+    "wz-gulag-ladders": {
+      "game": "warzone",
+      "season": "mw3-s3",
+      "label": "古拉格 · 双梯事件",
+      "scope": "乌兹克斯坦／冯德尔大逃杀的古拉格",
+      "timing": "2024 年 4 月第三赛季加入的随机古拉格事件。",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_3_patch_notes"
+      ],
+      "image": "archive-aa30ba4a63f"
+    },
+    "wz-redacted": {
+      "game": "warzone",
+      "season": "bo7-s2",
+      "label": "重生岛 · 问号合约",
+      "scope": "仅重生岛",
+      "timing": "2026 年 2 月第二赛季，补丁的 Contracts 章节列明适用地图。",
+      "sources": [
+        "redacted26"
+      ],
+      "image": "archive-4c104c4670e"
+    },
+    "wz-visions": {
+      "game": "warzone",
+      "season": "bo6-s5",
+      "label": "梅嫩德斯广播与红雾补给箱",
+      "scope": "维尔丹斯克／重生岛限时活动；广播通报首先点名维尔丹斯克",
+      "timing": "广播于 2025-08-15 的通报确认，幻觉箱于 08-18 的通报确认。两项均于太平洋时间 08-20 10:00 截止。",
+      "sources": [
+        "call_of_duty_warzone_verdansk_operators_alert"
+      ],
+      "image": "archive-b32adf1ec44"
+    },
+    "ghost-mw-s4": {
+      "game": "warzone",
+      "season": "mw-s4",
+      "label": "现代战争 S4 · Ghost 情报",
+      "scope": "2020 年原版维尔丹斯克，大逃杀或夺金。",
+      "trigger": "从大厅「任务与挑战 → 任务 → 情报（Intel）」打开本章，查看 Ghost 发来的第一条线索。带着线索进维尔丹斯克，按顺序调查目标。每章每局只推进一个实地步骤。看到收集确认后进度即保存，下一个实地目标要另开一局。",
+      "timing": "日期取同期逐步实录，用于确认该章当时已开放。",
+      "sources": [
+        "verdansk-tour"
+      ]
+    },
+    "ghost-mw-s5": {
+      "game": "warzone",
+      "season": "mw-s5",
+      "label": "现代战争 S5 · Ghost 情报",
+      "scope": "2020 年原版维尔丹斯克，大逃杀或夺金。",
+      "trigger": "从大厅「任务与挑战 → 任务 → 情报（Intel）」打开本章，查看 Ghost 发来的第一条线索。带着线索进维尔丹斯克，按顺序调查目标。每章每局只推进一个实地步骤。看到收集确认后进度即保存，下一个实地目标要另开一局。",
+      "timing": "日期取同期逐步实录，用于确认该章当时已开放。",
+      "sources": [
+        "verdansk-tour"
+      ]
+    },
+    "ghost-mw-s6": {
+      "game": "warzone",
+      "season": "mw-s6",
+      "label": "现代战争 S6 · Ghost 情报",
+      "scope": "2020 年原版维尔丹斯克，大逃杀或夺金。",
+      "trigger": "从大厅「任务与挑战 → 任务 → 情报（Intel）」打开本章，查看 Ghost 发来的第一条线索。带着线索进维尔丹斯克，按顺序调查目标。每章每局只推进一个实地步骤。看到收集确认后进度即保存，下一个实地目标要另开一局。",
+      "timing": "日期取同期逐步实录，用于确认该章当时已开放。",
+      "sources": [
+        "verdansk-tour"
+      ]
+    },
+    "ghost-cw-s1": {
+      "game": "warzone",
+      "season": "cw-s1",
+      "label": "黑色行动 冷战 S1 · Ghost 情报",
+      "scope": "2020 年原版维尔丹斯克，大逃杀或夺金。《外部势力》的古拉格步骤限可进入古拉格的大逃杀对局。",
+      "trigger": "从大厅「兵营（Barracks）→ 任务 → 情报（Intel）」打开本章，查看 Ghost 的线索。带着线索进维尔丹斯克，按顺序调查目标。每章每局只推进一个实地步骤。看到收集确认后进度即保存，下一个实地目标要另开一局。",
+      "timing": "日期取同期逐步实录，用于确认该章当时已开放。",
+      "sources": [
+        "verdansk-tour"
+      ]
+    },
+    "stadium-enigma": {
+      "game": "warzone",
+      "season": "mw-s5",
+      "label": "现代战争 S5 · 初版维尔丹斯克体育场",
+      "scope": "原版体育场，大逃杀或夺金。全流程在同一局进行。",
+      "timing": "2020-08-05 官方导览确认体育场开放，次日已有解谜录像。",
+      "sources": [
+        "verdansk-stadium"
+      ]
+    },
+    "verdansk-bunker11": {
+      "game": "warzone",
+      "season": "mw-s3",
+      "label": "现代战争 S3 · 原版维尔丹斯克",
+      "scope": "2020 年维尔丹斯克大逃杀、夺金，同一局内完成。",
+      "timing": "第三赛季的 5 月更新开放地堡。2020-05-19 已有打开 11 号地堡并取走 MP7 的实机录像。",
+      "sources": [
+        "verdansk-tour",
+        "bunker11-first"
+      ]
+    },
+    "verdansk-metro-maintenance": {
+      "game": "warzone",
+      "season": "mw-s6",
+      "label": "现代战争 S6 · 原版维尔丹斯克",
+      "scope": "2020 年维尔丹斯克，市中心、国际机场地铁站和大坝旁的隐藏维修站。整条路线在同一局内完成。",
+      "timing": "官方于 2020-09-24 预告地铁，S6 于北京时间 09-29 开放，当日已有隐藏维修站的通关录像。",
+      "sources": [
+        "metro-verdansk-official",
+        "metro-s6-launch"
+      ]
+    },
+    "fn-infinite-s1": {
+      "game": "fortnite",
+      "label": "Infinite · 第 1 赛季",
+      "scope": "Infinite 赛季大逃杀",
+      "timing": "Epic 12 月 5 日发布补丁说明。44.00 维护在 12 月 6 日 00:55 UTC 完成。",
+      "sources": [
+        "fnInfinite",
+        "fnInfiniteLive"
+      ],
+      "image": "fnInfiniteArtwork"
+    },
+    "pubg-442-squad": {
+      "game": "pubg",
+      "label": "44.2 · THE SQUAD feat. IVE",
+      "scope": "PC，艾伦格军事基地",
+      "timing": "PC 任务于 12 月 2 日维护后开放，每周重置。北京时间 12 月 23 日 10:00 结束。",
+      "sources": [
+        "pubgSquad",
+        "pubg442Live"
+      ],
+      "image": "pubgStage"
+    }
+  },
+  "sources": {
+    "bfGuide": {
+      "title": "EA · 大逃杀入门指南「任务」",
+      "date": "2026-04-14",
+      "url": "https://www.ea.com/zh-hans/games/battlefield/redsec/news/battlefield-redsec-battle-royale-101"
+    },
+    "bfStart": {
+      "title": "EA · 禁区冲突首发公告",
+      "date": "2025-10-28",
+      "url": "https://www.ea.com/games/battlefield/news/community-update-introducing-redsec-battle-royale-gauntlet-and-portal"
+    },
+    "bfFirst": {
+      "title": "EA · 禁区冲突新手指南「大逃杀」",
+      "date": "2025-10-28",
+      "url": "https://www.ea.com/zh-hans/games/battlefield/redsec/news/redsec-new-player-guide"
+    },
+    "bfDisabled": {
+      "title": "EA · 第 3 赛季社区更新「Headhunter Mission Disabled」",
+      "date": "2026-06-18",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-community-update-whats-coming-in-the-final-phase-of-season-3"
+    },
+    "bfWet": {
+      "title": "EA · 第 3 赛季「湿活行动」收集活动",
+      "date": "2026-06-30",
+      "url": "https://www.ea.com/zh-hans/games/battlefield/redsec/news/season-3-high-value-target-event-bonus-path-guide"
+    },
+    "wzClassic": {
+      "title": "Activision · 维尔丹斯克五种合约指南",
+      "date": "2020-07-22",
+      "url": "https://blog.activision.com/call-of-duty/2020-07/Call-of-Duty-Warzone-Contracts-Tips-and-Tricks"
+    },
+    "wzContraband": {
+      "title": "Infinity Ward · 第四赛季补丁「Contraband Contract」",
+      "date": "2020-06-10",
+      "url": "https://www.infinityward.com/news/2020-06/MW_Patch_Notes_June_10"
+    },
+    "wzReload": {
+      "title": "使命召唤 · Blueprint Blitz 与违禁品合约奖励",
+      "date": "2021-07-11",
+      "url": "https://www.callofduty.com/blog/2021/07/season-four-reloaded-announcement-black-ops-cold-war-warzone"
+    },
+    "wzPacific": {
+      "title": "使命召唤 · 卡尔德拉「Contracts and Public Events」",
+      "date": "2021-11-30",
+      "url": "https://www.callofduty.com/blog/2021/11/call-of-duty-vanguard-warzone-caldera-season-one-map-intel"
+    },
+    "wzSab": {
+      "title": "使命召唤 · 卡尔德拉第 3 赛季「Sabotage」",
+      "date": "2022-04-26",
+      "url": "https://www.callofduty.com/blog/2022/04/call-of-duty-warzone-classified-arms-caldera-dig-site-peak-operation-monarch"
+    },
+    "wz2": {
+      "title": "使命召唤 · 11 月 16 日首发补丁「New Contracts」",
+      "date": "2022-11-16",
+      "url": "https://www.callofduty.com/patchnotes/2022/11/modern-warfare-ii-season-01-patch-notes-and-warzone-2-0-launch.html"
+    },
+    "wzBack": {
+      "title": "使命召唤 · 维尔丹斯克回归「Contracts」",
+      "date": "2025-03-26",
+      "url": "https://www.callofduty.com/blog/2025/03/call-of-duty-warzone-verdansk-map-return-intel-drop"
+    },
+    "wzSearch": {
+      "title": "使命召唤 · 第 4 赛季季中「Search & Destroy Contract」",
+      "date": "2025-06-26",
+      "url": "https://www.callofduty.com/blog/2025/06/call-of-duty-black-ops-6-warzone-zombies-season-four-reloaded"
+    },
+    "wzSearchPatch": {
+      "title": "使命召唤 · 第 4 赛季季中补丁与合约刷新圈数",
+      "date": "2025-07-01",
+      "url": "https://www.callofduty.com/patchnotes/2025/07/call-of-duty-bo6-warzone-season-04-reloaded-patch-notes"
+    },
+    "wzChamp24": {
+      "title": "使命召唤 · 乌兹克斯坦「Champion’s Quest」",
+      "date": "2024-01-17",
+      "url": "https://www.callofduty.com/patchnotes/2023/12/call-of-duty-mwiii-warzone-season-1-patch-notes.html"
+    },
+    "wzChamp26": {
+      "title": "使命召唤 · 6 月 24 日补丁「Champion’s Quest」",
+      "date": "2026-06-24",
+      "url": "https://www.callofduty.com/patchnotes/2026/06/call-of-duty-bo7-warzone-season-04-reloaded-patch-notes"
+    },
+    "wzChampFinish": {
+      "title": "使命召唤 · 冠军任务的终局条件与季中版日期",
+      "date": "2026-06-22",
+      "url": "https://www.callofduty.com/blog/2026/06/call-of-duty-black-ops-7-warzone-season-04-reloaded-announcement"
+    },
+    "wzChampMaps": {
+      "title": "使命召唤 · 冠军任务地图与通关奖励",
+      "date": "2026-06-02",
+      "url": "https://www.callofduty.com/blog/2026/06/call-of-duty-black-ops-7-warzone-season-04-announcement"
+    },
+    "wzNew": {
+      "title": "使命召唤 · MW4 第 1 赛季补丁「Contracts / Ground Ops」",
+      "date": "2026-11-05",
+      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes"
+    },
+    "wzNewSeason": {
+      "title": "使命召唤 · MW4 第 1 赛季上线时间与地面行动",
+      "date": "2026-11-02",
+      "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1"
+    },
+    "fnMap": {
+      "title": "Epic · v8.01「Buried Treasure」",
+      "date": "2019-03-06",
+      "url": "https://www.fortnite.com/news/patch-notes-v8-01?lang=en-US"
+    },
+    "fnBounty": {
+      "title": "Epic · 第 2 章第 5 赛季「Bars & Bounties」",
+      "date": "2020-12-02",
+      "url": "https://www.fortnite.com/news/fortnite-bars-and-bounties-in-season-5?lang=en-US"
+    },
+    "fnBoard": {
+      "title": "Epic · 第 4 章第 3 赛季「Work Wild」",
+      "date": "2023-06-09",
+      "url": "https://www.fortnite.com/news/whats-new-in-fortnite-battle-royale-chapter-4-season-3-wilds?lang=en-US"
+    },
+    "fnCapture": {
+      "title": "Epic · 第 4 章第 1 赛季「Claim Your Territory」",
+      "date": "2022-12-04",
+      "url": "https://www.fortnite.com/news/welcome-to-fortnite-battle-royale-chapter-4-season-1"
+    },
+    "fnTrain": {
+      "title": "Epic · 第 6 章第 2 赛季「Kane, Train & Automobiles」",
+      "date": "2025-02-21",
+      "url": "https://www.fortnite.com/news/run-amok-in-fortnite-battle-royale-chapter-6-season-2-lawless"
+    },
+    "ff33": {
+      "title": "Garena · OB33「New In-game Missions」",
+      "date": "2022-03-23",
+      "url": "https://ff.garena.com/en/article/655/"
+    },
+    "ff39": {
+      "title": "Garena · OB39「In-Match Quests」",
+      "date": "2023-03-21",
+      "url": "https://ff.garena.com/en/article/1120/"
+    },
+    "ff40": {
+      "title": "Garena · OB40「Color Cube Charge Up」",
+      "date": "2023-05-30",
+      "url": "https://ff.garena.com/en/article/1170/"
+    },
+    "ff50": {
+      "title": "Garena · OB50「Vending Machine / Hit List」",
+      "date": "2025-07-30",
+      "url": "https://ff.garena.com/en/article/1511/"
+    },
+    "season_1_california_resistance_mid_season_roadmap": {
+      "title": "Battlefield 6 and REDSEC Season 1 - California Resistance Mid-Season Roadmap",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/season-1-california-resistance-mid-season-roadmap",
+      "date": "2025-11-18"
+    },
+    "battlefield_6_game_update_1_2_2_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 1.2.2.0",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-2-0",
+      "date": "2026-03-13"
+    },
+    "battle_royale_solos_guide_tips_and_tricks": {
+      "title": "Battle Royale Solos Mode Guide",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battle-royale-solos-guide-tips-and-tricks",
+      "date": "2026-06-01"
+    },
+    "battlefield_6_game_update_1_3_3_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 1.3.3.0",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-3-3-0",
+      "date": "2026-06-26"
+    },
+    "battlefield_6_game_update_1_4_3_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 1.4.3.0",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-4-3-0",
+      "date": "2026-09-14"
+    },
+    "battlefield_season_4_update_event_guide": {
+      "title": "Enter Tidal Strike: Battlefield Season 4 Update and Event Guide",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-season-4-update-event-guide",
+      "date": "2026-09-14"
+    },
+    "battlefield_6_game_update_2_1_2_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 2.1.2.0",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-2-1-2-0",
+      "date": "2026-11-09"
+    },
+    "battlefield_rapid_royale_mode_guide": {
+      "title": "Rapid Royale Mode Guide: Inside Battlefield's Fastest Battle Royale",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-rapid-royale-mode-guide",
+      "date": "2026-10-09"
+    },
+    "Introducing_a_game_changing_FREE_TO_PLAY_experience_Call_of_Duty_Warzone": {
+      "title": "Introducing a game-changing FREE-TO-PLAY experience - Call of Duty®: Warzone",
+      "url": "https://blog.activision.com/uk/en/call-of-duty/2020-03/Introducing-a-game-changing-FREE-TO-PLAY-experience-Call-of-Duty-Warzone",
+      "date": "2020-03-09"
+    },
+    "Call_of_Duty_Warzone_Contracts_Most_Wanted": {
+      "title": "Call of Duty®: Warzone Contracts: Most Wanted",
+      "url": "https://blog.activision.com/call-of-duty/2020-04/Call-of-Duty-Warzone-Contracts-Most-Wanted",
+      "date": "2020-04-30"
+    },
+    "Season_Four_Reloaded": {
+      "title": "Season Four Reloaded",
+      "url": "https://blog.activision.com/call-of-duty/2020-06/Season-Four-Reloaded",
+      "date": "2020-06-29"
+    },
+    "Black_Ops_Cold_War_Warzone_Reveal_Operation_Know_Your_History_Live_in_Warzone": {
+      "title": "Operation Know Your History – Live in Warzone™",
+      "url": "https://blog.activision.com/call-of-duty/2020-08/Black-Ops-Cold-War-Warzone-Reveal-Operation-Know-Your-History-Live-in-Warzone",
+      "date": "2020-08-26"
+    },
+    "The_Operators_Guide_to_Trick_or_Treating_in_Warzone": {
+      "title": "The Operator’s Guide to Trick or Treating in Warzone™ During The Haunting of Verdansk",
+      "url": "https://www.callofduty.com/blog/2020/10/The-Operators-Guide-to-Trick-or-Treating-in-Warzone",
+      "date": "2020-10-19"
+    },
+    "prestige_primer_5_warzone_season_one_rebirth_island_event_guide": {
+      "title": "The Prestige Primer Episode 5: How to Complete Season One’s Rebirth Island Event in Warzone™",
+      "url": "https://www.callofduty.com/blog/2020/12/prestige-primer-5-warzone-season-one-rebirth-island-event-guide",
+      "date": "2020-12-18"
+    },
+    "Warzone_Mastery_Shipwreck_Missile_Silos_Zombies_Outbreak_Event": {
+      "title": "Warzone™ Mastery: Shipwreck, Missile Silos, and Zombies Outbreak Event",
+      "url": "https://www.callofduty.com/blog/2021/02/Warzone-Mastery-Shipwreck-Missile-Silos-Zombies-Outbreak-Event",
+      "date": "2021-02-25"
+    },
+    "prestige_primer_21_hunt_for_adler_call_of_duty_league_midseason_pack": {
+      "title": "The Prestige Primer Episode 21: Hunt for Adler Tips and Call of Duty League Midseason Pack Breakdown",
+      "url": "https://www.callofduty.com/blog/2021/04/prestige-primer-21-hunt-for-adler-call-of-duty-league-midseason-pack",
+      "date": "2021-04-23"
+    },
+    "warzone_nakatomi_plaza_survival_camps_guide": {
+      "title": "Call of Duty®: Warzone™: A Guide to Nakatomi Plaza, Survival Camps, and the CIA Outpost",
+      "url": "https://www.callofduty.com/blog/2021/05/warzone-nakatomi-plaza-survival-camps-guide",
+      "date": "2021-05-20"
+    },
+    "Prestige_Primer_26_Ground_Fall_Event_Double_XP": {
+      "title": "The Prestige Primer Episode 29: A Guide to Season Four’s Ground Fall Event",
+      "url": "https://www.callofduty.com/blog/2021/06/Prestige-Primer-26-Ground-Fall-Event-Double-XP",
+      "date": "2021-06-18"
+    },
+    "The_Numbers_Are_Coming_in_Season_Five_Reloaded_Heres_What_They_Mean_html": {
+      "title": "The Numbers Are Coming in Season Five Reloaded – Here’s What They Mean for Call of Duty®: Black Ops Cold War and Warzone™ on Sept. 9",
+      "url": "https://www.callofduty.com/blog/2021/09/The-Numbers-Are-Coming-in-Season-Five-Reloaded-Heres-What-They-Mean.html",
+      "date": "2021-09-02"
+    },
+    "vanguard_launch_pre_season_one_warzone_pacific_roadmap": {
+      "title": "Call of Duty®: Vanguard Begins the Biggest Year of Content Ever – Everything You Need to Know About Launch and the Road to Season One",
+      "url": "https://www.callofduty.com/blog/2021/10/vanguard-launch-pre-season-one-warzone-pacific-roadmap",
+      "date": "2021-10-28"
+    },
+    "call_of_duty_warzone_operation_flashback_mode_intel": {
+      "title": "Call of Duty®: Warzone™ Mode Intel — Operation: Flashback LTM",
+      "url": "https://www.callofduty.com/blog/2021/11/call-of-duty-warzone-operation-flashback-mode-intel",
+      "date": "2021-11-18"
+    },
+    "call_of_duty_festive_fervor_2021_gifts_bundles_deals_events_html": {
+      "title": "Call of Duty® Celebrates Festive Fervor with Limited-Time Event, Deals, and Holiday Gifts for All",
+      "url": "https://www.callofduty.com/blog/2021/12/call-of-duty-festive-fervor-2021-gifts-bundles-deals-events.html",
+      "date": "2021-12-13"
+    },
+    "call_of_duty_warzone_season_two_pois_caldera_nebula_v_tips": {
+      "title": "Ten Elite Strategies for Call of Duty®: Warzone™ Season Two’s New Areas and Mechanics",
+      "url": "https://www.callofduty.com/blog/2022/02/call-of-duty-warzone-season-two-pois-caldera-nebula-v-tips",
+      "date": "2022-02-14"
+    },
+    "call_of_duty_warzone_operation_monarch_limited_time_mode_guide": {
+      "title": "Operation Monarch in Call of Duty®: Warzone™: A Deep Dive into Surviving the Monsterverse Limited-Time Mode",
+      "url": "https://www.callofduty.com/blog/2022/05/call-of-duty-warzone-operation-monarch-limited-time-mode-guide",
+      "date": "2022-05-10"
+    },
+    "call_of_duty_warzone_fortunes_keep_new_caldera_map_guide": {
+      "title": "Fortune’s Keep and New Caldera — A Guide to the Call of Duty®: Warzone™ Mercenaries of Fortune Topography",
+      "url": "https://www.callofduty.com/blog/2022/06/call-of-duty-warzone-fortunes-keep-new-caldera-map-guide/",
+      "date": "2022-06-20"
+    },
+    "call_of_duty_warzone_season_five_caldera_last_stand_map_intel": {
+      "title": "Defend or Sabotage Caldera — A Guide to Call of Duty®: Warzone™ in Season: Last Stand",
+      "url": "https://www.callofduty.com/blog/2022/08/call-of-duty-warzone-season-five-caldera-last-stand-map-intel",
+      "date": "2022-08-22"
+    },
+    "call_of_duty_warzone_2_0_season_01_dmz_battle_royale_overview": {
+      "title": "Squad Up, Drop In! Call of Duty®: Warzone™ 2.0 Tactical Overview — New Features, DMZ, and More",
+      "url": "https://www.callofduty.com/blog/2022/11/call-of-duty-warzone-2-0-season-01-dmz-battle-royale-overview",
+      "date": "2022-11-14"
+    },
+    "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_02_Patch_Notes": {
+      "title": "Call of Duty®: Modern Warfare® II & Warzone™ Season 02 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2023/02/Call-of-Duty-Modern-Warfare-II-Warzone-2-Season-02-Patch-Notes",
+      "date": "2023-02-23"
+    },
+    "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_03_Patch_Notes_html": {
+      "title": "Call of Duty®: Modern Warfare® II & Warzone™ Season 03 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2023/04/Call-of-Duty-Modern-Warfare-II-Warzone-2-Season-03-Patch-Notes.html",
+      "date": "2023-04-25"
+    },
+    "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_04_Patch_Notes": {
+      "title": "Call of Duty®: Modern Warfare® II & Warzone™ Season 04 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2023/06/Call-of-Duty-Modern-Warfare-II-Warzone-2-Season-04-Patch-Notes",
+      "date": "2023-06-14"
+    },
+    "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_05_Patch_Notes": {
+      "title": "Call of Duty®: Modern Warfare® II & Warzone™ Season 05 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2023/08/Call-of-Duty-Modern-Warfare-II-Warzone-2-Season-05-Patch-Notes",
+      "date": "2023-08-02"
+    },
+    "Call_of_Duty_Modern_Warfare_II_Warzone_Season_06_Patch_Notes": {
+      "title": "Call of Duty®: Modern Warfare® II & Warzone™ Season 06 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2023/09/Call-of-Duty-Modern-Warfare-II-Warzone-Season-06-Patch-Notes",
+      "date": "2023-11-01"
+    },
+    "call_of_duty_mwiii_warzone_season_1_patch_notes": {
+      "title": "Call of Duty: Warzone Season 1 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2023/12/call-of-duty-mwiii-warzone-season-1-patch-notes",
+      "date": "2024-02-01"
+    },
+    "call_of_duty_mwiii_warzone_season_2_patch_notes": {
+      "title": "Call of Duty: Warzone Season 2 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2024/02/call-of-duty-mwiii-warzone-season-2-patch-notes",
+      "date": "2024-03-22"
+    },
+    "call_of_duty_mwiii_warzone_season_3_patch_notes": {
+      "title": "Call of Duty: Warzone Season 3 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2024/04/call-of-duty-mwiii-warzone-season-3-patch-notes",
+      "date": "2024-05-15"
+    },
+    "call_of_duty_mwiii_warzone_season_4_patch_notes": {
+      "title": "Call of Duty: Warzone Season 4 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2024/05/call-of-duty-mwiii-warzone-season-4-patch-notes",
+      "date": "2024-07-09"
+    },
+    "call_of_duty_mwiii_warzone_season_5_patch_notes": {
+      "title": "Call of Duty: Warzone Season 5 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2024/07/call-of-duty-mwiii-warzone-season-5-patch-notes",
+      "date": "2024-09-05"
+    },
+    "call_of_duty_mwiii_warzone_season_6_patch_notes": {
+      "title": "Call of Duty: Warzone Season 6 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2024/09/call-of-duty-mwiii-warzone-season-6-patch-notes",
+      "date": "2024-10-21"
+    },
+    "call_of_duty_bo6_warzone_season_01_patch_notes": {
+      "title": "Call of Duty: Warzone Season 01 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2024/11/call-of-duty-bo6-warzone-season-01-patch-notes",
+      "date": "2025-01-12"
+    },
+    "call_of_duty_bo6_warzone_season_01_patch_notes_turn167search3": {
+      "title": "Call of Duty: Warzone Season 02 Patch Notes",
+      "url": "https://www.callofduty.com/ko/patchnotes/2025/01/call-of-duty-bo6-warzone-season-01-patch-notes",
+      "date": "2025-03-11"
+    },
+    "call_of_duty_bo6_warzone_season_04_patch_notes": {
+      "title": "Call of Duty: Warzone Patch Season 04 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2025/05/call-of-duty-bo6-warzone-season-04-patch-notes",
+      "date": "2025-05-28"
+    },
+    "call_of_duty_black_ops_6_warzone_zombies_season_5_announcement": {
+      "title": "Call of Duty: Black Ops 6 and Call of Duty: Warzone Season 05: Heroes Hold the Line",
+      "url": "https://www.callofduty.com/blog/2025/07/call-of-duty-black-ops-6-warzone-zombies-season-5-announcement",
+      "date": "2025-07-29"
+    },
+    "call_of_duty_bo6_warzone_season_06_patch_notes": {
+      "title": "Call of Duty: Warzone Patch Season 06 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2025/10/call-of-duty-bo6-warzone-season-06-patch-notes",
+      "date": "2025-10-08"
+    },
+    "call_of_duty_bo7_warzone_season_01_reloaded_patch_notes": {
+      "title": "Call of Duty: Warzone Season 01 Reloaded Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2026/01/call-of-duty-bo7-warzone-season-01-reloaded-patch-notes",
+      "date": "2026-01-08"
+    },
+    "black_ops_7_black_ops_royale_battle_royale_deep_dive": {
+      "title": "Announcing Black Ops Royale: A Deep Dive into the Blackout-inspired Battle Royale, Free for All Players",
+      "url": "https://www.callofduty.com/blog/2026/03/black-ops-7-black-ops-royale-battle-royale-deep-dive",
+      "date": "2026-03-02"
+    },
+    "call_of_duty_bo7_warzone_season_03_patch_notes": {
+      "title": "Call of Duty: Warzone Season 03 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2026/04/call-of-duty-bo7-warzone-season-03-patch-notes",
+      "date": "2026-04-21"
+    },
+    "call_of_duty_bo7_warzone_season_05_patch_notes": {
+      "title": "Call of Duty: Warzone Season 05 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2026/07/call-of-duty-bo7-warzone-season-05-patch-notes",
+      "date": "2026-08-12"
+    },
+    "call_of_duty_bo7_warzone_season_06_patch_notes": {
+      "title": "Call of Duty: Warzone Season 06 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2026/09/call-of-duty-bo7-warzone-season-06-patch-notes",
+      "date": "2026-10-14"
+    },
+    "battlefield_6_game_update_1_1_3_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 1.1.3.0",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-1-3-0",
+      "date": "2025-12-05"
+    },
+    "battlefield_6_community_update_siege_of_vegas_incoming": {
+      "title": "Battlefield 6 - Community Update - Siege of Vegas Incoming",
+      "url": "https://www.ea.com/games/battlefield/news/battlefield-6-community-update-siege-of-vegas-incoming",
+      "date": "2026-09-30"
+    },
+    "ranked_battle_royale_season_4_update": {
+      "title": "REDSEC Ranked Battle Royale - Season 4 Update",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/ranked-battle-royale-season-4-update",
+      "date": "2026-07-09"
+    },
+    "warzone_caldera_sunset_html": {
+      "title": "Call of Duty: Warzone Caldera Sunset FAQ",
+      "url": "https://support.activision.com/content/atvi/support/web/en/articles/warzone-caldera-sunset.html",
+      "date": ""
+    },
+    "Season_Six_The_Haunting_of_Verdansk": {
+      "title": "Season Six Reloaded: The Haunting of Verdansk Descends Upon Warzone™ and Modern Warfare®",
+      "url": "https://www.callofduty.com/blog/2020/10/Season-Six-The-Haunting-of-Verdansk",
+      "date": "2020-10-22"
+    },
+    "Warzone_Containment_Protocol_Alert_4_15_21": {
+      "title": "Warzone: Containment Protocol Alert 04-15-21",
+      "url": "https://www.callofduty.com/blog/2021/04/Warzone-Containment-Protocol-Alert-4-15-21",
+      "date": "2021-04-15"
+    },
+    "80s_Action_Heroes_Rambo_and_John_McClane_across_Call_of_Duty": {
+      "title": "’80s Action Heroes Rambo and John McClane Make Their Explosive Debut across Call of Duty®",
+      "url": "https://www.callofduty.com/blog/2021/05/80s-Action-Heroes-Rambo-and-John-McClane-across-Call-of-Duty",
+      "date": "2021-05-17"
+    },
+    "warzone_wednesday_june_17_satellite_crash_sites_hijacked_gulag_dirt_bike_guide": {
+      "title": "Warzone Wednesday Special Edition — Satellite Crash Sites, Hijacked Gulag, and Dirt Bike Intel",
+      "url": "https://www.callofduty.com/blog/2021/06/warzone-wednesday-june-17-satellite-crash-sites-hijacked-gulag-dirt-bike-guide",
+      "date": "2021-06-17"
+    },
+    "call_of_duty_vanguard_season_one_pacific_warzone_battle_pass": {
+      "title": "Welcome to the Pacific — Everything You Need to Know About Call of Duty®: Vanguard Season One",
+      "url": "https://www.callofduty.com/blog/2021/12/call-of-duty-vanguard-season-one-pacific-warzone-battle-pass",
+      "date": "2021-12-06"
+    },
+    "call_of_duty_vanguard_warzone_season_two_multiplayer_zombies": {
+      "title": "Deploy with Armored War Machines in Call of Duty®: Vanguard and Warzone™ Season Two, Launching on February 14",
+      "url": "https://www.callofduty.com/blog/2022/02/call-of-duty-vanguard-warzone-season-two-multiplayer-zombies",
+      "date": "2022-02-08"
+    },
+    "call_of_duty_vanguard_warzone_mercenaries_of_fortune_season_four_reveal": {
+      "title": "Mercenaries of Fortune, the Fourth Season of Call of Duty®: Vanguard and Call of Duty®: Warzone™, Deploys on June 22",
+      "url": "https://www.callofduty.com/blog/2022/06/call-of-duty-vanguard-warzone-mercenaries-of-fortune-season-four-reveal",
+      "date": "2022-06-16"
+    },
+    "revival22": {
+      "url": "https://www.callofduty.com/blog/2022/07/call-of-duty-warzone-rebirth-of-the-dead-map-guide-intel",
+      "title": "Rebirth of the Dead · 重生岛亡者复苏指南",
+      "date": "2022-07-26"
+    },
+    "haunting25": {
+      "url": "https://www.callofduty.com/blog/2025/10/call-of-duty-black-ops-6-warzone-zombies-season-06/",
+      "title": "The Haunting · 2025 年第六赛季",
+      "date": "2025-10-07"
+    },
+    "y_modern_warfare_iii_warzone_wzm_season_6_haunting_returns_maps_modes_zombies_announcement": {
+      "title": "The Haunting Returns! Full Season 6 Reveal: Call of Duty: Modern Warfare III, Call of Duty: Warzone, and Call of Duty: Warzone Mobile",
+      "url": "https://www.callofduty.com/blog/2024/09/call-of-duty-modern-warfare-iii-warzone-wzm-season-6-haunting-returns-maps-modes-zombies-announcement",
+      "date": "2024-09-10"
+    },
+    "call_of_duty_modern_warfare_II_warzone_2_0_season_02_launch_ashika_maps_modes": {
+      "title": "Forge Your Path in Season 02 of Call of Duty®: Modern Warfare® II and Call of Duty® Warzone™ 2.0, Launching February 15",
+      "url": "https://www.callofduty.com/blog/2023/02/call-of-duty-modern-warfare-II-warzone-2-0-season-02-launch-ashika-maps-modes",
+      "date": "2023-02-08"
+    },
+    "call_of_duty_modern_warfare_II_warzone_season_06_haunting_multiplayer_modes_zombies": {
+      "title": "Announcing Call of Duty: Modern Warfare II and Call of Duty: Warzone Season 06: The Haunting",
+      "url": "https://www.callofduty.com/blog/2023/09/call-of-duty-modern-warfare-II-warzone-season-06-haunting-multiplayer-modes-zombies",
+      "date": "2023-09-21"
+    },
+    "call_of_duty_modern_warfare_iii_warzone_wzm_season_4_maps_modes_zombies_announcement": {
+      "title": "Massive Intel Drop: Call of Duty: Modern Warfare III, Call of Duty: Warzone, and Call of Duty: Warzone Mobile: Complete Season 4 Intel",
+      "url": "https://www.callofduty.com/blog/2024/05/call-of-duty-modern-warfare-iii-warzone-wzm-season-4-maps-modes-zombies-announcement",
+      "date": "2024-05-20"
+    },
+    "call_of_duty_warzone_verdansk_operators_alert": {
+      "title": "Call of Duty: Warzone: Verdansk Operators Alert! [UPDATING]",
+      "url": "https://www.callofduty.com/blog/2025/08/call-of-duty-warzone-verdansk-operators-alert",
+      "date": "2025-08-18"
+    },
+    "season_3_high_value_target_event_bonus_path_guide": {
+      "title": "Season 3 High-Value Target - Wet Work Event and Bonus Paths Guide",
+      "url": "https://www.ea.com/games/battlefield/news/season-3-high-value-target-event-bonus-path-guide",
+      "date": "2026-06-30"
+    },
+    "battlefield_6_game_update_1_3_2_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 1.3.2.0",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-3-2-0",
+      "date": "2026-06-05"
+    },
+    "battlefield_6_and_redsec_season_2_roadmap_everything_you_need_to_know": {
+      "title": "Battlefield 6 and REDSEC Season 2 Roadmap - Everything You Need to Know",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-and-redsec-season-2-roadmap-everything-you-need-to-know",
+      "date": "2026-02-12"
+    },
+    "battlefield_6_game_update_1_2_1_0": {
+      "title": "BATTLEFIELD 6 GAME UPDATE 1.2.1.0",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-1-0",
+      "date": "2026-02-13"
+    },
+    "season_2_nightfall_bonus_path_free_challenges_guide": {
+      "title": "Battlefield 6 and REDSEC Season 2 Nightfall Event and Bonus Path Guide",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/season-2-nightfall-bonus-path-free-challenges-guide",
+      "date": "2026-03-17"
+    },
+    "call_of_duty_bo7_warzone_season_01_patch_notes": {
+      "title": "Call of Duty: Warzone Season 01 Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2025/12/call-of-duty-bo7-warzone-season-01-patch-notes",
+      "date": "2025-12-16"
+    },
+    "call_of_duty_bo7_warzone_season_02_reloaded_patch_notes": {
+      "title": "Call of Duty: Warzone Season 02 Reloaded Patch Notes",
+      "url": "https://www.callofduty.com/patchnotes/2026/03/call-of-duty-bo7-warzone-season-02-reloaded-patch-notes",
+      "date": "2026-03-10"
+    },
+    "call_of_duty_black_ops_7_warzone_season_05_announcement": {
+      "title": "Call of Duty: Black Ops 7 and Call of Duty: Warzone Season 05 Content Drop: Full Details",
+      "url": "https://www.callofduty.com/blog/2026/07/call-of-duty-black-ops-7-warzone-season-05-announcement",
+      "date": "2026-07-13"
+    },
+    "call_of_duty_black_ops_7_warzone_season_6_the_haunting_announcement": {
+      "title": "Call of Duty: Black Ops 7 and Call of Duty: Warzone Season 06 Content Drop: The Haunting",
+      "url": "https://www.callofduty.com/blog/2026/09/call-of-duty-black-ops-7-warzone-season-6-the-haunting-announcement",
+      "date": "2026-09-08"
+    },
+    "champ22": {
+      "url": "https://www.callofduty.com/patchnotes/2022/12/call-of-duty---modern-warfare-ii-and-warzone--2-0-season-01-relo",
+      "title": "Modern Warfare II / Warzone 2.0 · Season 01 Reloaded",
+      "date": "2022-12-14"
+    },
+    "redacted26": {
+      "url": "https://www.callofduty.com/patchnotes/2026/02/call-of-duty-bo7-warzone-season-02-patch-notes",
+      "title": "Black Ops 7 / Warzone · Season 02 Patch Notes",
+      "date": "2026-03-03"
+    },
+    "call_of_duty_modern_warfare_iii_warzone_season_1_reloaded_multiplayer_zombies_content": {
+      "title": "Call of Duty: Modern Warfare III and Call of Duty: Warzone Season 1 Reloaded Content Drop: What You Need to Know",
+      "url": "https://www.callofduty.com/blog/2024/01/call-of-duty-modern-warfare-iii-warzone-season-1-reloaded-multiplayer-zombies-content",
+      "date": "2024-01-09"
+    },
+    "call_of_duty_modern_warfare_iii_warzone_season_2_announcement": {
+      "title": "Prepare for a Colossal Content Drop: Modern Warfare III and Call of Duty: Warzone Season 2 Is Here: Read on for Complete Intel!",
+      "url": "https://www.callofduty.com/blog/2024/02/call-of-duty-modern-warfare-iii-warzone-season-2-announcement",
+      "date": "2024-02-01"
+    },
+    "wzUrz23": {
+      "url": "https://news.xbox.com/en-us/2023/12/06/how-raven-software-created-urzikstan-the-definitive-call-of-duty-warzone-map/",
+      "title": "Xbox Wire · Raven Software 访谈：乌兹克斯坦",
+      "date": "2023-12-06"
+    },
+    "battlefield_season_5_roadmap": {
+      "title": "Season 5 Roadmap: The Siege of Vegas Begins",
+      "url": "https://www.ea.com/games/battlefield/redsec/news/battlefield-season-5-roadmap",
+      "date": "2026-10-09"
+    },
+    "verdansk-tour": {
+      "title": "Activision · 初代维尔丹斯克地图导览",
+      "url": "https://blog.activision.com/call-of-duty/2020-03/Warzone-A-Quick-Tour-of-Verdansk",
+      "date": "2020-03-10"
+    },
+    "verdansk-stadium": {
+      "title": "Activision · 第五赛季开放体育场及各楼层导览",
+      "url": "https://blog.activision.com/call-of-duty/2020-08/Warzone-Stadium-Verdansk",
+      "date": "2020-08-05"
+    },
+    "ghost-removal": {
+      "title": "Raven 第二赛季补丁 · Charlie INTEL 同期转载（移除 Intel Missions）",
+      "url": "https://www.charlieintel.com/call-of-duty-warzone/warzone-feb-24-patch-notes-season-2-85247/",
+      "date": "2021-02-24",
+      "kind": "patch-archive"
+    },
+    "stadium-removal": {
+      "title": "Dexerto · 冷战第二赛季实地复查停车层及机房",
+      "url": "https://www.dexerto.com/call-of-duty/how-to-access-warzone-stadiums-legendary-loot-rooms-without-a-key-1523517/",
+      "date": "2021-02-28",
+      "kind": "playthrough"
+    },
+    "stadium-guide": {
+      "title": "COD Tracker · 2020 年体育场蓝卡、电脑、密码及全队蓝图实测",
+      "url": "https://tracker.gg/warzone/articles/modern-warfare-warzone-stadium-easter-egg",
+      "date": "2020-08-09",
+      "kind": "playthrough"
+    },
+    "stadium-video": {
+      "title": "Geeky Pastimes · 初版体育场完整解谜录像",
+      "url": "https://www.youtube.com/watch?v=AKTLpCwKRKY",
+      "date": "2020-08-06",
+      "kind": "playthrough"
+    },
+    "ghost-towers": {
+      "title": "Gamepur · 三座无线电塔的同局条件",
+      "url": "https://www.gamepur.com/guides/all-the-lost-team-intel-mission-locations-in-call-of-duty-warzone",
+      "kind": "playthrough"
+    },
+    "ghost-guide-fractured": {
+      "title": "COD Tracker · Fractured 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s4-w1-fractured-intel-mission",
+      "date": "2020-06-16",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-fractured": {
+      "title": "MeinMMO · Fractured 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-woche-1-loest-gespalten/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-hunting-the-enemy": {
+      "title": "COD Tracker · Hunting the Enemy 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s4-w2-hunting-the-enemy-intel-mission",
+      "date": "2020-06-23",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-hunting-the-enemy": {
+      "title": "MeinMMO · Hunting the Enemy 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-jagd-auf-den-feind/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-hidden-cargo": {
+      "title": "COD Tracker · Hidden Cargo 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s4-w3-hidden-cargo-intel-mission",
+      "date": "2020-07-07",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-hidden-cargo": {
+      "title": "MeinMMO · Hidden Cargo 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-woche-3/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-new-perspectives": {
+      "title": "COD Tracker · New Perspectives 逐步实机图与 XP",
+      "url": "https://tracker.gg/modern-warfare/articles/warzone-s4-w4-new-perspectives-intel-mission",
+      "date": "2020-07-21",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-new-perspectives": {
+      "title": "MeinMMO · New Perspectives 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-woche-4-neue-perspektiven/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-the-lost-team": {
+      "title": "COD Tracker · The Lost Team 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s5-w1-the-lost-team-intel-mission",
+      "date": "2020-08-06",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-the-lost-team": {
+      "title": "MeinMMO · The Lost Team 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-teil-5/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-old-wounds": {
+      "title": "COD Tracker · Old Wounds 逐步实机图与 XP",
+      "url": "https://tracker.gg/modern-warfare/articles/warzone-s5-w2-old-wounds-intel-mission",
+      "date": "2020-08-25",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-old-wounds": {
+      "title": "MeinMMO · Old Wounds 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-intel-season-5-woche-2/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-sins-of-the-father": {
+      "title": "COD Tracker · Sins of the Father 逐步实机图与 XP",
+      "url": "https://tracker.gg/modern-warfare/articles/warzone-s5-w3-sins-of-the-father-intel-mission",
+      "date": "2020-09-09",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-sins-of-the-father": {
+      "title": "MeinMMO · Sins of the Father 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-season-5-woche-3/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-new-threats": {
+      "title": "COD Tracker · New Threats 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s5-w4-new-threats-intel-mission",
+      "date": "2020-09-23",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-new-threats": {
+      "title": "MeinMMO · New Threats 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-season-5-teil-4-neue-gefahren/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-secret-trails": {
+      "title": "COD Tracker · Secret Trails 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s6-secret-trails-intel-mission",
+      "date": "2020-10-01",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-secret-trails": {
+      "title": "MeinMMO · Secret Trails 目标与结算记录",
+      "url": "https://mein-mmo.de/cod-warzone-geheimdaten-season-6-teil-1/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-tighten-the-noose": {
+      "title": "COD Tracker · Tighten the Noose 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-s6-tighten-the-noose-intel-mission-2",
+      "date": "2020-10-20",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-tighten-the-noose": {
+      "title": "PC Gamer · Tighten the Noose 点位与结局记录",
+      "url": "https://www.pcgamer.com/tighten-the-noose-intel-warzone/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-outside-influence": {
+      "title": "COD Tracker · Outside Influence 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-outside-influence-intel-mission-guide",
+      "date": "2020-12-19",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-outside-influence": {
+      "title": "Charlie INTEL · Outside Influence 点位与结局记录",
+      "url": "https://www.charlieintel.com/call-of-duty-warzone/warzone-intel-guide-outside-influence-73934/",
+      "kind": "playthrough"
+    },
+    "ghost-guide-the-war-room": {
+      "title": "COD Tracker · The War Room 逐步实机图与 XP",
+      "url": "https://tracker.gg/warzone/articles/warzone-the-war-room-intel-mission-guide",
+      "date": "2020-12-19",
+      "kind": "playthrough"
+    },
+    "ghost-crosscheck-the-war-room": {
+      "title": "Charlie INTEL · The War Room 点位与结局记录",
+      "url": "https://www.charlieintel.com/call-of-duty-warzone/warzone-intel-guide-the-war-room-new-cutscene-73954/",
+      "kind": "playthrough"
+    },
+    "stadium-two-cards": {
+      "title": "当年玩家录像 · 只有两张卡时如何补齐缺失的数字",
+      "url": "https://www.youtube.com/watch?v=5qzr4zi6c3I",
+      "kind": "playthrough"
+    },
+    "stadium-suite": {
+      "title": "Dexerto · 320 套房的三块情报板与 P2-16 电脑",
+      "url": "https://www.dexerto.com/call-of-duty/how-to-complete-warzones-sins-of-the-father-intel-mission-1418640/",
+      "date": "2020-09-12",
+      "kind": "playthrough"
+    },
+    "bunker11-first": {
+      "title": "2020 年 5 月 19 日通关录像 · 接电话、开门和领取 MP7",
+      "url": "https://www.youtube.com/watch?v=NBgJLm_Utbk",
+      "date": "2020-05-19",
+      "kind": "playthrough"
+    },
+    "bunker11-phones": {
+      "title": "Gamer Tweak · 原版 0–9 号电话逐点截图",
+      "url": "https://gamertweak.com/cod-warzone-all-morse-code-phone-location-guide/",
+      "date": "2020-05-21",
+      "kind": "playthrough"
+    },
+    "bunker11-activation": {
+      "title": "Attack of the Fanboy · 起始电话地图与小队蓝图解锁",
+      "url": "https://attackofthefanboy.com/guides/call-of-duty-warzone-how-to-open-bunker-11-and-get-mud-dauber-mp7/",
+      "date": "2020-05-25",
+      "kind": "playthrough"
+    },
+    "bunker11-mud": {
+      "title": "Dexerto · 俄语报数、地堡位置与 Mud Drauber 蓝图",
+      "url": "https://www.dexerto.com/call-of-duty/how-to-unlock-warzones-secret-weapon-blueprint-from-bunker-11-1368665/",
+      "date": "2020-05-20",
+      "kind": "playthrough"
+    },
+    "metro-verdansk-official": {
+      "title": "Activision · 维尔丹斯克地铁站布局和首发线路图",
+      "url": "https://blog.activision.com/call-of-duty/2020-09/Warzone-Mastery-Verdansk-Subway-System-Metro",
+      "date": "2020-09-24"
+    },
+    "metro-s6-launch": {
+      "title": "Activision · 《现代战争》第六赛季开放时间及地铁系统",
+      "url": "https://blog.activision.com/call-of-duty/2020-09/Warzone-Subway-System-Return-of-Farah-and-Nikolai-Highlight-a-packed-Season-Six-of-Modern-Warfare",
+      "date": "2020-09-28"
+    },
+    "metro-firebrand-video": {
+      "title": "Geeky Pastimes · 首日隐藏维修站与 Firebrand 蓝图录像",
+      "url": "https://www.youtube.com/watch?v=3vGv1eK8Z_8",
+      "date": "2020-09-29",
+      "kind": "playthrough"
+    },
+    "metro-firebrand-paintings": {
+      "title": "《华盛顿邮报》实机复盘 · 画作位置、数字拆分与维修列车",
+      "url": "https://www.washingtonpost.com/video-games/tips/warzone-loot-subway-easter-egg/",
+      "date": "2020-10-14",
+      "kind": "playthrough"
+    },
+    "metro-firebrand-route": {
+      "title": "GamesRadar+ · 市政厅图解、维修站领奖与回程",
+      "url": "https://www.gamesradar.com/warzone-firebrand-bruen-subway-metro-puzzle/",
+      "kind": "playthrough"
+    },
+    "metro-airport-room": {
+      "title": "Gamepur · 机场站格位、操作室与列车到站提示",
+      "url": "https://www.gamepur.com/guides/how-to-unlock-the-subway-easter-egg-in-warzone-and-get-the-firebrand-blueprint",
+      "date": "2020-09-30",
+      "kind": "playthrough"
+    },
+    "fnInfinite": {
+      "title": "Epic · Fortnite Infinite 44.00 更新说明",
+      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "date": "2026-12-05"
+    },
+    "fnInfiniteLive": {
+      "title": "Epic Games 服务状态 · 44.00 维护完成",
+      "url": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+      "date": "2026-12-06"
+    },
+    "pubgSquad": {
+      "title": "KRAFTON · THE SQUAD feat.IVE 场景和 RENEGADE 任务",
+      "url": "https://pubg.com/zh-cn/news/11404",
+      "date": "2026-12-01"
+    },
+    "pubg442Live": {
+      "title": "KRAFTON · 44.2 PC 实装公告",
+      "url": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+      "date": "2026-12-02"
+    }
+  },
+  "images": {
+    "redsec": {
+      "path": "assets/br-missions/redsec.webp",
+      "original": "https://drop-assets.ea.com/images/hgYF42QT3Efq1o1YLO8Gy/80cfa1149882a06f08cbf29b732b0a7a/RS_Screenshot_Action03_M3A3Bradley_1920x1080_NoLogo.png",
+      "source": "bfGuide",
+      "caption": "EA 大逃杀指南「任务」章节配图"
+    },
+    "fortnite": {
+      "path": "assets/br-missions/fortnite.webp",
+      "original": "https://cdn2.unrealengine.com/fortnite-claiming-poi-banners-1900x600-38ee4ade6d60.jpg",
+      "source": "fnCapture",
+      "caption": "Epic 地点占领与小队旗帜示意图"
+    },
+    "train": {
+      "path": "assets/br-missions/fortnite-train.webp",
+      "original": "https://cdn2.unrealengine.com/fortnite-battle-royale-lawless-armored-train-1920x1080-92d4d1a47731.jpg",
+      "source": "fnTrain",
+      "caption": "Epic 装甲列车宣传图"
+    },
+    "ff33": {
+      "path": "assets/ff-patches/655-04.jpg",
+      "original": "https://cdn.wildflamestudio.com/common/web_event/aswqooiwd/1ae86/en/4.jpg",
+      "source": "ff33",
+      "caption": "Garena OB33 章节图，同时展示团竞四杀与 BR 局内任务"
+    },
+    "ff39": {
+      "path": "assets/ff-patches/1120-04.jpg",
+      "original": "https://lh3.googleusercontent.com/UOCc3VE00oumzCnG7WLyYp1XhZ4aQD7dC6RxVHkP0uvBAA-y4wUF9af9f0nWhLWkbu5IvsUtOgNCWwr4MqS6HHyQanfS6h1ljsDaOe4RDmVSTthVpKowiFwKS7RLjZjISuYbvA8S80lmjbd1b_Xiej8",
+      "source": "ff39",
+      "caption": "Garena OB39 对局任务触发空投雨的示意图"
+    },
+    "supply-run": {
+      "path": "assets/br-missions/warzone-supply-run.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/WZ-Contracts-Supply-Run_Updated.jpg",
+      "source": "wzClassic",
+      "caption": "Activision 初代战区「补给奔袭」合约配图"
+    },
+    "most-wanted": {
+      "path": "assets/br-missions/warzone-most-wanted.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/WZ-Contracts-Most-Wanted.jpg",
+      "source": "wzClassic",
+      "caption": "Activision 初代战区「头号通缉」合约配图"
+    },
+    "bounty": {
+      "path": "assets/br-missions/warzone-bounty.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/WZ-Contracts-Bounty.jpg",
+      "source": "wzClassic",
+      "caption": "Activision 初代战区「悬赏」合约配图"
+    },
+    "recon": {
+      "path": "assets/br-missions/warzone-recon.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/WZ-Contracts-Recon.jpg",
+      "source": "wzClassic",
+      "caption": "Activision 初代战区「侦察」合约配图"
+    },
+    "scavenger": {
+      "path": "assets/br-missions/warzone-scavenger.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/WZ-Contracts-Scavenger.jpg",
+      "source": "wzClassic",
+      "caption": "Activision 初代战区「拾荒者」合约配图"
+    },
+    "archive-1f72608eeed": {
+      "path": "assets/br-missions/archive-1f72608eeed.webp",
+      "source": "bfGuide",
+      "original": "https://drop-assets.ea.com/images/2FeaLMMXS6u9a6V3Jn1Fqw/1ffe2c5db9cc52e880138722a7c9518a/Redsec-BRMode-16x9.png?im=AspectCrop=(16,9),xPosition=0.4083333333333333,yPosition=0.5",
+      "caption": "官方资料配图 · 禁区冲突 · S1（2025）"
+    },
+    "archive-36e7a86ae4f": {
+      "path": "assets/br-missions/archive-36e7a86ae4f.webp",
+      "source": "season_1_california_resistance_mid_season_roadmap",
+      "original": "https://drop-assets.ea.com/images/6cldFmFVRAcMUtlei8I5pV/555fc787abfeb98002fecde6dd1025c4/BF6-CaliforniaResistance-LeadImage-16x9.jpg",
+      "caption": "官方资料配图 · 禁区冲突 · S1（2025）"
+    },
+    "archive-b1620e19847": {
+      "path": "assets/br-missions/archive-b1620e19847.webp",
+      "source": "battlefield_6_game_update_1_1_3_0",
+      "original": "https://drop-assets.ea.com/images/38VKpcXrOveQYgwQCAwK4g/54f5b88e009f71e440062480a90f392e/BF6-CMTY-Thumb-1130.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
+      "caption": "官方资料配图 · 禁区冲突 · S1（2025）"
+    },
+    "archive-f2cc01f4f09": {
+      "path": "assets/br-missions/archive-f2cc01f4f09.webp",
+      "source": "battlefield_season_4_update_event_guide",
+      "original": "https://drop-assets.ea.com/images/13Q4QGHiidB71HGZGnLYwX/c2e02701f3eb4eecdd4b10fe7f201f3f/BF6_S4B3_LeadImage_3840x2160_NoLogo.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
+      "caption": "官方资料配图 · 禁区冲突 · S4（2026）"
+    },
+    "archive-f74bc6cf90c": {
+      "path": "assets/br-missions/archive-f74bc6cf90c.webp",
+      "source": "battlefield_rapid_royale_mode_guide",
+      "original": "https://drop-assets.ea.com/images/4HZPkpPjpJKZFIG35QRfAo/d1d1337352e3c76975617f726d8ab28b/BF6_S5B1_Vista_VegasStrip_03_1920x1080_NoLogo.jpg?im=AspectCrop=(16,9),xPosition=0.4427083333333333,yPosition=0.4703703703703704",
+      "caption": "官方资料配图 · 禁区冲突 · S5（2026）"
+    },
+    "archive-4300d71c654": {
+      "path": "assets/br-missions/archive-4300d71c654.webp",
+      "source": "battlefield_6_game_update_2_1_2_0",
+      "original": "https://drop-assets.ea.com/images/2sTmHZwOKmw3knuKleHeIg/1f36889b2b59fbc58268588e097a9925/BF6-CMTY-U2120-KJ281026-EN.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
+      "caption": "官方资料配图 · 禁区冲突 · S5（2026）"
+    },
+    "archive-466f0e33027": {
+      "path": "assets/br-missions/archive-466f0e33027.webp",
+      "source": "Black_Ops_Cold_War_Warzone_Reveal_Operation_Know_Your_History_Live_in_Warzone",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/WZ-LTM-Tout-Updated.jpg",
+      "caption": "官方资料配图 · 现代战争 2019 · S5（2020）"
+    },
+    "archive-71d39b3eeee": {
+      "path": "assets/br-missions/archive-71d39b3eeee.webp",
+      "source": "battlefield_6_and_redsec_season_2_roadmap_everything_you_need_to_know",
+      "original": "https://drop-assets.ea.com/images/25Cclj6Qqg7K7yaeAm5iYK/d0f6a4202d5b7602a334f187b5c90c84/bf6-s2-feat-img.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
+      "caption": "官方资料配图 · 禁区冲突 · S2（2026）"
+    },
+    "archive-2d9e4656f3e": {
+      "path": "assets/br-missions/archive-2d9e4656f3e.webp",
+      "source": "battlefield_6_game_update_1_3_2_0",
+      "original": "https://drop-assets.ea.com/images/78Kr91WghFRw1Q9OHucYC0/ff0269bd6d55979b1d1c72d7133f64d1/CMTY-KJP020626-EN.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
+      "caption": "官方资料配图 · 禁区冲突 · S3（2026）"
+    },
+    "archive-f0188fa614a": {
+      "path": "assets/br-missions/archive-f0188fa614a.webp",
+      "source": "The_Operators_Guide_to_Trick_or_Treating_in_Warzone",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/WZ-Trick-or-Treat-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 2019 · S6（2020）"
+    },
+    "archive-38394ce08f6": {
+      "path": "assets/br-missions/archive-38394ce08f6.webp",
+      "source": "Warzone_Mastery_Shipwreck_Missile_Silos_Zombies_Outbreak_Event",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/WZ-S2-Zombies-Outbreak-Event-POIs-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S2（2021）"
+    },
+    "archive-12d02fe1398": {
+      "path": "assets/br-missions/archive-12d02fe1398.webp",
+      "source": "prestige_primer_21_hunt_for_adler_call_of_duty_league_midseason_pack",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/rank-up-report/Prestige-Primer-Ep21-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S3（2021）"
+    },
+    "archive-eea9ee2a32e": {
+      "path": "assets/br-missions/archive-eea9ee2a32e.webp",
+      "source": "warzone_nakatomi_plaza_survival_camps_guide",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/WZ-Nakatomi-Survival-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S3（2021）"
+    },
+    "archive-474d9188350": {
+      "path": "assets/br-missions/archive-474d9188350.webp",
+      "source": "warzone_wednesday_june_17_satellite_crash_sites_hijacked_gulag_dirt_bike_guide",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/WZ-WW008-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S4（2021）"
+    },
+    "archive-903bc50520c": {
+      "path": "assets/br-missions/archive-903bc50520c.webp",
+      "source": "The_Numbers_Are_Coming_in_Season_Five_Reloaded_Heres_What_They_Mean_html",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/bocw/BOCW-S5R-Announcement-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S5（2021）"
+    },
+    "archive-9e0fffeba9f": {
+      "path": "assets/br-missions/archive-9e0fffeba9f.webp",
+      "source": "vanguard_launch_pre_season_one_warzone_pacific_roadmap",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/vgd/VGD-WZ-THE-ROAD-TO-SEASON-ONE-TOUT.jpeg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S6（2021）"
+    },
+    "archive-9f64927794c": {
+      "path": "assets/br-missions/archive-9f64927794c.webp",
+      "source": "call_of_duty_festive_fervor_2021_gifts_bundles_deals_events_html",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/vgd/AGB-VGD-S1-Festive-Fervor-TOUT-FINAL.jpg",
+      "caption": "官方资料配图 · 先锋 · S1（2021–22）"
+    },
+    "archive-40295b32338": {
+      "path": "assets/br-missions/archive-40295b32338.webp",
+      "source": "call_of_duty_warzone_season_two_pois_caldera_nebula_v_tips",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/VGD-WZ-S2-POIS-TOUT.jpg",
+      "caption": "官方资料配图 · 先锋 · S2（2022）"
+    },
+    "archive-1b68a9878ed": {
+      "path": "assets/br-missions/archive-1b68a9878ed.webp",
+      "source": "call_of_duty_warzone_operation_monarch_limited_time_mode_guide",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/COD-WZ-VGD-OPERATION-MONARCH-TOUT-HERO.jpg",
+      "caption": "官方资料配图 · 先锋 · S3（2022）"
+    },
+    "archive-1303759f67a": {
+      "path": "assets/br-missions/archive-1303759f67a.webp",
+      "source": "call_of_duty_warzone_fortunes_keep_new_caldera_map_guide",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/VGD-WZ-MOF-WARZONE-GUIDE-TOUT.jpg",
+      "caption": "官方资料配图 · 先锋 · S4（2022）"
+    },
+    "archive-ac06359ff55": {
+      "path": "assets/br-missions/archive-ac06359ff55.webp",
+      "source": "call_of_duty_vanguard_warzone_mercenaries_of_fortune_season_four_reveal",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/vgd/VGD-MERCENARIES-OF-FORTUNE-ANNOUNCE-TOUT-FINAL.jpg",
+      "caption": "官方资料配图 · 先锋 · S4（2022）"
+    },
+    "archive-6baa85c5dca": {
+      "path": "assets/br-missions/archive-6baa85c5dca.webp",
+      "source": "call_of_duty_warzone_season_five_caldera_last_stand_map_intel",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/vgd/VGD-S5-LAST-STAND-WZ-TOUT.jpg",
+      "caption": "官方资料配图 · 先锋 · S5（2022）"
+    },
+    "archive-66cd0dfcb8f": {
+      "path": "assets/br-missions/archive-66cd0dfcb8f.webp",
+      "source": "Season_Six_The_Haunting_of_Verdansk",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw-wz/WZ-Zombie-Royale-003.jpg",
+      "caption": "官方资料配图 · 现代战争 2019 · S6（2020）"
+    },
+    "archive-31fff548d28": {
+      "path": "assets/br-missions/archive-31fff548d28.webp",
+      "source": "call_of_duty_warzone_2_0_season_01_dmz_battle_royale_overview",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/WZ2-S01-DMZ-TACTICS-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 II · S1（2022–23）"
+    },
+    "archive-77a89fef292": {
+      "path": "assets/br-missions/archive-77a89fef292.webp",
+      "source": "call_of_duty_modern_warfare_II_warzone_2_0_season_02_launch_ashika_maps_modes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mwii/MWII-S02-ANNOUNCEMENT-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 II · S2（2023）"
+    },
+    "archive-67eb3586dea": {
+      "path": "assets/br-missions/archive-67eb3586dea.webp",
+      "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_04_Patch_Notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/hero/mwii/2023/season_04/MWII-S04-PATCHNOTES-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 II · S4（2023）"
+    },
+    "archive-f0a4bfb30ea": {
+      "path": "assets/br-missions/archive-f0a4bfb30ea.webp",
+      "source": "Call_of_Duty_Modern_Warfare_II_Warzone_Season_06_Patch_Notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/hero/mwii/2023/season_06/Season_06.jpg",
+      "caption": "官方资料配图 · 现代战争 II · S6（2023）"
+    },
+    "archive-aa30ba4a63f": {
+      "path": "assets/br-missions/archive-aa30ba4a63f.webp",
+      "source": "call_of_duty_mwiii_warzone_season_3_patch_notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/hero/mw3/s3/S3-PN-WZ.jpg",
+      "caption": "官方资料配图 · 现代战争 III · S3（2024）"
+    },
+    "archive-40a488cad2c": {
+      "path": "assets/br-missions/archive-40a488cad2c.webp",
+      "source": "call_of_duty_modern_warfare_iii_warzone_wzm_season_4_maps_modes_zombies_announcement",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mwiii/MWIII-S4-ANNOUNCEMENT-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 III · S4（2024）"
+    },
+    "archive-5596bd19574": {
+      "path": "assets/br-missions/archive-5596bd19574.webp",
+      "source": "call_of_duty_mwiii_warzone_season_5_patch_notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mwiii/wz/season-5/S5-PN-WZ_(1).jpg",
+      "caption": "官方资料配图 · 现代战争 III · S5（2024）"
+    },
+    "archive-0ea14517ea1": {
+      "path": "assets/br-missions/archive-0ea14517ea1.webp",
+      "source": "y_modern_warfare_iii_warzone_wzm_season_6_haunting_returns_maps_modes_zombies_announcement",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mwiii/MWIII-S6-ANNOUNCEMENT-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 III · S6（2024）"
+    },
+    "archive-3efa2330685": {
+      "path": "assets/br-missions/archive-3efa2330685.webp",
+      "source": "call_of_duty_bo6_warzone_season_01_patch_notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/bo6/wz/s01/WZ-SEASON-01-PATCH-NOTES.jpg",
+      "caption": "官方资料配图 · 黑色行动 6 · S1（2024–25）"
+    },
+    "archive-5fa4f221d49": {
+      "path": "assets/br-missions/archive-5fa4f221d49.webp",
+      "source": "wzBack",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw-wz/bo6-s03-verdansk/return-to-verdansk/BO6-WZ-SEASON-03-RETURNTOVERDANSK-TOUT.webp",
+      "caption": "官方资料配图 · 黑色行动 6 · S3（2025）"
+    },
+    "archive-5331e686214": {
+      "path": "assets/br-missions/archive-5331e686214.webp",
+      "source": "call_of_duty_black_ops_6_warzone_zombies_season_5_announcement",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/bo6/season-05/BO6-S05-ANNOUNCEMENT-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 6 · S5（2025）"
+    },
+    "archive-df03d8bf012": {
+      "path": "assets/br-missions/archive-df03d8bf012.webp",
+      "source": "call_of_duty_bo7_warzone_season_01_patch_notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/bo7/wz/s01/BO7-S01_PATCHNOTES-WZ.jpg",
+      "caption": "官方资料配图 · 黑色行动 7 · S1（2025–26）"
+    },
+    "archive-f3a242fa560": {
+      "path": "assets/br-missions/archive-f3a242fa560.webp",
+      "source": "black_ops_7_black_ops_royale_battle_royale_deep_dive",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/bo7/black/BO7-SO2R-BLACK-OPS-ROYALE-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 7 · S2（2026）"
+    },
+    "archive-36b59044429": {
+      "path": "assets/br-missions/archive-36b59044429.webp",
+      "source": "call_of_duty_bo7_warzone_season_05_patch_notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/bo7/wz/s05/WZ-S05-PATCH-NOTES-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 7 · S5（2026）"
+    },
+    "archive-f98a4da9e63": {
+      "path": "assets/br-missions/archive-f98a4da9e63.webp",
+      "source": "call_of_duty_bo7_warzone_season_06_patch_notes",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/bo7/wz/s06/WZ-SEASON-06-PATCH-NOTES.jpg",
+      "caption": "官方资料配图 · 黑色行动 7 · S6（2026）"
+    },
+    "archive-98507912ded": {
+      "path": "assets/br-missions/archive-98507912ded.webp",
+      "source": "prestige_primer_5_warzone_season_one_rebirth_island_event_guide",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/rank-up-report/Prestige-Primer-Ep5-TOUT.jpg",
+      "caption": "官方资料配图 · 黑色行动 冷战 · S1（2020–21）"
+    },
+    "archive-4c104c4670e": {
+      "path": "assets/br-missions/archive-4c104c4670e.webp",
+      "source": "redacted26",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/bo7/wz/s02/wz_02_tout_patch_notes.jpg",
+      "caption": "官方资料配图 · 黑色行动 7 · S2（2026）"
+    },
+    "archive-5ba520e60ad": {
+      "path": "assets/br-missions/archive-5ba520e60ad.webp",
+      "source": "call_of_duty_modern_warfare_iii_warzone_season_1_reloaded_multiplayer_zombies_content",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mwiii/MWIII-S1R-ANNOUNCEMENT-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 III · S1（2023–24）"
+    },
+    "archive-3a15a4ca4b0": {
+      "path": "assets/br-missions/archive-3a15a4ca4b0.webp",
+      "source": "call_of_duty_modern_warfare_iii_warzone_season_2_announcement",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mwiii/MWIII-S2-ANNOUNCEMENT-TOUT.jpg",
+      "caption": "官方资料配图 · 现代战争 III · S2（2024）"
+    },
+    "archive-b32adf1ec44": {
+      "path": "assets/br-missions/archive-b32adf1ec44.webp",
+      "source": "call_of_duty_warzone_verdansk_operators_alert",
+      "original": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/BO6-S05-WZ-ALERT-TOUT-003.jpg",
+      "caption": "官方资料配图 · 黑色行动 6 · S5（2025）"
+    },
+    "verdansk-tour-1": {
+      "path": "assets/br-missions/verdansk-tour-1.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_WZ_Verdansk_Tour_North.jpg",
+      "source": "verdansk-tour",
+      "caption": "Activision · 2020 年维尔丹斯克地图导览配图（北部）"
+    },
+    "verdansk-tour-2": {
+      "path": "assets/br-missions/verdansk-tour-2.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_WZ_Verdansk_Tour_West.jpg",
+      "source": "verdansk-tour",
+      "caption": "Activision · 2020 年维尔丹斯克地图导览配图（西部）"
+    },
+    "verdansk-tour-3": {
+      "path": "assets/br-missions/verdansk-tour-3.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_WZ_Verdansk_Tour_1.jpg",
+      "source": "verdansk-tour",
+      "caption": "Activision · 2020 年原版维尔丹斯克地图导览配图"
+    },
+    "verdansk-tour-4": {
+      "path": "assets/br-missions/verdansk-tour-4.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_WZ_Verdansk_Tour_Central_and_South.jpg",
+      "source": "verdansk-tour",
+      "caption": "Activision · 2020 年维尔丹斯克地图导览配图（中南部）"
+    },
+    "verdansk-tour-5": {
+      "path": "assets/br-missions/verdansk-tour-5.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_WZ_Verdansk_Tour_East.jpg",
+      "source": "verdansk-tour",
+      "caption": "Activision · 2020 年维尔丹斯克地图导览配图（东部）"
+    },
+    "verdansk-tour-6": {
+      "path": "assets/br-missions/verdansk-tour-6.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_WZ_Verdansk_Tour_Southwest.jpg",
+      "source": "verdansk-tour",
+      "caption": "Activision · 2020 年维尔丹斯克地图导览配图（西南部）"
+    },
+    "verdansk-stadium-1": {
+      "path": "assets/br-missions/verdansk-stadium-1.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-WZ-Mastery-Stadium-Action-1.jpg",
+      "source": "verdansk-stadium",
+      "caption": "Activision · 2020 年第五赛季体育场实景"
+    },
+    "verdansk-metro-2020": {
+      "path": "assets/br-missions/verdansk-metro-2020.webp",
+      "original": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/WZ-Zone-Mastery-Subway-008.jpg",
+      "source": "metro-verdansk-official",
+      "caption": "Activision · 2020 年第六赛季维尔丹斯克常规地铁站点图"
+    },
+    "fnInfiniteArtwork": {
+      "path": "assets/br-missions/fn-infinite-4400.webp",
+      "original": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+      "source": "fnInfinite",
+      "caption": "Epic 的 Fortnite Infinite 版本封面。"
+    },
+    "pubgStage": {
+      "path": "assets/br-missions/pubg-442-military-base-stage.png",
+      "original": "https://wstatic-prod-boc.krafton.com/common/news/20261201/lbPq053h.png",
+      "source": "pubgSquad",
+      "caption": "艾伦格军事基地的首秀舞台，出自 KRAFTON 专题的舞台小节。"
+    }
+  },
+  "entries": [
+    {
+      "id": "bf-signal",
+      "version": "redsec",
+      "name": "信号解密",
+      "original": "Signal Decryption",
+      "category": "interact",
+      "objective": "到地图标出的两座天线，分别调整水平与垂直读数，直到校准达到 100%。",
+      "interaction": "操作天线时无法自卫。该任务没有专门的反制任务。",
+      "sources": [
+        "bfFirst"
+      ],
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s2",
+          "version": "第二赛季 · 1.2.2.0",
+          "text": "信标被火圈摧毁会导致任务失败，补丁修复了失败后界面仍然显示目标的问题。",
+          "source": "battlefield_6_game_update_1_2_2_0"
+        },
+        {
+          "season": "bf-s5",
+          "version": "第五赛季 · 2.1.2.0",
+          "text": "敌方全歼发起任务的小队后，仍须自行解密信标。反制方的流程另见「拦截敌队解密信标」。",
+          "source": "battlefield_6_game_update_2_1_2_0"
+        }
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-weapons",
+      "version": "redsec",
+      "name": "武器储藏点",
+      "original": "Weapons Cache",
+      "category": "search",
+      "objective": "先到标记处拿断线钳，地图随后才显示储藏点；到场打开武器箱。",
+      "reward": "箱内的稀有武器和其他物资供全队拾取。",
+      "sources": [
+        "bfFirst"
+      ],
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s2",
+          "version": "第二赛季 · 1.2.2.0",
+          "text": "终盘停止分派任务后，尚未开启的任务容器转为可直接搜刮的物资箱，内含更好的战利品。",
+          "source": "battlefield_6_game_update_1_2_2_0"
+        },
+        {
+          "season": "bf-s4",
+          "version": "第四赛季 · 1.4.3.0",
+          "text": "根据接单时的小队等级决定奖励武器稀有度。",
+          "source": "battlefield_6_game_update_1_4_3_0"
+        },
+        {
+          "season": "bf-s5",
+          "version": "第五赛季 · 2.1.2.0",
+          "text": "倒计时归零时若有人正在开箱，会进入加时。",
+          "source": "battlefield_6_game_update_2_1_2_0"
+        }
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-demolition",
+      "version": "redsec",
+      "name": "爆破小组",
+      "original": "Demolition Crew",
+      "category": "hold",
+      "objective": "取走任务炸弹，在一个或多个标记目标处安放，守住目标直至倒计时结束、目标被摧毁。",
+      "interaction": "附近小队可以接到反制任务，干预爆破。",
+      "publicationStatus": "ready",
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-marked",
+      "version": "redsec",
+      "name": "被标记",
+      "original": "Marked",
+      "category": "hunt",
+      "objective": "一名队员的位置因附近追踪器持续暴露。找到并摧毁这些装置，解除追踪。",
+      "interaction": "位置向附近小队公开，敌方可接反制任务。完成条件是清除设备。",
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s5",
+          "version": "第五赛季 · 2.1.2.0",
+          "text": "更新为 Marked 和 Wreckage 增加任务菜单图标。",
+          "source": "battlefield_6_game_update_2_1_2_0"
+        }
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-assets",
+      "version": "redsec",
+      "name": "高价值资产",
+      "original": "High Value Assets",
+      "category": "hold",
+      "objective": "持续控制标出的资产，直到占领进度完成。",
+      "interaction": "敌方可接反制任务，只需拿下三个拾取点中的任意一个，就能破坏接单方的任务。",
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s1",
+          "version": "首季 · 对方小队的反制目标",
+          "text": "敌队只需占下三个目标中的任意一个，就能反制接单队伍。",
+          "source": "bfGuide"
+        }
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-extract",
+      "version": "redsec",
+      "name": "数据提取",
+      "original": "Data Extraction",
+      "category": "deliver",
+      "objective": "在电脑上加密火圈情报，取出数据盘，送到回收无人机。",
+      "interaction": "交盘后仍有风险。其他小队可以击落无人机或抢走目标，尽管系统没有为此另发反制任务。",
+      "sources": [
+        "bfFirst"
+      ],
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s3",
+          "version": "第三赛季 · 单排",
+          "text": "单排只需送达一个闪存盘。该版单排任务若发放武器，数量由四把减为两把。",
+          "source": "battle_royale_solos_guide_tips_and_tricks"
+        },
+        {
+          "season": "bf-s4",
+          "version": "第四赛季 · 1.4.3.0",
+          "text": "数据下载由 15 秒缩短至 5 秒。",
+          "source": "battlefield_6_game_update_1_4_3_0"
+        }
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-headhunter",
+      "version": "redsec",
+      "name": "猎头者",
+      "original": "Headhunter",
+      "category": "hunt",
+      "objective": "系统可能选中击杀领先者或排名靠前小队的一名成员。接单队必须在时限内淘汰此人。",
+      "reward": "击杀成功，接单队领奖。目标存活到倒计时结束，奖励归目标小队。",
+      "interaction": "被追猎的小队仍可执行自己的任务。",
+      "history": [
+        {
+          "version": "第 3 赛季 · 2026-06-18",
+          "text": "EA 当时确认所有大逃杀列表仍停用猎头者。",
+          "source": "bfDisabled",
+          "season": "bf-s3"
+        },
+        {
+          "season": "bf-s3",
+          "version": "第三赛季 · 1.3.2.0",
+          "text": "补丁修正目标被击倒时猎头者与逃脱任务的结算。6 月 18 日的停用通告另列。",
+          "source": "battlefield_6_game_update_1_3_2_0"
+        }
+      ],
+      "publicationStatus": "ready",
+      "status": "disabled",
+      "statusNote": "2026-06-18 官方仍列为停用；该记录只说明这次停用，恢复时间待核。",
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-tank",
+      "version": "redsec",
+      "name": "反装甲任务",
+      "original": "Tank Hunter",
+      "category": "hunt",
+      "objective": "系统指定一辆敌方地面战斗载具。摧毁它或将它夺走，两种结果都能交付任务。",
+      "trigger": "一名队员在全屏地图接单，小队随即获发任务用反载具装备。",
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s3",
+          "version": "第三赛季 · 1.3.3.0",
+          "text": "同一局现在可以多次尝试反装甲任务。",
+          "source": "battlefield_6_game_update_1_3_3_0"
+        },
+        {
+          "season": "bf-s4",
+          "version": "第四赛季 · 排位规则",
+          "text": "排位大逃杀移除重装载具、载具钥匙卡及相关任务，常规大逃杀仍保留装甲载具。",
+          "source": "ranked_battle_royale_season_4_update"
+        },
+        {
+          "season": "bf-s4",
+          "version": "第四赛季 · 1.4.3.0",
+          "text": "坦克出现后先有一段保护时间，之后才能成为任务目标。",
+          "source": "battlefield_6_game_update_1_4_3_0"
+        },
+        {
+          "season": "bf-s5",
+          "version": "第五赛季 · 2.1.2.0",
+          "text": "被反装甲任务选为目标的坦克驾驶员能在界面上看到求生倒计时。",
+          "source": "battlefield_6_game_update_2_1_2_0"
+        }
+      ],
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-wet",
+      "version": "wet",
+      "name": "湿活行动合约",
+      "original": "Wet Work Contracts",
+      "category": "chain",
+      "objective": "拾取敌人掉落的合约，按单上要求行动。四排可遇到搜刮补给箱、淘汰敌人或保持存活等目标。",
+      "trigger": "被淘汰的敌人有概率掉合约，地面与小地图会高亮。队友可以共同推进。",
+      "reward": "推进活动的合约挑战，达成相应挑战后解锁玩家资料装饰、士兵皮肤等活动奖励。",
+      "publicationStatus": "ready",
+      "status": "ended",
+      "statusNote": "第三赛季本次合约活动于 2026-07-14 结束。",
+      "history": [
+        {
+          "season": "bf-s3",
+          "version": "湿活行动 · 合约池",
+          "text": "击败敌人后会掉落可拾取的合约。BR 目标包括继续击败对手、搜刮箱子或在限定时间内存活；多人征服规则另列。",
+          "source": "season_3_high_value_target_event_bonus_path_guide"
+        }
+      ],
+      "image": "redsec"
+    },
+    {
+      "id": "wz-bounty",
+      "version": "classic",
+      "name": "悬赏",
+      "original": "Bounty",
+      "category": "hunt",
+      "objective": "在时限内追上指定敌人。战术地图只给出随目标移动的大致范围。",
+      "reward": "2020 年攻略列出现金与经验。若时间足够，击杀后可延时并转向目标的队友。",
+      "image": "bounty",
+      "history": [
+        {
+          "season": "mw-s3",
+          "version": "2020 年 4 月 · 早期合约池",
+          "text": "4 月 30 日的官方专题明确用已有的悬赏对照新推出的头号通缉。本页将这篇作为早期在场的日期依据。",
+          "source": "Call_of_Duty_Warzone_Contracts_Most_Wanted"
+        },
+        {
+          "version": "维尔丹斯克回归 · 2025",
+          "text": "亲自淘汰目标后，除现金外还会以其倒地位置为中心触发一次无人机扫描。",
+          "source": "wzBack",
+          "season": "bo6-s3"
+        },
+        {
+          "season": "bo7-s1",
+          "version": "2026 年 1 月 · 第一赛季季中",
+          "text": "目标搜索圈的更新间隔由 10 秒缩短为 8 秒。",
+          "source": "call_of_duty_bo7_warzone_season_01_reloaded_patch_notes"
+        }
+      ],
+      "publicationStatus": "ready",
+      "season": "mw-s3"
+    },
+    {
+      "id": "wz-most-wanted",
+      "version": "classic",
+      "name": "头号通缉",
+      "original": "Most Wanted",
+      "category": "hunt",
+      "objective": "接单者把自己的位置公开给全场。初代规则要求顶住追捕，存活 3 分钟。",
+      "reward": "成功后小队获得现金，已淘汰队友免费重新部署。猎杀通缉目标的其他队伍也能得到现金。",
+      "image": "most-wanted",
+      "history": [
+        {
+          "season": "mw-s3",
+          "version": "2020 年 4 月 · 第四种合约",
+          "text": "4 月 30 日的专题确认已开放。主动公开自己的位置并活到倒计时结束，可让已出局的队友返场。",
+          "source": "Call_of_Duty_Warzone_Contracts_Most_Wanted"
+        },
+        {
+          "season": "bo7-s1",
+          "version": "2026 年 1 月 · 第一赛季季中",
+          "text": "每次击败对手减时 30 秒、开箱减时 12 秒。完成后小队取得补给箱，单排改给无人侦察机。",
+          "source": "call_of_duty_bo7_warzone_season_01_reloaded_patch_notes"
+        },
+        {
+          "version": "现代战争 4 · 2026",
+          "text": "搜刮物资箱、淘汰敌人或完成地面行动都能缩短倒计时。BR 单排的奖励箱提供可拾取的无人机。",
+          "source": "wzNew",
+          "season": "mw4-s1"
+        }
+      ],
+      "publicationStatus": "ready",
+      "season": "mw-s3"
+    },
+    {
+      "id": "wz-recon",
+      "version": "classic",
+      "name": "侦察",
+      "original": "Recon",
+      "category": "hold",
+      "objective": "前往通讯站，在小范围内停留并上传数据。多名队员进圈可加快进度，升空的信号弹会暴露有人在占点。",
+      "reward": "获得现金、物资和下一安全区位置。初代连续完成多次，可以提前看到多轮安全区。",
+      "image": "recon",
+      "history": [
+        {
+          "season": "mw-s2",
+          "version": "2020 年 3 月 · 首发",
+          "text": "首发指南列出这项合约。卡内的操作细节另据同年 7 月的维尔丹斯克指南。",
+          "source": "Introducing_a_game_changing_FREE_TO_PLAY_experience_Call_of_Duty_Warzone"
+        },
+        {
+          "season": "cw-s6",
+          "version": "第六赛季 · 闪回行动",
+          "text": "闪回列表改变了完成奖励。侦察任务发放一次免费无人侦察机。",
+          "source": "call_of_duty_warzone_operation_flashback_mode_intel"
+        },
+        {
+          "version": "维尔丹斯克回归 · 2025 季中",
+          "text": "列车版的接单点和上传目标都在货运车厢。小队要守住移动中的列车，才能完成侦察。",
+          "source": "wzBack",
+          "season": "bo6-s3"
+        },
+        {
+          "season": "bo7-s1",
+          "version": "2026 年 1 月 · 第一赛季季中",
+          "text": "全队都在占领区时，占领速度加成由 100% 调至 150%，单排不适用。",
+          "source": "call_of_duty_bo7_warzone_season_01_reloaded_patch_notes"
+        },
+        {
+          "version": "现代战争 4 · 2026",
+          "text": "安全区情报改为可留存的 Insight 奖励，可以等到后续圈再主动使用。",
+          "source": "wzNew",
+          "season": "mw4-s1"
+        }
+      ],
+      "publicationStatus": "ready",
+      "season": "mw-s2"
+    },
+    {
+      "id": "wz-scavenger",
+      "version": "classic",
+      "name": "拾荒者",
+      "original": "Scavenger",
+      "category": "search",
+      "objective": "依次打开三个专属补给箱。打开前一个箱，地图才会标出下一个。",
+      "reward": "途中开到的物资可以留下，开齐三个另获现金、经验及更高品质物资的机会。",
+      "image": "scavenger",
+      "history": [
+        {
+          "season": "mw-s2",
+          "version": "2020 年 3 月 · 首发",
+          "text": "首发指南列出这项合约。卡内的操作细节另据同年 7 月的维尔丹斯克指南。",
+          "source": "Introducing_a_game_changing_FREE_TO_PLAY_experience_Call_of_Duty_Warzone"
+        },
+        {
+          "season": "cw-s6",
+          "version": "第六赛季 · 闪回行动",
+          "text": "闪回列表改变了完成奖励。拾荒者必定发放集束打击或精确空袭。",
+          "source": "call_of_duty_warzone_operation_flashback_mode_intel"
+        },
+        {
+          "version": "维尔丹斯克回归 · 2025",
+          "text": "第三个箱子保底给一个护甲挎包。",
+          "source": "wzBack",
+          "season": "bo6-s3"
+        },
+        {
+          "version": "现代战争 4 · 2026",
+          "text": "主要奖励改成特长补给箱，每位队员可取得一项自己尚未持有的特长。",
+          "source": "wzNew",
+          "season": "mw4-s1"
+        }
+      ],
+      "publicationStatus": "ready",
+      "season": "mw-s2"
+    },
+    {
+      "id": "wz-supply-run",
+      "version": "classic",
+      "name": "补给奔袭",
+      "original": "Supply Run",
+      "category": "deliver",
+      "objective": "接单后前往指定购买站，初代规则给小队 2 分钟。",
+      "reward": "发现金，多数商品可按原价的两成购买一次，也可把这次优惠用于免费自救包或买回队友。配装空投不打折。",
+      "image": "supply-run",
+      "history": [
+        {
+          "season": "mw-s4",
+          "version": "2020 年 6 月 · 第四赛季季中",
+          "text": "季中更新加入限时前往指定购买站、兑换折扣的合约。",
+          "source": "Season_Four_Reloaded"
+        },
+        {
+          "season": "bo7-s3",
+          "version": "2026 年 · 第三赛季",
+          "text": "购买站目标的距离改为随圈大小缩放，后期圈不再沿用固定距离。",
+          "source": "call_of_duty_bo7_warzone_season_03_patch_notes"
+        },
+        {
+          "version": "现代战争 4 · 2026",
+          "text": "抵达后还要与购买站交互。该站余下整局向所有队伍开放高级商品，同时保留一次折扣及免费买回队友的权益。",
+          "source": "wzNew",
+          "season": "mw4-s1"
+        }
+      ],
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "wz-contraband",
+      "version": "contra",
+      "name": "违禁品转运",
+      "original": "Contraband",
+      "category": "deliver",
+      "objective": "把公文包运到指定回收点，呼叫直升机，再由持包人把包放进吊袋。",
+      "trigger": "完成另一份合约后有概率刷出公文包，拾取即开始转运。",
+      "interaction": "其他小队可以淘汰持包者，夺包并替自己的队伍交付。",
+      "reward": "交付者可解锁永久武器蓝图，同时获得本局现金。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-drop",
+      "version": "pacific",
+      "name": "补给空投合约",
+      "original": "Supply Drop Contract",
+      "category": "search",
+      "objective": "接单后会有一个高价值补给箱空投进场，接单小队能看到它的准确位置。",
+      "trigger": "在卡尔德拉接取补给空投合约。",
+      "interaction": "补给箱可被其他队伍开走，标点给接单方带来信息优势。",
+      "reward": "先开箱的一方取得其中的物资。",
+      "publicationStatus": "ready",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "recon"
+    },
+    {
+      "id": "wz-big-bounty",
+      "version": "pacific",
+      "name": "头号猎物悬赏",
+      "original": "Big Game Bounty",
+      "category": "hunt",
+      "objective": "追猎本局击杀数最高的玩家。太平洋首季说明限定这项悬赏每局只出现一次。",
+      "trigger": "在地图上接取高价值悬赏。",
+      "reward": "完成高价值悬赏获得合约报酬，卡尔德拉首季指南未列具体数额。",
+      "history": [
+        {
+          "season": "mw3-s1",
+          "version": "2023 年 12 月 · 乌兹克斯坦",
+          "text": "Raven 访谈确认该地图带回头号猎物合约，要求淘汰击败数最高的玩家，奖励高级无人侦察机。",
+          "source": "wzUrz23"
+        },
+        {
+          "version": "维尔丹斯克回归 · 2025 季中",
+          "text": "淘汰击杀数最多的玩家，可得现金并立即触发 20 秒高级无人机侦察。",
+          "source": "wzBack",
+          "season": "bo6-s3"
+        },
+        {
+          "version": "现代战争 4 · 2026",
+          "text": "该版仍区分普通和高价值悬赏。受追猎队员有专属标记，队友可以识别保护对象。",
+          "source": "wzNew",
+          "season": "mw4-s1"
+        }
+      ],
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-secret",
+      "version": "pacific",
+      "name": "绝密合约",
+      "original": "Top Secret Contract",
+      "category": "chain",
+      "objective": "接单前看不到真正目标。小队必须先承诺接单，才能知道接下来要完成哪种合约。",
+      "trigger": "在地图上选择绝密合约。",
+      "reward": "完成后，收益高于被抽到的普通合约。",
+      "publicationStatus": "ready",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "recon"
+    },
+    {
+      "id": "wz-sabotage",
+      "version": "sabo",
+      "name": "载具破坏",
+      "original": "Sabotage",
+      "category": "hunt",
+      "objective": "根据合约标记找到指定载具，在倒计时内将其摧毁。",
+      "trigger": "在卡尔德拉接取 Sabotage 合约后，系统指定地图上的一辆载具。",
+      "reward": "获得现金奖励、合约等级提升和一次装甲卡车部署。",
+      "publicationStatus": "ready",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "recon"
+    },
+    {
+      "id": "wz-safecracker",
+      "version": "almaz",
+      "name": "保险箱大盗",
+      "original": "Safecracker",
+      "category": "search",
+      "objective": "找到并炸开地图上标出的三个保险箱，逐个搜取敌方储备。",
+      "reward": "从保险箱中取得物资。首发补丁没有列出固定掉落清单。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-intel",
+      "version": "almaz",
+      "name": "情报上传",
+      "original": "Intel / Secure Intel",
+      "category": "deliver",
+      "objective": "先找到装有敌方情报的硬盘，再把它运到指定上传站完成交付。",
+      "reward": "获取合约报酬。首发规则未列这一项的具体金额。",
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "mw2-s3",
+          "version": "2023 年 · 阿尔马兹拉",
+          "text": "取消寻找笔记本电脑的第一步。上传占点由 10 秒增至 17 秒，完成时站点会掉落物资。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_03_Patch_Notes_html"
+        },
+        {
+          "season": "bo6-s1",
+          "version": "2024 年 · 上传站",
+          "text": "一名队员留在站点即可上传。多人在范围内会加速，完成后得到现金、经验与下一圈位置。",
+          "source": "call_of_duty_bo6_warzone_season_01_patch_notes"
+        },
+        {
+          "season": "bo6-s2",
+          "version": "2025 年 · 第二赛季",
+          "text": "完成情报合约后有很低的概率取得耐用防毒面具。",
+          "source": "call_of_duty_bo6_warzone_season_01_patch_notes_turn167search3"
+        }
+      ],
+      "image": "recon"
+    },
+    {
+      "id": "wz-search-destroy",
+      "version": "plant",
+      "name": "爆破购买站",
+      "original": "Search & Destroy Contract",
+      "category": "hold",
+      "objective": "在指定购买站安放任务炸弹，守住直到倒计时结束。其他小队可以中途拆除。",
+      "trigger": "在对局中接取爆破合约后，系统标出购买站。",
+      "reward": "接单方的目标是打开购买站取得装备。成功拆除的对手可获得购买站限时折扣。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-champion",
+      "version": "champ",
+      "name": "冠军任务",
+      "original": "Champion’s Quest",
+      "category": "chain",
+      "objective": "小队领取冠军合约，运送同位素、取回硬盘并护送任务载具。完成整条任务链并触发终局爆炸，即可提前结束本场比赛。",
+      "trigger": "本赛季标准 BR 五连胜，或累计取得 30 胜，获得资格后在对局的指定公文包处接单。",
+      "interaction": "全场可争夺关键物品。敌队若抢走物品并从指定停机坪运出，可获得以后使用的冠军任务代币。",
+      "reward": "成功计一次冠军任务胜利，首次通关奖励参与队员武器迷彩和干员皮肤。成功后全队须重新取得接单资格。",
+      "history": [
+        {
+          "season": "mw2-s1",
+          "version": "2022 年 12 月 · 阿尔马兹拉",
+          "text": "首季季中补丁已修复冠军任务界面及目标在地面以下刷新的问题，确认该任务当季已开放。",
+          "source": "champ22"
+        },
+        {
+          "season": "mw2-s2",
+          "version": "2023 年 2 月 · 阿尔马兹拉",
+          "text": "冠军任务加入新蓝图，撤下首季的 FTac Recon「Brass Tacks」蓝图，其他奖励维持原规则。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_02_Patch_Notes"
+        },
+        {
+          "season": "mw2-s3",
+          "version": "2023 年 4 月 · 阿尔马兹拉",
+          "text": "第三赛季补丁已记载阿尔马兹拉的冠军任务；同季 Massive Resurgence 的规则单独排除冠军任务。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_03_Patch_Notes_html"
+        },
+        {
+          "season": "mw2-s5",
+          "version": "2023 年 8 月 · 冯德尔",
+          "text": "从阿尔马兹拉移植到冯德尔。小队收集三种元素，放入装置后守住。镓、氘和镎各有携带副作用；该地图有独立奖励。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_05_Patch_Notes"
+        },
+        {
+          "version": "乌兹克斯坦 · 2024-01-17",
+          "text": "当时同样有五连胜或赛季 30 胜的门槛，每人同时最多持一枚代币；任务要求收集元素。",
+          "source": "wzChamp24",
+          "season": "mw3-s1"
+        },
+        {
+          "season": "mw3-s3",
+          "version": "2024 年 · 重生岛",
+          "text": "重生岛的复生版本也要求取得三种元素。做合约等局内行动可缩短元素到达的倒计时。",
+          "source": "call_of_duty_mwiii_warzone_season_3_patch_notes"
+        },
+        {
+          "season": "mw3-s4",
+          "version": "2024 年 · 乌兹克斯坦夺取任务",
+          "text": "持有冠军任务的小队全灭后，敌人可拾取掉落的合约平板接手。",
+          "source": "call_of_duty_mwiii_warzone_season_4_patch_notes"
+        }
+      ],
+      "publicationStatus": "ready",
+      "season": "mw2-s1",
+      "image": "recon"
+    },
+    {
+      "id": "wz-drone",
+      "version": "ground",
+      "name": "拦截运输无人机",
+      "original": "Drone Intercept",
+      "category": "interact",
+      "objective": "发现携带装备箱的无人机后将它击落，再取得掉落的装备。",
+      "reward": "保底有连杀奖励及传奇武器。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-survey",
+      "version": "ground",
+      "name": "启动监视塔",
+      "original": "Surveillance",
+      "category": "interact",
+      "objective": "接近并启用监视塔，扫描周边区域。启用后塔会进入冷却。",
+      "reward": "显示附近敌人、物资箱以及其他地面行动。",
+      "interaction": "敌队启用的塔一旦被发现，就会显示在战术地图和小地图上。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-radio",
+      "version": "ground",
+      "name": "寻找辐射储藏桶",
+      "original": "Radioactive Cache",
+      "category": "search",
+      "objective": "找到盖革计数器，用读数定位并挖出埋藏的物资桶。",
+      "reward": "装备与现金之外，单排保底 1 个防毒面具，双排、三排、四排保底 2 个。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "wz-ground-safe",
+      "version": "ground",
+      "name": "开启警报保险箱",
+      "original": "Safe Crack",
+      "category": "interact",
+      "objective": "发现保险箱并打开，过程中会触发附近玩家能听见的警报。",
+      "reward": "装备与现金之外，单排保底 1 个护甲挎包，双排、三排、四排保底 2 个。",
+      "publicationStatus": "ready",
+      "image": "recon"
+    },
+    {
+      "id": "fn-treasure",
+      "version": "fn8",
+      "name": "藏宝图寻宝",
+      "original": "Buried Treasure",
+      "category": "search",
+      "objective": "跟着藏宝图寻找叉号，用采集工具挖出宝箱。",
+      "trigger": "藏宝图可在地面或箱子里找到，每人同时只能持有一张。",
+      "reward": "宝箱内含传奇品质战利品。",
+      "publicationStatus": "ready",
+      "image": "fortnite"
+    },
+    {
+      "id": "fn-bounty",
+      "version": "fn5",
+      "name": "岛民悬赏",
+      "original": "Bounties",
+      "category": "hunt",
+      "objective": "与岛民或悬赏板互动接单。地图给出目标最后出现的大致位置，接单方需要在时限内追到对方。",
+      "trigger": "部分岛上角色和固定悬赏板提供悬赏。",
+      "interaction": "被悬赏者可看追踪表判断猎手远近，队友也能掩护其逃脱。",
+      "reward": "追猎成功，或作为目标存活到期，获胜一方全队得到金条。普通对局的金条可带到后续比赛。",
+      "history": [
+        {
+          "version": "第 4 章第 3 赛季 · 2023-06-09",
+          "text": "工作板提供三份工作供选，悬赏是其中一项，完成工作获得金条。",
+          "source": "fnBoard"
+        }
+      ],
+      "publicationStatus": "ready",
+      "image": "fortnite"
+    },
+    {
+      "id": "fn-capture",
+      "version": "fn4",
+      "name": "升旗占领地点",
+      "original": "Capture Point",
+      "category": "hold",
+      "objective": "进入命名地点的占领范围并留守，直至小队旗帜升起，取得该地点的控制权。",
+      "trigger": "直接进入有旗杆的占领区开始推进。",
+      "reward": "小队获得战利品，并能看见该地点内的宝箱和敌人标记。",
+      "image": "fortnite",
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "fn-train",
+      "version": "fn6",
+      "name": "劫取装甲列车",
+      "original": "Armored Train Heist",
+      "category": "chain",
+      "objective": "登上弗莱彻的装甲列车，摧毁车上的炮塔让列车停下，再用赛季道具打开金库车厢。",
+      "trigger": "在列车行驶时登车，开始多阶段劫案。",
+      "interaction": "其他玩家可以在开库期间赶来争夺。",
+      "reward": "打开金库车厢并搜取其中的战利品。",
+      "image": "train",
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "ff-hit",
+      "version": "ff33",
+      "name": "悬赏目标",
+      "original": "Hit List",
+      "category": "hunt",
+      "objective": "在倒计时结束前淘汰悬赏名单指定的目标。",
+      "trigger": "在自动售货机花费 FF 金币购买悬赏任务。",
+      "reward": "OB33 只说明限时完成有奖。OB50 后的奖励明细见下方版本记录。",
+      "image": "ff33",
+      "history": [
+        {
+          "version": "OB50 · 2025-07-30",
+          "text": "价格从 400 降至 200 FF 金币，扫描敌人的最小距离从 100 米降至 20 米。淘汰奖励含随机一把三级武器，获得 RGS-50 的概率从 50% 提高到 100%。",
+          "source": "ff50"
+        }
+      ],
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "ff-supply",
+      "version": "ff33",
+      "name": "补给跑点",
+      "original": "Supply Run",
+      "category": "deliver",
+      "objective": "免费领取地图上的任务，在时限内抵达系统指定地点。",
+      "trigger": "在地图上免费拾取任务。",
+      "reward": "在倒计时内抵达即可领奖，该版本未列具体物资或金额。",
+      "image": "ff33",
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "ff-quests",
+      "version": "ff39",
+      "name": "随机对局任务",
+      "original": "In-Match Quests",
+      "category": "chain",
+      "objective": "系统可能要求在指定范围淘汰敌人、在售货机花费 FF 金币、在无人机覆盖下淘汰玩家，或吃够指定数量的蘑菇。",
+      "trigger": "部分对局随机派发，也可能是隐藏任务，达成条件会自动触发事件。",
+      "reward": "事件池包括售货机打折、安全区内落下 15 个空投、复活点不关闭，或揭示倒数第二个安全区。官方没有逐项配对任务与事件。",
+      "image": "ff39",
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "ff-color",
+      "version": "ff40",
+      "name": "彩色方块充能",
+      "original": "Color Cube Charge Up",
+      "category": "interact",
+      "objective": "和地图上的彩色棱镜交互，达到该局要求的次数后触发事件。",
+      "trigger": "六周年预热期间仅部分 BR 对局出现。当时它是唯一会派发的对局任务。",
+      "reward": "每位玩家身旁出现彩色精灵，按局释放治疗、追踪、减速或临时生命等技能，施放后需要休息。",
+      "publicationStatus": "ready",
+      "image": "ff39"
+    },
+    {
+      "id": "bf-stash",
+      "version": "bf-stashes",
+      "name": "打开备战储藏箱",
+      "original": "SCIF / Prepper Stashes",
+      "category": "interact",
+      "trigger": "在林登堡找到带有特殊标记的装甲集装箱。",
+      "objective": "突破箱体防护，进入容器并取走里面的战斗拾取物与情报箱。",
+      "publicationStatus": "ready",
+      "reward": "战斗拾取物、情报箱等。",
+      "image": "archive-36e7a86ae4f"
+    },
+    {
+      "id": "bf-defuse",
+      "version": "bf-counter",
+      "name": "残骸任务反制：解除装置",
+      "original": "Wreckage · Counter Mission",
+      "category": "interact",
+      "trigger": "敌队在残骸任务中启动装置，己方收到反制目标。",
+      "objective": "在引信结束前赶到目标并完成解除互动。补丁修正了反制小队看到的操作提示。",
+      "publicationStatus": "ready",
+      "image": "archive-b1620e19847"
+    },
+    {
+      "id": "bf-phantom",
+      "version": "bf-ph",
+      "name": "幻影计划：收集通行码碎片",
+      "original": "Phantom Program",
+      "category": "chain",
+      "trigger": "在林登堡寻找隐藏的情报与通行码碎片，部分线索没有地图标记。",
+      "objective": "寻找碎片，逐步拼出林登堡安全网络遭入侵的线索。其他小队也可以争夺相同目标。",
+      "publicationStatus": "ready",
+      "reward": "经验、武器奖励包等奖励。",
+      "status": "limited",
+      "statusNote": "官方确认活动跨入第五赛季，尚未核实实际结束日。",
+      "history": [
+        {
+          "season": "bf-s5",
+          "version": "第五赛季 · 2.1.2.0",
+          "text": "任务物品从 USS Grant 移至 Walker-Senex 园区。拾取碎片后全队共享进度，持有人阵亡或离线会掉落任务物品。",
+          "source": "battlefield_6_game_update_2_1_2_0"
+        }
+      ],
+      "image": "archive-f2cc01f4f09"
+    },
+    {
+      "id": "bf-ordnance",
+      "version": "bf-rapid",
+      "name": "争夺军械空投",
+      "original": "Ordnance Drops",
+      "category": "search",
+      "trigger": "留意全场公布的空投位置，每局分波出现。",
+      "objective": "在有限的领取时间内抢到空投，与同样收到位置提示的小队争夺箱内物资。",
+      "publicationStatus": "ready",
+      "reward": "可能取得自定义武器、护甲、支援呼叫、战斗拾取物或返场代币。",
+      "image": "archive-f74bc6cf90c"
+    },
+    {
+      "id": "bf-interception",
+      "version": "bf-interception",
+      "name": "拦截敌队解密信标",
+      "original": "Decryption / Interception",
+      "category": "interact",
+      "trigger": "另一支小队开始解密任务后，作为反制方争夺信标。",
+      "objective": "夺得信标并自行完成解密。即使发起任务的小队已全灭，反制方也要操作信标才能交付。",
+      "publicationStatus": "ready",
+      "image": "archive-4300d71c654"
+    },
+    {
+      "id": "wz-know-history",
+      "version": "wz-history",
+      "name": "了解历史：找到联络人",
+      "original": "Know Your History",
+      "category": "chain",
+      "trigger": "进入活动对局，按屏幕上的连续指令行动。",
+      "objective": "收齐五份地图代码，找到钥匙卡，打开容器拿到密码，再前往提示的区域与联络人会合。",
+      "publicationStatus": "ready",
+      "reward": "Bay of Pigs 武器蓝图及身份展示奖励。",
+      "status": "ended",
+      "image": "archive-466f0e33027"
+    },
+    {
+      "id": "wz-trick-crates",
+      "version": "wz-trick",
+      "name": "万圣节分区寻宝",
+      "original": "Trick or Treat Supply Boxes",
+      "category": "search",
+      "trigger": "前往活动清单上想要探索的区域。",
+      "objective": "开启活动补给箱，寻找该区的收藏品。每局可探索多个区域，16 个区域的完成进度跨局保存。",
+      "publicationStatus": "ready",
+      "reward": "区域收藏品；集齐 16 个解锁 Pumpkin Punisher 武器蓝图。",
+      "status": "ended",
+      "image": "archive-f0188fa614a"
+    },
+    {
+      "id": "wz-yellow",
+      "version": "wz-outbreak",
+      "name": "夺取感染区黄色通行卡",
+      "original": "Yellow Access Card",
+      "category": "search",
+      "trigger": "在感染区与携带通行卡的敌人交战。",
+      "objective": "取得黄色通行卡，开启应急物资储藏处领取装备。",
+      "publicationStatus": "ready",
+      "reward": "应急装备。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-38394ce08f6"
+    },
+    {
+      "id": "wz-adler-intel",
+      "version": "wz-adler",
+      "name": "追踪阿德勒：寻找三处情报",
+      "original": "Hunt for Adler Intel",
+      "category": "search",
+      "trigger": "在峰顶、工厂或农场找到带活动专属图标的合约。",
+      "objective": "接单后按顺序开启三个指定物资箱。三个地点分别记录完成情况，可分局完成。",
+      "publicationStatus": "ready",
+      "reward": "当局取得现金和经验，各地点另有不同的活动奖励。",
+      "status": "ended",
+      "image": "archive-12d02fe1398"
+    },
+    {
+      "id": "wz-nakatomi-boxes",
+      "version": "wz-action",
+      "name": "中富广场：未竟之事",
+      "original": "Unfinished Business",
+      "category": "search",
+      "trigger": "在大楼一层的安保岗亭领取指令。",
+      "objective": "沿指引在楼内依次找到并开启补给箱。",
+      "publicationStatus": "ready",
+      "reward": "最后一个箱子提供高价值物资。",
+      "status": "ended",
+      "history": [
+        {
+          "season": "cw-s6",
+          "version": "第六赛季 · 闪回行动",
+          "text": "未竟之事合约在闪回行动回归，小队可以和同时进行的天台任务队伍竞速开金库。",
+          "source": "call_of_duty_warzone_operation_flashback_mode_intel"
+        }
+      ],
+      "image": "archive-eea9ee2a32e"
+    },
+    {
+      "id": "wz-nakatomi-roof",
+      "version": "wz-action",
+      "name": "中富广场：屋顶危机",
+      "original": "Hostile Fire",
+      "category": "interact",
+      "trigger": "在靠近楼顶的任务点启动事件。",
+      "objective": "在直升机干扰下，限时解除停机坪周围所有标记装置。",
+      "publicationStatus": "ready",
+      "reward": "完成后空投多个奖励箱。",
+      "status": "ended",
+      "history": [
+        {
+          "season": "cw-s6",
+          "version": "第六赛季 · 闪回行动",
+          "text": "限时列表 Operation: Flashback 重现天台事件，这次是在直升机干扰下安放装置，可取得金库钥匙卡。",
+          "source": "call_of_duty_warzone_operation_flashback_mode_intel"
+        }
+      ],
+      "image": "archive-eea9ee2a32e"
+    },
+    {
+      "id": "wz-nakatomi-garage",
+      "version": "wz-action",
+      "name": "中富广场：交易失控",
+      "original": "Deal Gone Wrong",
+      "category": "hold",
+      "trigger": "在地下停车场使用无线电。",
+      "objective": "击退逐波出现的雇佣兵，击败持有传奇武器的头目。其他玩家也能进入车库。",
+      "publicationStatus": "ready",
+      "reward": "头目的武器及现场物资。",
+      "status": "ended",
+      "image": "archive-eea9ee2a32e"
+    },
+    {
+      "id": "wz-rambo-tags",
+      "version": "wz-action",
+      "name": "求生营地：回收阵亡者身份牌",
+      "original": "Fallen Soldier Tags / CIA Outpost",
+      "category": "deliver",
+      "trigger": "找到散布在维尔丹斯克的求生营地。",
+      "objective": "搜索营地取得身份牌，收集后前往 CIA 前哨站与无线电互动。",
+      "publicationStatus": "ready",
+      "reward": "营地可获得主题装备。",
+      "status": "ended",
+      "image": "archive-eea9ee2a32e"
+    },
+    {
+      "id": "wz-satlink",
+      "version": "wz-satlink",
+      "name": "接通信号并找回卫星",
+      "original": "Sat-Link / Ground Fall",
+      "category": "chain",
+      "trigger": "在地图上找到卫星上行站，进入设备周围的范围。",
+      "objective": "留在范围内建立连接，留意随即坠落的卫星，再赶往坠落点取走物资。",
+      "publicationStatus": "ready",
+      "reward": "卫星提供高价值物资。",
+      "status": "ended",
+      "image": "archive-474d9188350"
+    },
+    {
+      "id": "wz-numbers",
+      "version": "wz-numbers",
+      "name": "收听移动广播站",
+      "original": "The Numbers / Mobile Broadcast Stations",
+      "category": "interact",
+      "trigger": "前往带有移动广播设备的卡车附近。",
+      "objective": "触发不同站点的数字广播，逐一取得该站进度。",
+      "publicationStatus": "ready",
+      "reward": "当局现金 2,000；各站有活动奖励，完成该线全部挑战可解锁 Sai。",
+      "status": "ended",
+      "image": "archive-903bc50520c"
+    },
+    {
+      "id": "wz-pacific-relic",
+      "version": "wz-pacific-intel",
+      "name": "寻找并保护太平洋遗物",
+      "original": "Secrets of the Pacific",
+      "category": "search",
+      "trigger": "在维尔丹斯克寻找活动指定的太平洋遗物。",
+      "objective": "取得遗物，并在继续求生时保护它。活动借此揭示下一张地图的兴趣点。",
+      "publicationStatus": "ready",
+      "reward": "卡尔德拉情报和活动奖励。",
+      "status": "ended",
+      "image": "archive-9e0fffeba9f"
+    },
+    {
+      "id": "wz-fir",
+      "version": "wz-festive",
+      "name": "占住节日冷杉",
+      "original": "Festive Fir Trees",
+      "category": "hold",
+      "trigger": "在卡尔德拉战术地图寻找冷杉图标。",
+      "objective": "小队在树周围的区域停留一段时间，使节日补给箱出现。",
+      "publicationStatus": "ready",
+      "reward": "可能取得传奇物品、限时奖励或煤块。",
+      "status": "ended",
+      "image": "archive-9f64927794c"
+    },
+    {
+      "id": "wz-krampus",
+      "version": "wz-festive",
+      "name": "克朗普斯的三分钟追猎",
+      "original": "Krampus",
+      "category": "hunt",
+      "trigger": "开场数分钟后，系统会选择克朗普斯的猎物，拿到煤块的玩家更容易被选中。",
+      "objective": "活过三分钟的追猎，或在它离开前将它击败。",
+      "publicationStatus": "ready",
+      "reward": "击败它的小队可拿到专属的永久奖励。",
+      "status": "ended",
+      "image": "archive-9f64927794c"
+    },
+    {
+      "id": "wz-gnomes",
+      "version": "wz-festive",
+      "name": "寻找节日地精",
+      "original": "Elf and Seek",
+      "category": "search",
+      "trigger": "进入地精周围 10 米时会听到喊声。",
+      "objective": "根据声音定位并击中隐藏地精。",
+      "publicationStatus": "ready",
+      "reward": "双倍经验代币或名片等奖励。",
+      "status": "ended",
+      "image": "archive-9f64927794c"
+    },
+    {
+      "id": "wz-research-labs",
+      "version": "wz-labs",
+      "name": "搜寻地下研究实验室",
+      "original": "Underground Research Labs",
+      "category": "search",
+      "trigger": "地图上的七个黄色圆圈分别标出一处实验室的大致位置。",
+      "objective": "在提示区内找入口舱盖，进入实验室，应对守卫并获取物资。",
+      "publicationStatus": "ready",
+      "reward": "地下实验室的装备与战利品。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-40295b32338"
+    },
+    {
+      "id": "wz-armored-transport",
+      "version": "wz-labs",
+      "name": "拦截装甲运货车",
+      "original": "Armored Transport Trucks",
+      "category": "hunt",
+      "trigger": "在道路上寻找巡逻的装甲运输车。",
+      "objective": "在车辆行驶时将它摧毁，抢在其他队伍之前拿到货物。",
+      "publicationStatus": "ready",
+      "reward": "高价值武器、装备，可能取得 Nebula V 炸弹。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-40295b32338"
+    },
+    {
+      "id": "wz-monarch-intel",
+      "version": "wz-monarch",
+      "name": "帝王情报：充满小队计量条",
+      "original": "Monarch Intel",
+      "category": "search",
+      "trigger": "从补给箱、特殊空投或被击败的对手处取得情报。",
+      "objective": "在当局收集情报，为专属计量条逐级充能并领取阶段奖励。",
+      "publicationStatus": "ready",
+      "reward": "连杀奖励等物资；充满后可取得操控泰坦攻击的 S.C.R.E.A.M. 装置。",
+      "status": "ended",
+      "image": "archive-1b68a9878ed"
+    },
+    {
+      "id": "wz-titan-frenzy",
+      "version": "wz-monarch",
+      "name": "泰坦狂怒：伤害竞赛",
+      "original": "Titan Frenzy",
+      "category": "hunt",
+      "trigger": "泰坦进入狂怒时，全场收到预警。",
+      "objective": "在事件时段对泰坦造成伤害，与其他小队竞争累计伤害第一。",
+      "publicationStatus": "ready",
+      "reward": "第一名获得 S.C.R.E.A.M. 装置，参与队伍可按伤害获得帝王情报。",
+      "status": "ended",
+      "image": "archive-1b68a9878ed"
+    },
+    {
+      "id": "wz-black-market",
+      "version": "wz-fortune",
+      "name": "黑市补给奔袭",
+      "original": "Black Market Supply Run",
+      "category": "search",
+      "trigger": "接取黑金标记的合约，触发一座黑市购买站。",
+      "objective": "根据逐渐缩小的搜索范围与提示音找到黑市。本队先购物，随后其他小队也能短时使用。",
+      "publicationStatus": "ready",
+      "reward": "以现金购买黑市专属物资，包括预知能力和专家加成。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-1303759f67a"
+    },
+    {
+      "id": "wz-cash-extraction",
+      "version": "wz-fortune",
+      "name": "截取雇佣兵现金",
+      "original": "Cash Extraction",
+      "category": "interact",
+      "trigger": "地图上出现金币袋和闪烁圆圈，直升机向现场放下钱袋。",
+      "objective": "在转运结束前靠近钱袋取走现金，同时应对现场守卫和其他队伍。",
+      "publicationStatus": "ready",
+      "reward": "当局现金，可用于黑市等购买站。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-1303759f67a"
+    },
+    {
+      "id": "wz-merc-vault",
+      "version": "wz-merc-vault",
+      "name": "用金色钥匙卡开启金库",
+      "original": "Mercenary Vaults",
+      "category": "interact",
+      "trigger": "在卡尔德拉获得金色钥匙卡。",
+      "objective": "把钥匙卡带到地下金库，打开门获取里面的物资。",
+      "publicationStatus": "ready",
+      "reward": "金库内的高价值战利品。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-ac06359ff55"
+    },
+    {
+      "id": "wz-doomsday",
+      "version": "wz-doomsday",
+      "name": "启动并守住末日装置",
+      "original": "Doomsday Station",
+      "category": "hold",
+      "trigger": "找到设备并支付 10,000 当局现金。",
+      "objective": "留在装置附近击退从直升机抵达的敌人，守到防御环节完成。",
+      "publicationStatus": "ready",
+      "reward": "高价值物资及当局的特殊奖励。",
+      "status": "legacy",
+      "statusNote": "这里记录的是初代客户端中的版本。《战区：卡尔德拉》服务器于 2023-09-21 关闭；该日期仅指客户端停服。",
+      "sources": [
+        "warzone_caldera_sunset_html"
+      ],
+      "image": "archive-6baa85c5dca"
+    },
+    {
+      "id": "wz-zombie-revive",
+      "version": "wz-undead",
+      "name": "收集解药恢复人类身份",
+      "original": "Zombie Royale · Syringes / Anti-Virals",
+      "category": "search",
+      "trigger": "玩家出局后以僵尸身份重返对局。",
+      "objective": "2020 版中，前往地图标出的掉落点收集两支针剂，即可带着原有配装跳伞归队。",
+      "publicationStatus": "ready",
+      "reward": "当局恢复为人类队员。",
+      "status": "ended",
+      "statusNote": "此处归档历次万圣节及重生岛限时版本。",
+      "history": [
+        {
+          "season": "vg-s4",
+          "version": "2022 年 7 月 · 重生岛亡者复苏",
+          "text": "需要四支针剂。击败一名玩家得到两支，也可在物资箱、医疗物资和购买站找到单支针剂。",
+          "source": "revival22"
+        },
+        {
+          "season": "mw3-s6",
+          "version": "2024 年 · 僵尸大逃杀回归",
+          "text": "作为僵尸收集出局玩家掉落的针剂可以恢复人类身份，当季公告未列所需数量。",
+          "source": "y_modern_warfare_iii_warzone_wzm_season_6_haunting_returns_maps_modes_zombies_announcement"
+        },
+        {
+          "season": "bo6-s6",
+          "version": "2025 年 · 夜间维尔丹斯克",
+          "text": "搜集地图上的抗病毒药物即可恢复人类身份，赛季公告未列所需数量。",
+          "source": "haunting25"
+        }
+      ],
+      "image": "archive-66cd0dfcb8f"
+    },
+    {
+      "id": "wz-stronghold",
+      "version": "wz-forts",
+      "name": "攻占要塞",
+      "original": "Strongholds",
+      "category": "hold",
+      "trigger": "首版在第一轮缩圈结束后激活三座要塞。",
+      "objective": "首支抵达的小队限时解除装置；之后抵达的队伍需消灭指定数量的敌人，AI 和敌对玩家均可计入。",
+      "publicationStatus": "ready",
+      "reward": "自定义配装箱与区域无人侦察。首支完成的小队还可获得黑色据点钥匙。",
+      "history": [
+        {
+          "season": "mw2-s3",
+          "version": "2023 年 · 要塞物资调整",
+          "text": "白色要塞补给箱由两个改为一个，单箱内的物资增加。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_03_Patch_Notes_html"
+        }
+      ],
+      "image": "archive-31fff548d28"
+    },
+    {
+      "id": "wz-black-site",
+      "version": "wz-forts",
+      "name": "开启黑色据点并击败首领",
+      "original": "Black Sites",
+      "category": "hunt",
+      "trigger": "先攻下要塞拿到钥匙，再前往地图上的骷髅标记。",
+      "objective": "用钥匙进入黑色据点，击败重装首领及守卫。",
+      "publicationStatus": "ready",
+      "reward": "永久武器蓝图、局内高品质物资与周边侦察。",
+      "image": "archive-31fff548d28"
+    },
+    {
+      "id": "wz-jailer",
+      "version": "wz-forts",
+      "name": "古拉格双方合作击败狱卒",
+      "original": "Gulag Jailer",
+      "category": "hunt",
+      "trigger": "首发 2 对 2 古拉格对决中，狱卒会进入场内。",
+      "objective": "原本对阵的两组玩家可以共同击败狱卒，使四名参赛者一起回到主地图。",
+      "publicationStatus": "ready",
+      "reward": "双方均获得当局返场资格。",
+      "image": "archive-31fff548d28",
+      "status": "removed",
+      "statusNote": "2023 年第二赛季将古拉格加时改为夺旗，取代首季的狱卒机制。",
+      "history": [
+        {
+          "season": "mw2-s2",
+          "version": "2023 年 2 月 · 古拉格改版",
+          "text": "加时目标改为夺旗。首季 2 对 2 中双方联手击败狱卒的流程在该版被替换。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_02_Patch_Notes"
+        }
+      ]
+    },
+    {
+      "id": "wz-search-seizure",
+      "version": "wz-ashika",
+      "name": "搜查与扣押：取回被盗载具",
+      "original": "Search & Seizure",
+      "category": "deliver",
+      "trigger": "接到合约后，前往雇佣兵看守的车辆目标。",
+      "objective": "取回车辆，在阻拦与伏击中将车开到指定的安全交付点。",
+      "publicationStatus": "ready",
+      "reward": "完成合约并取得当局奖励。",
+      "image": "archive-77a89fef292"
+    },
+    {
+      "id": "wz-data-heist",
+      "version": "wz-ashika",
+      "name": "数据劫案：守住下载点",
+      "original": "Data Heist",
+      "category": "hold",
+      "trigger": "公共事件开始后，在标记的笔记本电脑上开始下载。",
+      "objective": "持续保护下载进度，击退 AI 守卫，同时防范打断下载的其他队伍。",
+      "publicationStatus": "ready",
+      "reward": "情报类奖励，包括无人侦察机或高级无人侦察机。",
+      "history": [
+        {
+          "season": "mw2-s4",
+          "version": "2023 年 · 海狮岛",
+          "text": "完成后额外显示下一个安全区。",
+          "source": "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_04_Patch_Notes"
+        }
+      ],
+      "image": "archive-77a89fef292"
+    },
+    {
+      "id": "wz-restore-honor",
+      "version": "wz-ashika",
+      "name": "寻回阵亡者身份牌",
+      "original": "Restore Honor",
+      "category": "search",
+      "trigger": "玩家每局首次阵亡时，在原处留下身份牌。",
+      "objective": "队友或返场后的本人取回身份牌，标出周围补给箱和敌人。",
+      "publicationStatus": "ready",
+      "reward": "该版首次奖励 1,000 现金，物资扫描半径 50 米，敌人扫描半径 300 米。",
+      "image": "archive-77a89fef292"
+    },
+    {
+      "id": "wz-high-stakes",
+      "version": "wz-vondel",
+      "name": "争夺高额奖励空投",
+      "original": "High Stakes",
+      "category": "hold",
+      "trigger": "地图向全场提示数个从天而降的箱子。",
+      "objective": "在其他队伍之前占住其中一箱，取得物资并激活全局剩余时间的经验加成。",
+      "publicationStatus": "ready",
+      "reward": "现金、便携购买站或护甲／弹药箱，并获得当局剩余时间的双倍玩家经验和武器经验。",
+      "image": "archive-67eb3586dea"
+    },
+    {
+      "id": "wz-nightmare-board",
+      "version": "wz-nightmare",
+      "name": "梦魇行动：清除异常悬赏",
+      "original": "Operation Nightmare",
+      "category": "chain",
+      "trigger": "查看悬赏板，前往地图上出现异常的地点。",
+      "objective": "调查法老、沼泽生物、恶灵、幽灵列车、不明飞行物和屠夫。可以分别追踪每个目标；屠夫线索会引向莉莉丝祭坛。",
+      "publicationStatus": "ready",
+      "reward": "按悬赏板记录进度；屠夫另有可在《暗黑破坏神 IV》中领取的奖励。",
+      "status": "ended",
+      "image": "archive-f0a4bfb30ea"
+    },
+    {
+      "id": "wz-case",
+      "version": "wz-preview",
+      "name": "携带武器箱离开战区",
+      "original": "Weapon Case",
+      "category": "deliver",
+      "trigger": "每局一个箱子，降落后可在战术地图提示的区域搜索。",
+      "objective": "持箱者的位置对全场公开。带箱秘密撤离，或持箱成为最后存活小队，均能为队伍结算。",
+      "publicationStatus": "ready",
+      "reward": "多次成功可依次获得贴花、贴纸、武器蓝图等；持箱赢得最后胜利另有 Mortem 外观。",
+      "status": "ended",
+      "image": "archive-5ba520e60ad"
+    },
+    {
+      "id": "wz-covert-exfil",
+      "version": "wz-preview",
+      "name": "秘密撤离",
+      "original": "Covert Exfil",
+      "category": "deliver",
+      "trigger": "古拉格关闭前，在购买站花 30,000 现金呼叫撤离机。每局全场最多买五次，附近敌人会收到提醒。",
+      "objective": "在局势允许时提前离开大逃杀，也可护送武器箱一同离开。",
+      "publicationStatus": "ready",
+      "reward": "成功者提前结束本人的对局，秘密撤离不会累计冠军任务所需连胜。",
+      "status": "ended",
+      "image": "archive-5ba520e60ad"
+    },
+    {
+      "id": "wz-rogue",
+      "version": "wz-fk24",
+      "name": "异常信号：全场竞速",
+      "original": "Rogue Signal",
+      "category": "chain",
+      "trigger": "全场触发公共事件时收到同一个随机目标。",
+      "objective": "90 秒内争夺现金、击败数、伤害或开箱数排名，按当局指定的一项计分。",
+      "publicationStatus": "ready",
+      "reward": "前三队获得现金、经验与特殊奖励箱的位置。",
+      "image": "archive-3a15a4ca4b0"
+    },
+    {
+      "id": "wz-eradicate",
+      "version": "wz-fk24",
+      "name": "根除僵尸巢穴",
+      "original": "Eradication",
+      "category": "hunt",
+      "trigger": "调查地上的尸体，跟随留下的痕迹。",
+      "objective": "找到感染巢穴，摧毁囊体并击败出现的高价值僵尸目标。",
+      "publicationStatus": "ready",
+      "reward": "完成根除合约并获得战利品。",
+      "image": "archive-3a15a4ca4b0"
+    },
+    {
+      "id": "wz-spy-drones",
+      "version": "wz-rebirth24",
+      "name": "清除间谍无人机群",
+      "original": "Spy Drones",
+      "category": "hunt",
+      "trigger": "接取间谍无人机合约，在空中寻找任务目标。",
+      "objective": "击落指定的无人机群。",
+      "publicationStatus": "ready",
+      "reward": "常规版最多四台便携式重新部署装置及高级无人侦察机；排位改发普通无人侦察机。",
+      "history": [
+        {
+          "season": "bo6-s1",
+          "version": "2024 年 · 第一赛季",
+          "text": "按队伍规模生成无人机，单排五架、双排六架、三排七架、四排八架。全部击落后获得现金、经验、无人侦察机和重新部署信标。",
+          "source": "call_of_duty_bo6_warzone_season_01_patch_notes"
+        }
+      ],
+      "image": "archive-aa30ba4a63f"
+    },
+    {
+      "id": "wz-biometric",
+      "version": "wz-rebirth24",
+      "name": "扫描身份并兑换钥匙卡",
+      "original": "Biometric Scanners",
+      "category": "deliver",
+      "trigger": "在重生岛找到扫描器，每位玩家每局可使用一次。",
+      "objective": "扫描取得不同稀有度的钥匙卡，再将卡带到购买站兑换。队友在附近时，高稀有度卡片的概率上升。",
+      "publicationStatus": "ready",
+      "reward": "按卡片等级发放现金、装备或更高阶物资。",
+      "image": "archive-aa30ba4a63f"
+    },
+    {
+      "id": "wz-bunker24",
+      "version": "wz-bunker24",
+      "name": "持卡探索乌兹克斯坦地堡",
+      "original": "Urzikstan Bunkers",
+      "category": "interact",
+      "trigger": "取得地堡通行卡，再找到对应设施。",
+      "objective": "进入扩建地堡，搜寻高等级战利品和关于地图异动的情报。",
+      "publicationStatus": "ready",
+      "reward": "高价值装备；更新后的地堡有机会找到八配件机密武器。",
+      "image": "archive-40a488cad2c"
+    },
+    {
+      "id": "wz-elite",
+      "version": "wz-elite24",
+      "name": "精英合约：限时强化版",
+      "original": "Elite Contracts",
+      "category": "chain",
+      "trigger": "当时约 7% 的可用合约转为精英版，局中还可能追加。",
+      "objective": "沿用原合约目标，但可用时间缩短 35%。原任务类型决定具体行动。",
+      "publicationStatus": "ready",
+      "reward": "常规奖励外，每人再得 1,500 现金、额外 80% 经验，以及含一项高级战利品的精英箱。",
+      "history": [
+        {
+          "season": "bo6-s1",
+          "version": "2024 年 11 月 · 精英版时限",
+          "text": "精英版把原任务时限缩短 45%，完成另得 1,500 现金和奖励箱，头号通缉继续除外。",
+          "source": "call_of_duty_bo6_warzone_season_01_patch_notes"
+        }
+      ],
+      "image": "archive-5596bd19574"
+    },
+    {
+      "id": "wz-candy",
+      "version": "wz-candy",
+      "name": "从敌人处收集万圣节糖果",
+      "original": "Trick ’r Treat: Candy Hunt",
+      "category": "search",
+      "trigger": "在活动开放的对局中寻找糖果。",
+      "objective": "收集敌人掉落的糖果，为活动计量条累积进度。",
+      "publicationStatus": "ready",
+      "reward": "分档领取活动奖励，充满大号糖果条获得最终奖励。",
+      "status": "ended",
+      "image": "archive-0ea14517ea1"
+    },
+    {
+      "id": "wz-signals",
+      "version": "wz-signals",
+      "name": "信号情报：入侵其他合约",
+      "original": "Signals Intelligence",
+      "category": "interact",
+      "trigger": "领取后附近的合约会被标记，也可自行选择其他合约设备。",
+      "objective": "单／双排要入侵一个设备，三／四排要入侵两个。超时或全队出局则失败。",
+      "publicationStatus": "ready",
+      "reward": "经验与分十次到账的现金。",
+      "history": [
+        {
+          "season": "bo6-s2",
+          "version": "2025 年 · 第二赛季",
+          "text": "从各模式每人 7,500 现金改为按队伍规模发放：单排每人 7,500，双排 4,500，三排 3,500，四排 3,000。",
+          "source": "call_of_duty_bo6_warzone_season_01_patch_notes_turn167search3"
+        }
+      ],
+      "image": "archive-3efa2330685"
+    },
+    {
+      "id": "wz-hidden-safes",
+      "version": "wz-safes25",
+      "name": "寻找十二个区域的隐藏保险箱",
+      "original": "Return to Verdansk · Hidden Safes",
+      "category": "search",
+      "trigger": "选一个尚未完成的活动分区，在区域内寻找保险箱。",
+      "objective": "每区至少打开一个即可取得该区奖励。每个箱子在同一局只能打开一次，打开时会发出其他队伍可见的信号。",
+      "publicationStatus": "ready",
+      "reward": "区域奖励；开箱还有小概率获得 Caine 的 Trail Blazer 外观。",
+      "status": "ended",
+      "image": "archive-5fa4f221d49"
+    },
+    {
+      "id": "wz-satellite-hijack",
+      "version": "wz-satellite25",
+      "name": "劫持卫星打开体育场",
+      "original": "Satellite Hijack",
+      "category": "chain",
+      "trigger": "在体育场仍处于封闭状态的活动期间参与合约。",
+      "objective": "在指定区域找到解密工具，带去卫星中继模块劫持连接，守住设备直到轨道打击打开体育场。敌队可以抢工具或阻止操作。",
+      "publicationStatus": "ready",
+      "reward": "达成目标可获得当局全队可用的专属奖励。",
+      "status": "ended",
+      "image": "archive-5331e686214"
+    },
+    {
+      "id": "bf-synthesis",
+      "version": "bf-synthesis",
+      "name": "合成行动：搜寻泄漏区物资",
+      "original": "Battle Royale: Synthesis · VL-7 zones",
+      "category": "search",
+      "trigger": "在这次限时 BR 中，寻找与 VL-7 泄漏相关的高价值区域。",
+      "objective": "带上面具和备用滤罐进入污染区，在滤罐耗尽前搜取物资。指南另列局内可获取 VL-7 支援呼叫。",
+      "publicationStatus": "ready",
+      "reward": "泄漏区有高价值战利品。",
+      "status": "ended",
+      "statusNote": "此条记录限时变体里的场景目标。官方仅确认 Synthesis 任务提示存在，没有公布完整的派单步骤。",
+      "image": "archive-71d39b3eeee"
+    },
+    {
+      "id": "bf-respawn",
+      "version": "bf-respawn",
+      "name": "占领重生点召回队友",
+      "original": "Respawn Point",
+      "category": "hold",
+      "trigger": "队友已出局时，由存活队员在地图上激活一处户外重生点。",
+      "objective": "留在半径内直到倒计时完成。负责占点的玩家倒地或离开后需重新启动。",
+      "publicationStatus": "ready",
+      "reward": "全部已出局队友在该点返场；每个重生点只能使用一次。",
+      "image": "archive-1f72608eeed"
+    },
+    {
+      "id": "bf-dropzone",
+      "version": "bf-dropzone",
+      "name": "降落在小队推荐区域",
+      "original": "Recommended Zones",
+      "category": "deliver",
+      "trigger": "在休闲对局跳伞阶段查看分配给小队的区域。",
+      "objective": "让小队成员降落在分配的区域内，落地即可结算。",
+      "publicationStatus": "ready",
+      "reward": "额外经验。",
+      "image": "archive-4300d71c654"
+    },
+    {
+      "id": "bf-evasion",
+      "version": "bf-evasion",
+      "name": "逃脱追踪",
+      "original": "Evasion",
+      "category": "hunt",
+      "trigger": "当自己的小队成为逃脱任务的目标时，留意追踪器及被选中的队员。",
+      "objective": "设法摆脱追踪。官方分别记录了目标倒地和追踪器销毁对任务结算的影响。",
+      "publicationStatus": "ready",
+      "history": [
+        {
+          "season": "bf-s4",
+          "version": "第四赛季 · 1.4.3.0",
+          "text": "被火圈吞没的追踪器也计入任务进度。",
+          "source": "battlefield_6_game_update_1_4_3_0"
+        }
+      ],
+      "image": "archive-2d9e4656f3e"
+    },
+    {
+      "id": "wz-heat-map",
+      "version": "wz-radar",
+      "name": "激活雷达取得战术热力图",
+      "original": "Signal Station · Tactical Heat Map",
+      "category": "interact",
+      "trigger": "到达军事基地附近的信号站。",
+      "objective": "完成站内支线并激活主雷达，取得可随身携带的热力图。官方未公开逐步解谜顺序。",
+      "publicationStatus": "ready",
+      "reward": "全队可实时查看周边威胁等级，持有人阵亡会失去热力图。",
+      "image": "archive-df03d8bf012"
+    },
+    {
+      "id": "wz-uplink-bounty",
+      "version": "wz-blackout",
+      "name": "使用上行站追猎指定玩家",
+      "original": "Target Uplink Station",
+      "category": "hunt",
+      "trigger": "开场约两分钟后，在固定位置的安保终端查询悬赏。",
+      "objective": "系统选出范围内的敌人并通知双方小队；追猎方有三分钟击败目标。",
+      "publicationStatus": "ready",
+      "reward": "目标情报与对手掉落的物资。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-surprise-shipment",
+      "version": "wz-blackout",
+      "name": "夺取公会货箱",
+      "original": "Surprise Shipment",
+      "category": "hunt",
+      "trigger": "找到公会运货集装箱并开启活动。",
+      "objective": "清除箱内的守卫机器人，取得集装箱中的奖励。",
+      "publicationStatus": "ready",
+      "reward": "护甲携行包与物资。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-surveillance",
+      "version": "wz-blackout",
+      "name": "摧毁公会监视无人机",
+      "original": "Surveillance Drone",
+      "category": "hunt",
+      "trigger": "靠近巡逻无人机或主动交战即可触发。",
+      "objective": "追踪并摧毁试图撤离的主无人机；支援无人机会干扰追击。",
+      "publicationStatus": "ready",
+      "reward": "物资，以及其他局内活动的位置信息。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-strongbox",
+      "version": "wz-blackout",
+      "name": "取得驱动器破解公会保险箱",
+      "original": "Strongbox Crack",
+      "category": "interact",
+      "trigger": "先取得存有破解软件的驱动器，再找公会保险箱。",
+      "objective": "接入驱动器后等待约十秒，警报会暴露正在开箱的位置。",
+      "publicationStatus": "ready",
+      "reward": "二级护甲与箱内物资。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-relay-antenna",
+      "version": "wz-blackout",
+      "name": "夺取中继天线",
+      "original": "Relay Antenna",
+      "category": "hold",
+      "trigger": "找到装有小型天线的三脚架终端并互动。",
+      "objective": "约 30 秒夺取设备，随后雷达从站点向外扩展扫描，并短暂开放升空索。",
+      "publicationStatus": "ready",
+      "reward": "连续无人侦察扫描，以及约一分钟的快速转移设施。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-redeploy-tower",
+      "version": "wz-blackout",
+      "name": "启动重返战场信标塔",
+      "original": "Redeploy Tower",
+      "category": "hold",
+      "trigger": "已有队员出局时，在可用的公会通讯塔操作终端。",
+      "objective": "等待读秒把队友召回。更多队友留在附近可缩短读秒，塔体灯光会向外显示状态。",
+      "publicationStatus": "ready",
+      "reward": "阵亡队友重新部署，设施使用后进入冷却。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-avalon-drop",
+      "version": "wz-blackout",
+      "name": "争夺公会运输机空投",
+      "original": "Supply Drops",
+      "category": "search",
+      "trigger": "看到运输机飞过或收到空投公告时，观察航线。",
+      "objective": "赶往沿飞行线路投下的箱子并取得物资，多个小队可以争夺同一落点。",
+      "publicationStatus": "ready",
+      "reward": "随机高价值战利品。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-mangler",
+      "version": "wz-blackout",
+      "name": "裂隙狩猎：击败掠夺者",
+      "original": "Cradle Breach · Mangler",
+      "category": "hunt",
+      "trigger": "限时红雾覆盖区域后，有机会刷出装甲首领。",
+      "objective": "进入裂隙击败巡逻的 Mangler，并在红雾消散前拾取掉落物；敌队可抢走战利品。",
+      "publicationStatus": "ready",
+      "reward": "三级护甲及高阶物资。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-mystery-box",
+      "version": "wz-blackout",
+      "name": "裂隙挑战：开启神秘箱",
+      "original": "Cradle Breach · Mystery Box",
+      "category": "hunt",
+      "trigger": "裂隙随机刷出神秘箱时，寻找向上发光的木箱。",
+      "objective": "在木箱附近击败指定数量的僵尸即可开箱。裂隙消散或次数耗尽后结束。",
+      "publicationStatus": "ready",
+      "reward": "随机物资，有机会取得异域武器或射线枪。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-armed-jltv",
+      "version": "wz-lab26",
+      "name": "完成实验室支线取得武装车",
+      "original": "Drone Labs · Armed JLTV",
+      "category": "chain",
+      "trigger": "进入无人机实验室寻找地图支线。",
+      "objective": "在实验室完成支线以解锁专属武装车。官方另列北侧飞行障碍场，未说明它是否属于解锁步骤。",
+      "publicationStatus": "ready",
+      "reward": "该地点专属的 Armed JLTV。",
+      "image": "archive-36b59044429"
+    },
+    {
+      "id": "wz-juggernaut-drop",
+      "version": "wz-jug-event",
+      "name": "争夺两套重装护甲",
+      "original": "Juggernaut Armor Public Event",
+      "category": "search",
+      "trigger": "缩圈时有概率向全场投放两套护甲。",
+      "objective": "先赶到投放位置的小队可取得重装护甲，在该局使用。",
+      "publicationStatus": "ready",
+      "reward": "提高生存能力并取得转管机枪。",
+      "status": "disabled",
+      "statusNote": "第六赛季补丁在大逃杀和复生章节明确记录停用，尚未核实后续恢复。",
+      "history": [
+        {
+          "season": "bo7-s6",
+          "version": "第六赛季 · 公共事件停用",
+          "text": "补丁明确在大逃杀和复生中停用了该事件。",
+          "source": "call_of_duty_bo7_warzone_season_06_patch_notes"
+        }
+      ],
+      "image": "archive-36b59044429"
+    },
+    {
+      "id": "wz-ghost-train",
+      "version": "wz-train26",
+      "name": "让幽灵列车显形",
+      "original": "Ghost Train / Mystery Box",
+      "category": "interact",
+      "trigger": "在列车经过时启动沿线信号。",
+      "objective": "让列车短暂停靠并显形，赶在它再次消失前登车搜刮。",
+      "publicationStatus": "ready",
+      "reward": "补给箱、购买站及装有随机奖励的神秘箱。",
+      "status": "ended",
+      "image": "archive-f98a4da9e63"
+    },
+    {
+      "id": "wz-nakatomi-vault",
+      "version": "wz-vault21",
+      "name": "取得广场金库钥匙卡",
+      "original": "Nakatomi Plaza · Vault Keycards",
+      "category": "interact",
+      "trigger": "参与中富广场的楼内或屋顶任务，取得金库钥匙卡。",
+      "objective": "将获得的钥匙卡带到广场金库使用。有三种编号卡，闪回版本的屋顶公共事件会提供其中一张。",
+      "publicationStatus": "ready",
+      "reward": "解锁金库战利品。",
+      "status": "ended",
+      "history": [
+        {
+          "season": "cw-s6",
+          "version": "第六赛季 · 闪回行动",
+          "text": "闪回列表重新提供 1、2 和 3 号金库卡，2 号卡与市中心大楼的公共事件相关。",
+          "source": "call_of_duty_warzone_operation_flashback_mode_intel"
+        }
+      ],
+      "image": "archive-eea9ee2a32e"
+    },
+    {
+      "id": "wz-rebirth-car",
+      "version": "wz-rebirth20",
+      "name": "重生岛首发挑战：拦截敌车",
+      "original": "Rebirth Island Event · Enemy Vehicle",
+      "category": "hunt",
+      "trigger": "在活动期间进入重生岛，在地图上找到载有敌人的车辆。",
+      "objective": "在一局内摧毁一辆仍有对手乘坐的载具，记为该活动目标完成。",
+      "publicationStatus": "ready",
+      "reward": "计入首发活动挑战，整套活动另有武器蓝图。",
+      "status": "ended",
+      "image": "archive-98507912ded"
+    },
+    {
+      "id": "wz-rebirth-first-circle",
+      "version": "wz-rebirth20",
+      "name": "重生岛首发挑战：首圈前取得击败",
+      "original": "Rebirth Island Event · First Circle",
+      "category": "hunt",
+      "trigger": "进入活动对局，留意第一圈的计时。",
+      "objective": "在第一圈闭合前击败一名敌人即可一次完成这个目标。",
+      "publicationStatus": "ready",
+      "reward": "计入首发活动挑战，整套活动另有武器蓝图。",
+      "status": "ended",
+      "image": "archive-98507912ded"
+    },
+    {
+      "id": "wz-squad-assemble",
+      "version": "wz-assemble",
+      "name": "小队集结：落在队友身边",
+      "original": "Squad Assemble",
+      "category": "deliver",
+      "trigger": "小队在开场从运输机跳伞。",
+      "objective": "各队员落在彼此接近的位置，触发集结奖励。",
+      "publicationStatus": "ready",
+      "reward": "额外经验、现金和高级补给无人机。",
+      "image": "archive-aa30ba4a63f"
+    },
+    {
+      "id": "wz-gulag-ladders",
+      "version": "wz-gulag-ladders",
+      "name": "古拉格双梯逃生",
+      "original": "Climb & Punishment",
+      "category": "interact",
+      "trigger": "古拉格回合随机落下两架梯子。",
+      "objective": "攀上梯子离开古拉格，原本对决的两名玩家都有机会活着离场。",
+      "publicationStatus": "ready",
+      "reward": "重新部署并获得 3,500 现金。",
+      "image": "archive-aa30ba4a63f"
+    },
+    {
+      "id": "wz-redacted",
+      "version": "wz-redacted",
+      "name": "机密合约：接单后揭示目标",
+      "original": "Redacted Contracts",
+      "category": "chain",
+      "trigger": "接取地图上带问号的合约。",
+      "objective": "接单后才会揭示悬赏、拾荒者或侦察中的一类目标。连续完成多个机密合约可提高回报。",
+      "publicationStatus": "ready",
+      "reward": "该类合约的常规奖励及额外物资。",
+      "image": "archive-4c104c4670e"
+    },
+    {
+      "id": "wz-operator-orders",
+      "version": "wz-blackout",
+      "name": "阿瓦隆干员密令",
+      "original": "Operator Orders",
+      "category": "chain",
+      "trigger": "在阿瓦隆探索时寻找秘密指令。",
+      "objective": "在同一张大逃杀地图追查隐藏条件并完成干员密令。官方只列出奖励，具体拾取位置及每项解法保密。",
+      "publicationStatus": "ready",
+      "reward": "Kagan、Mason、Dempsey 的干员外观，武器迷彩和蓝图等。",
+      "image": "archive-f3a242fa560"
+    },
+    {
+      "id": "wz-menendez-broadcast",
+      "version": "wz-visions",
+      "name": "找到并看完梅嫩德斯广播",
+      "original": "Menendez Broadcast",
+      "category": "interact",
+      "trigger": "在维尔丹斯克寻找正在反复播放梅嫩德斯讲话的广播点。",
+      "objective": "在广播设备附近观看信息，现场触发完成。",
+      "publicationStatus": "ready",
+      "reward": "动画名片 World Crushing。",
+      "status": "ended",
+      "image": "archive-b32adf1ec44"
+    },
+    {
+      "id": "wz-hallucination-crates",
+      "version": "wz-visions",
+      "name": "打开红雾箱并跟随蝴蝶",
+      "original": "Hallucination Crates",
+      "category": "search",
+      "trigger": "在维尔丹斯克或重生岛找到箱盖冒出红雾的补给箱。",
+      "objective": "开箱后跟随幻象中的蝴蝶。与五群蝴蝶互动可达成第一项奖励条件，第二项的数量在官方通报中保密。",
+      "publicationStatus": "ready",
+      "reward": "Petri Melt 终结动作；另有 Prismatic 动画武器蓝图。",
+      "status": "ended",
+      "image": "archive-b32adf1ec44"
+    },
+    {
+      "id": "wz-ghost-fractured",
+      "name": "Ghost 情报 01 · 断裂",
+      "original": "Fractured",
+      "version": "ghost-mw-s4",
+      "category": "chain",
+      "objective": "从电视台的直播间追查机场袭击，沿坠机现场找到军事基地的两台电脑。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-06-16 已有逐步记录。",
+      "steps": [
+        {
+          "title": "BCH4 电视台",
+          "action": "进一楼新闻演播厅，在主播桌上的文件堆里拾取 Ghost 的金币。",
+          "xp": 2500
+        },
+        {
+          "title": "国际机场登机口",
+          "action": "进入航站楼，在登机口服务柜台后调查电脑。",
+          "xp": 5000
+        },
+        {
+          "title": "机场空管塔",
+          "action": "到跑道旁的高塔顶层，调查朝南的控制终端。",
+          "xp": 5000
+        },
+        {
+          "title": "坠机残骸",
+          "action": "到军事基地东南的坠机点，从机身断口进入前段，在驾驶舱附近的地板拾取金币。",
+          "xp": 5000
+        },
+        {
+          "title": "军事基地主机库",
+          "action": "在大机库后方的小办公室里读取笔记本电脑。",
+          "xp": 5000
+        },
+        {
+          "title": "军事基地南侧",
+          "action": "另开一局，到基地南边的办公楼，调查桌上接着双显示器的电脑。",
+          "xp": 10000
+        },
+        {
+          "title": "查看结案情报",
+          "action": "回到大厅的情报页，阅读最后一份机场袭击资料。",
+          "xp": 10000
+        }
+      ],
+      "reward": "各步合计 42,500 XP。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-3",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-fractured",
+        "ghost-crosscheck-fractured"
+      ]
+    },
+    {
+      "id": "wz-ghost-hunting-the-enemy",
+      "name": "Ghost 情报 02 · 追猎敌人",
+      "original": "Hunting the Enemy",
+      "version": "ghost-mw-s4",
+      "category": "chain",
+      "objective": "追查机场留下的文件，两次读取地堡电脑，再用会议室白板和车站时刻表还原敌人的去向。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-06-23 已有逐步记录。",
+      "steps": [
+        {
+          "title": "Azure 游泳馆",
+          "action": "到仓储区南边的室内泳池，沿上层步道拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "机场跑道旁",
+          "action": "在跑道边的 L 形小楼里调查桌上的文件。",
+          "xp": 5000
+        },
+        {
+          "title": "仓储区西南地堡",
+          "action": "从地堡群最南边的入口下楼，在补给箱旁的桌上调查笔记本。",
+          "xp": 5000
+        },
+        {
+          "title": "带 Spotter 再读电脑",
+          "action": "下一局装备带 Spotter（侦察员）特长的配置，再回到同一张桌子读取笔记本。当时在夺金模式可直接带着该配置入场。",
+          "xp": 5000
+        },
+        {
+          "title": "市中心的会议室",
+          "action": "在医院以东找到 Al-Qatala 使用的会议室，检查白板。",
+          "xp": 5000
+        },
+        {
+          "title": "火车站",
+          "action": "进站后调查列车到发时刻表。",
+          "xp": 5000
+        },
+        {
+          "title": "查看结案情报",
+          "action": "在大厅情报页查看最后的车站时刻资料。",
+          "xp": 10000
+        }
+      ],
+      "reward": "各步合计 37,500 XP。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-2",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-hunting-the-enemy",
+        "ghost-crosscheck-hunting-the-enemy"
+      ]
+    },
+    {
+      "id": "wz-ghost-hidden-cargo",
+      "name": "Ghost 情报 03 · 隐秘货物",
+      "original": "Hidden Cargo",
+      "version": "ghost-mw-s4",
+      "category": "chain",
+      "objective": "从火车站屋顶一路查到港口，再到体育场以北的前哨确认货物去向。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-07-07 已有逐步记录。",
+      "steps": [
+        {
+          "title": "火车站屋顶",
+          "action": "上到站房屋顶最高处，在屋脊边缘拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "港口起重机",
+          "action": "找到港区最南侧并排的三座起重机，爬上中间一座，在操作室里调查玩具熊。",
+          "xp": 5000
+        },
+        {
+          "title": "港北集装箱区",
+          "action": "在集装箱之间找到折叠椅和营火，调查营火。",
+          "xp": 5000
+        },
+        {
+          "title": "Vacant 办公楼",
+          "action": "到港口东北侧的办公楼，在楼内东南角读取笔记本。",
+          "xp": 5000
+        },
+        {
+          "title": "体育场以北的前哨",
+          "action": "进两层营房，上二楼检查倒下的文件柜。",
+          "xp": 5000
+        },
+        {
+          "title": "阅读 Mara 的报告",
+          "action": "回大厅打开本章最后一份情报。",
+          "xp": 10000
+        }
+      ],
+      "reward": "各步合计 32,500 XP。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-5",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-hidden-cargo",
+        "ghost-crosscheck-hidden-cargo"
+      ]
+    },
+    {
+      "id": "wz-ghost-new-perspectives",
+      "name": "Ghost 情报 04 · 新视角",
+      "original": "New Perspectives",
+      "version": "ghost-mw-s4",
+      "category": "chain",
+      "objective": "从军事基地训练场追踪无人机线索，在市中心查到有关机场袭击的新情报。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-07-21 已有逐步记录。",
+      "steps": [
+        {
+          "title": "军事基地训练场",
+          "action": "到基地西部 Killhouse 训练场外，在混凝土墙顶找到金币。",
+          "xp": 2500
+        },
+        {
+          "title": "基地内的小型空管塔",
+          "action": "去军事基地中央的塔楼，在塔内地面检查散落的文件。",
+          "xp": 5000
+        },
+        {
+          "title": "机场东侧拖车",
+          "action": "进国际机场东侧的小拖车，在办公桌上调查活页夹。",
+          "xp": 5000
+        },
+        {
+          "title": "飞机坟场的机库",
+          "action": "去 Scrapyard 东南侧的机库，调查货箱上侧放的笔记本。",
+          "xp": 5000
+        },
+        {
+          "title": "市中心圆顶政府大楼",
+          "action": "进楼后找到柜台后面的电脑并调查。",
+          "xp": 5000
+        },
+        {
+          "title": "阅读机场袭击结案材料",
+          "action": "返回大厅查看已解锁的情报。",
+          "xp": 5000
+        }
+      ],
+      "reward": "各步合计 27,500 XP。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-1",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-new-perspectives",
+        "ghost-crosscheck-new-perspectives"
+      ]
+    },
+    {
+      "id": "wz-ghost-the-lost-team",
+      "name": "Ghost 情报 05 · 失踪小队",
+      "original": "The Lost Team",
+      "version": "ghost-mw-s5",
+      "category": "chain",
+      "objective": "从机场的无线电设备追到坠毁的直升机，再用三座信号塔定位失踪的小队。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-08-06 已有逐步记录。",
+      "steps": [
+        {
+          "title": "机场地下车道",
+          "action": "到机场西侧地下车道，在一组无线电设备顶上拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "超级商店东南的公寓区",
+          "action": "进公寓旁的小办公楼，检查地上的报纸。",
+          "xp": 5000
+        },
+        {
+          "title": "市中心的直升机残骸",
+          "action": "在银行附近找到坠毁的直升机，进机身调查情报。",
+          "xp": 5000
+        },
+        {
+          "title": "同一局调查三座无线电塔",
+          "action": "分别到电视台以南、港口以西和西步行街（Promenade West）以西的三座塔。爬到每座塔的维护平台按交互，三座都完成才结算这一步。",
+          "xp": 5000
+        },
+        {
+          "title": "辨认失踪队员",
+          "action": "回到大厅查看三座塔汇总出的最后情报。",
+          "xp": 5000
+        }
+      ],
+      "reward": "各步合计 22,500 XP。三座塔共同结算一次 5,000 XP。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-4",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-the-lost-team",
+        "ghost-crosscheck-the-lost-team",
+        "ghost-towers"
+      ]
+    },
+    {
+      "id": "wz-ghost-old-wounds",
+      "name": "Ghost 情报 06 · 旧伤",
+      "original": "Old Wounds",
+      "version": "ghost-mw-s5",
+      "category": "chain",
+      "objective": "循线搜查地图东南角的监狱，从地下办公室找到牢房里的物证，再取回越狱者的背包。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-08-25 已有逐步记录。",
+      "steps": [
+        {
+          "title": "监狱地下办公室",
+          "action": "从大地图进入监狱建筑，在地下办公桌上取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "B 层牢房",
+          "action": "在 B 层找到装有暖气片的牢房，与暖气片交互。",
+          "xp": 5000
+        },
+        {
+          "title": "淋浴间附近的拘留室",
+          "action": "进入淋浴区旁的拘留室，调查马桶。",
+          "xp": 5000
+        },
+        {
+          "title": "正门上方办公室",
+          "action": "上到监狱入口正上方的办公室，翻查桌上的书堆。",
+          "xp": 5000
+        },
+        {
+          "title": "A 区 3 号牢房",
+          "action": "进 A 区的 3 号牢房，调查里面的箱子。",
+          "xp": 5000
+        },
+        {
+          "title": "地图东北边界",
+          "action": "到整张维尔丹斯克地图的东北角，在可玩边界外侧的岩石上调查背包。",
+          "xp": 5000
+        }
+      ],
+      "reward": "六个实地目标合计 27,500 XP，最后一份线索来自边界外的背包。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-5",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-old-wounds",
+        "ghost-crosscheck-old-wounds"
+      ]
+    },
+    {
+      "id": "wz-ghost-sins-of-the-father",
+      "name": "Ghost 情报 07 · 父辈之罪",
+      "original": "Sins of the Father",
+      "version": "ghost-mw-s5",
+      "category": "chain",
+      "objective": "从监狱和超级商店追查偷渡者，再进体育场的密码套房与地下停车场机房。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-09-09 已有逐步记录。",
+      "steps": [
+        {
+          "title": "监狱正门左塔",
+          "action": "面向监狱正门，登上左前方塔楼，在顶部舱盖上拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "机场以南的公寓",
+          "action": "找到门口右侧装有监控摄像头的公寓，与摄像头交互。",
+          "xp": 5000
+        },
+        {
+          "title": "Atlas 超级商店",
+          "action": "在货架间找到有人睡过的睡袋，调查旁边的玩具熊。",
+          "xp": 5000
+        },
+        {
+          "title": "体育场外的货车",
+          "action": "去体育场南侧停车区，登上货车的后车厢，在车厢内收取情报。",
+          "xp": 5000
+        },
+        {
+          "title": "体育场顶层 320 套房",
+          "action": "按下方「初版体育场钥匙卡与密码房」的流程解出本局密码。进顶层套房后，把三块贴有文件的情报板逐一调查完。蓝图与本步的情报进度分别结算。",
+          "xp": 5000
+        },
+        {
+          "title": "另一局回到 P2 停车层",
+          "action": "在新对局重新取得 P2-16 蓝卡，刷开地下停车层的机房门，在电脑处收取情报。",
+          "xp": 5000
+        },
+        {
+          "title": "查看扎卡耶夫的情报",
+          "action": "返回大厅，在本章末页查看报告。",
+          "xp": 5000
+        }
+      ],
+      "reward": "各步合计 32,500 XP。体育场的 Enigma 蓝图由独立解谜奖励发放。",
+      "publicationStatus": "ready",
+      "image": "verdansk-stadium-1",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-sins-of-the-father",
+        "ghost-crosscheck-sins-of-the-father",
+        "stadium-suite",
+        "verdansk-stadium"
+      ],
+      "related": [
+        "wz-stadium-enigma"
+      ]
+    },
+    {
+      "id": "wz-ghost-new-threats",
+      "name": "Ghost 情报 08 · 新威胁",
+      "original": "New Threats",
+      "version": "ghost-mw-s5",
+      "category": "chain",
+      "objective": "追踪农场、营地和大坝的线索，最后进入南部纪念碑附近的 10 号地堡。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-09-23 已有逐步记录。",
+      "steps": [
+        {
+          "title": "农场西北角",
+          "action": "在 Krovnik 农场找到草捆上的粗布袋，拾取袋上的金币。",
+          "xp": 2500
+        },
+        {
+          "title": "体育场以东的营地",
+          "action": "在露营地调查铺开的睡袋。",
+          "xp": 5000
+        },
+        {
+          "title": "大坝以西的发电机房",
+          "action": "穿过装有大型发电机的建筑，在后方桌上读取文件。",
+          "xp": 5000
+        },
+        {
+          "title": "南部 Styor 纪念碑",
+          "action": "到地图南缘的纪念碑，从说明牌顶端取走金币。",
+          "xp": 5000
+        },
+        {
+          "title": "重返纪念碑",
+          "action": "下一局在纪念碑旁找到集装箱，调查箱内桌上的电视。",
+          "xp": 5000
+        },
+        {
+          "title": "10 号地堡",
+          "action": "在纪念碑附近的地堡门输入 60274513，然后到游戏中的导弹井区域调查终端。",
+          "xp": 5000
+        },
+        {
+          "title": "查看结案情报",
+          "action": "回大厅阅读有关新威胁的报告。",
+          "xp": 5000
+        }
+      ],
+      "reward": "各步合计 32,500 XP。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-4",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-new-threats",
+        "ghost-crosscheck-new-threats"
+      ]
+    },
+    {
+      "id": "wz-ghost-secret-trails",
+      "name": "Ghost 情报 09 · 秘密路线",
+      "original": "Secret Trails",
+      "version": "ghost-mw-s6",
+      "category": "chain",
+      "objective": "从医院北边的铁路隧道进入地铁线索链，再去病房、农宅和银行取证。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-10-01 已有逐步记录。",
+      "steps": [
+        {
+          "title": "医院北侧的铁路隧道",
+          "action": "走进铁路隧道，在地面拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "纪念碑西北的地铁站",
+          "action": "下到车站，找到电脑终端并与它交互。",
+          "xp": 5000
+        },
+        {
+          "title": "体育场以东的地铁站",
+          "action": "进入地下站区，调查站内的活页夹。",
+          "xp": 5000
+        },
+        {
+          "title": "医院 301 室",
+          "action": "上到医院三楼，在 301 室调查废纸篓。",
+          "xp": 5000
+        },
+        {
+          "title": "Krovnik 农场中央",
+          "action": "在带数字键盘的农宅输入 49285163，进屋调查成叠的文件。",
+          "xp": 5000
+        },
+        {
+          "title": "市中心银行",
+          "action": "在银行内找到信箱并与它交互。",
+          "xp": 5000
+        },
+        {
+          "title": "查看结案情报",
+          "action": "回大厅打开第七项，阅读线索的结论。",
+          "xp": 5000
+        }
+      ],
+      "reward": "按同期逐项目标奖值合计 32,500 XP。MeinMMO 导语与其逐项奖值有出入，此处按各步相加。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-6",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-secret-trails",
+        "ghost-crosscheck-secret-trails"
+      ]
+    },
+    {
+      "id": "wz-ghost-tighten-the-noose",
+      "name": "Ghost 情报 10 · 收紧绞索",
+      "original": "Tighten the Noose",
+      "version": "ghost-mw-s6",
+      "category": "chain",
+      "objective": "循大坝、电视台与市中心的线索进入 1 号地堡，找出扎卡耶夫的计划。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-10-20 已有逐步记录。",
+      "steps": [
+        {
+          "title": "大坝西侧山坡",
+          "action": "沿道路隧道上方的山坡找树桩，取走上面的金币。",
+          "xp": 2500
+        },
+        {
+          "title": "电视台以东的小屋",
+          "action": "在屋外输入 27495810，进门检查桌上的文件堆。",
+          "xp": 5000
+        },
+        {
+          "title": "市中心银行一楼",
+          "action": "进入银行朝北一侧的办公室，调查笔记本。",
+          "xp": 5000
+        },
+        {
+          "title": "市政厅西侧",
+          "action": "在建筑外桌上找到无线电并调查。",
+          "xp": 5000
+        },
+        {
+          "title": "火车站南侧",
+          "action": "在站外调查翻覆、起火的车辆。",
+          "xp": 5000
+        },
+        {
+          "title": "西部 1 号地堡",
+          "action": "在入口输入 97264138，进入后依次调查两台显像管电视。",
+          "xp": 5000
+        },
+        {
+          "title": "阅读最后一条线索",
+          "action": "回大厅查看第七项，读取扎卡耶夫针对 Armistice 联盟的计划。"
+        }
+      ],
+      "reward": "六个实地目标可核实共 27,500 XP。末页解锁剧情情报，额外 XP 数值待核。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-1",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-tighten-the-noose",
+        "ghost-crosscheck-tighten-the-noose"
+      ]
+    },
+    {
+      "id": "wz-ghost-outside-influence",
+      "name": "Ghost 情报 11 · 外部势力",
+      "original": "Outside Influence",
+      "version": "ghost-cw-s1",
+      "category": "chain",
+      "objective": "从采石场追踪化学品货物，进入当季古拉格候场区，再去 3 号地堡查打字机。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-12-19 已有逐步记录。",
+      "steps": [
+        {
+          "title": "采石场东北山坡",
+          "action": "在采石场东北侧山坡找到并拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "超级商店西南的公寓屋顶",
+          "action": "在顶楼的 SOS 标记旁调查放在木板上的背包。",
+          "xp": 5000
+        },
+        {
+          "title": "采石场 2A 仓库",
+          "action": "到采石场中央标有 2A 的仓库，调查底层电脑。当年的菜单线索写作 2B。",
+          "xp": 5000
+        },
+        {
+          "title": "超级商店内的化学品货箱",
+          "action": "到商店中央找到化学品容器旁的木箱，检查箱上的货运标签。",
+          "xp": 5000
+        },
+        {
+          "title": "港口西南的水道",
+          "action": "沿水道找到标有 18 的口门，在凹进去的入口内调查背包。",
+          "xp": 5000
+        },
+        {
+          "title": "大逃杀的古拉格候场区",
+          "action": "本步要在还能进古拉格的大逃杀对局中被淘汰。进入候场看台后，走到俯瞰竞技场、靠近模型住宅车库的栏杆处交互。",
+          "xp": 5000
+        },
+        {
+          "title": "飞机坟场西北的 3 号地堡",
+          "action": "在入口输入 87624851，进地堡调查打字机。早期菜单图示指向 1 号，实机目标在 3 号。",
+          "xp": 5000
+        },
+        {
+          "title": "阅读目标情报",
+          "action": "在大厅查看最后一项，得知扎卡耶夫已经选定目标。"
+        }
+      ],
+      "reward": "七个实地目标可核实共 32,500 XP。末页解锁剧情情报，额外 XP 数值待核。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-5",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-outside-influence",
+        "ghost-crosscheck-outside-influence"
+      ]
+    },
+    {
+      "id": "wz-ghost-the-war-room",
+      "name": "Ghost 情报 12 · 作战室",
+      "original": "The War Room",
+      "version": "ghost-cw-s1",
+      "category": "chain",
+      "objective": "依照 Ghost 的指示标记小队、读取地堡资料，在市中心发出中止信号，解锁维尔丹斯克剧情终章。",
+      "aliases": "幽灵 情报任务 Intel Missions",
+      "timing": "2020-12-19 已有逐步记录。",
+      "steps": [
+        {
+          "title": "10 号地堡外",
+          "action": "在入口门外的混凝土台沿上拾取金币。",
+          "xp": 2500
+        },
+        {
+          "title": "标记突击小队的位置",
+          "action": "COD Tracker 的取证点在西步行街东南方的公寓屋顶，目标物是背包。同日 Charlie INTEL 的实测是在三处标记中前往靠港口的一处启动信标，也推进了此项。",
+          "xp": 5000
+        },
+        {
+          "title": "了解 Requiem 办公室",
+          "action": "上一项目标完成后，本项自动推进，可在菜单查看，无需另进对局搜索。",
+          "xp": 5000
+        },
+        {
+          "title": "监狱以西的营地",
+          "action": "找到营火，调查营地的背包。",
+          "xp": 5000
+        },
+        {
+          "title": "监狱以西的密码小屋",
+          "action": "在小屋键盘输入 72948531，进屋调查电脑，取得有关地堡的资料。",
+          "xp": 5000
+        },
+        {
+          "title": "在市中心发送中止信号",
+          "action": "到市中心的 BCH4 大楼屋顶，操作无线电天线，发出中止信号。这座楼位于市中心，和第一章用作起点的电视台演播厅分处两地。",
+          "xp": 5000
+        },
+        {
+          "title": "观看维尔丹斯克终章",
+          "action": "十二章情报全部完成后，从大厅的任务页播放结局过场，观看普莱斯阻止扎卡耶夫并与「肥皂」取得联系。"
+        }
+      ],
+      "reward": "六个计奖目标（含自动推进的一项）共 27,500 XP。完成全部十二章再解锁大厅的专属结局过场。",
+      "publicationStatus": "ready",
+      "image": "verdansk-tour-4",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "第二赛季更新移除维尔丹斯克的情报任务。",
+          "source": "ghost-removal"
+        }
+      ],
+      "sources": [
+        "ghost-guide-the-war-room",
+        "ghost-crosscheck-the-war-room"
+      ]
+    },
+    {
+      "id": "wz-stadium-enigma",
+      "name": "初版体育场钥匙卡与密码房",
+      "original": "Stadium Access Cards · Enigma",
+      "version": "stadium-enigma",
+      "category": "chain",
+      "aliases": "蓝卡 钥匙卡 密码房 门禁卡 行政层 行政套房 彩蛋 体育馆 320 Enigma",
+      "trigger": "在当局原版维尔丹斯克体育场拾取蓝色门禁卡即可开始。卡片随机出现在球场、环廊及停车区等位置，卡号决定能打开哪扇门。",
+      "objective": "刷卡读取三处机房的电脑，把数字和符号拼成当局的八位密码，打开顶层 320 套房。",
+      "interaction": "队员可以分头找卡，进机房后把卡号和对应的八位序列报给队友，一起拼出密码。",
+      "steps": [
+        {
+          "title": "在体育场找蓝卡",
+          "action": "搜索球场周围的地面与各层走道，拾取 P2-16、CL-19 或 EL-21。看血条旁的卡号，带到对应楼层。下列三间机房可按找到卡的顺序开启。"
+        },
+        {
+          "title": "P2-16 · 地下停车层",
+          "action": "下到地下停车场底层 P2，刷开标有 P2-16 的机房。启动电脑，从左至右记下全部八位，包括看不懂的图形。"
+        },
+        {
+          "title": "CL-19 · 看台环廊",
+          "action": "到观众席外的环形走廊（Concourse），在靠酒吧的通道找 CL-19 门，刷卡启动电脑，记下第二组八位序列。"
+        },
+        {
+          "title": "EL-21 · 顶层行政区",
+          "action": "上到行政层（Executive Level），刷开 EL-21 机房，从电脑抄下第三组序列。这间机房和最终要开的双扇门是顶层的两个房间。"
+        },
+        {
+          "title": "把三行对齐，解出八位密码",
+          "action": "按第一位到第八位将三行上下对齐。某行显示符号时，看另两行同一位置的数字，用它代换所有相同符号，即可读出本局密码。只拿到两张卡也有机会开门。两行对齐后如果只剩一种未知符号，可以选一个数字代入这个符号的所有位置，再到套房键盘试出正确组合。"
+        },
+        {
+          "title": "解锁 320 套房，拾取 Enigma",
+          "action": "在顶层找到带键盘的会议套房双扇门，用门左边的键盘输入当局密码。进门后到中央会议桌拾取蓝图。"
+        }
+      ],
+      "reward": "CR-56 AMAX 的 Enigma 武器蓝图，可在自定义配置中使用。按 2020 年 COD Tracker 实测，一名队员从桌上拾取即可为全队解锁。三个机房内另有当局战利品。",
+      "publicationStatus": "ready",
+      "image": "verdansk-stadium-1",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-28 实地记录",
+          "text": "体育场地下停车区封闭，地面以上原先上锁的机房可以直接进入，初版刷卡解谜流程至此已下线。",
+          "source": "stadium-removal"
+        }
+      ],
+      "sources": [
+        "stadium-guide",
+        "stadium-video",
+        "stadium-two-cards",
+        "stadium-suite"
+      ],
+      "related": [
+        "wz-ghost-sins-of-the-father"
+      ]
+    },
+    {
+      "id": "wz-bunker-11-phones",
+      "name": "11 号地堡 · 俄语电话解谜",
+      "original": "Bunker 11 · Mud Drauber",
+      "version": "verdansk-bunker11",
+      "category": "chain",
+      "aliases": "十一号地堡 11号地堡 碉堡 电话谜题 摩尔斯电码 莫尔斯电码 MP7 Mud Dauber 地堡11 Bunker Eleven",
+      "trigger": "在原版维尔丹斯克找到能播报俄语口令的电话，按交互键接听即可开始。普通地堡的红色门禁卡在这扇门上无效。",
+      "objective": "听出本局的三个数字，按报数顺序去接对应编号的三部电话，再到军事基地西北的 11 号地堡领取 MP7 蓝图。",
+      "interaction": "队员可以分头寻找播报口令的电话。找到口令后把三个数字按顺序报给全队，接编号电话时逐部确认完成。",
+      "steps": [
+        {
+          "title": "找一部会报数的起始电话",
+          "action": "当年记录的候选点分布在七处，包括戈拉大坝控制室、超级商店北侧蓝楼、电视台办公室、飞机坟场南侧建筑、市中心办公楼、西步行街以南的房屋，以及港口 Vacant 办公楼。先查近处，只有普通拨号音就换点，听到俄语通话和提示音就留下。"
+        },
+        {
+          "title": "听出本局要去的三个号码",
+          "action": "留意两次提示音之间依次念出的三个俄语数字，原样记下先后顺序。同一部起始电话可再接一次重听。下面的对照表把每个读音对应到另一组固定电话。"
+        },
+        {
+          "title": "依次赶到三个编号点，各接一次电话",
+          "action": "只跑本局报到的三个点。比如听到 два、семь、восемь，就先去 Lozoff Pass 的 2 号，再去机场航站楼的 7 号，最后去医院的 8 号。每次接听会响起短长音，第三部接对后会响起确认提示。",
+          "table": {
+            "caption": "俄语报数与编号电话点位",
+            "columns": [
+              "编号",
+              "俄语与近似读音",
+              "电话在哪里"
+            ],
+            "rows": [
+              [
+                "0",
+                "ноль · nol",
+                "阿尔克洛夫峰军事基地。进小办公楼上层，查门右手边的桌子。"
+              ],
+              [
+                "1",
+                "один · odin",
+                "市中心银行。穿过石狮把守的入口，在一楼监控室里找电脑左边的电话。"
+              ],
+              [
+                "2",
+                "два · dva",
+                "军事基地南面的 Lozoff Pass。进商店上楼，楼梯右侧办公室角落有一张桌子。"
+              ],
+              [
+                "3",
+                "три · tri",
+                "喀斯特采石场北端的大砖楼。进控制室，在带键盘的控制台上找电话。"
+              ],
+              [
+                "4",
+                "четыре · chetyre",
+                "伐木场以北的 18 区警局。上楼后左转，到尽头桌边。"
+              ],
+              [
+                "5",
+                "пять · pyat",
+                "BCH4 电视台。从一楼主厅进旁边的办公区，查靠墙的办公桌。"
+              ],
+              [
+                "6",
+                "шесть · shest",
+                "国际机场空管塔。在塔顶的管制室查控制台上的电话。"
+              ],
+              [
+                "7",
+                "семь · sem",
+                "国际机场航站楼。进停机坪上飞机残骸后方的入口，沿楼梯找到房内的桌子。"
+              ],
+              [
+                "8",
+                "восемь · vosem",
+                "维尔丹斯克医院。从正门进接待大厅，查前台的电话。"
+              ],
+              [
+                "9",
+                "девять · devyat",
+                "戈拉大坝底部发电设施。循红色大管道到小控制室，取靠里的白色电话。"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "在军事基地西北打开 11 号地堡",
+          "action": "前往地图北缘、阿尔克洛夫峰军事基地西北的山坡。门上指示灯变绿后，与大门右侧键盘交互即可开门。三个数字用来指路，无需在门口重新输入。"
+        },
+        {
+          "title": "进右侧房间拾取蓝图",
+          "action": "下到地堡内部，穿过主通道右侧的双扇门，在桌上拾取 MP7。门开后仍要拿起这把武器，才会触发蓝图解锁。"
+        }
+      ],
+      "reward": "获得传奇 MP7 武器蓝图 Mud Drauber，可在之后的自定义配置中使用。同期通关记录显示，一名队员拾取即可为全队解锁。地堡内的补给箱另提供当局物资。",
+      "sources": [
+        "bunker11-activation",
+        "bunker11-phones",
+        "bunker11-mud"
+      ],
+      "image": "verdansk-tour-1",
+      "publicationStatus": "ready",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "官方通告关闭了除 10 号地堡外需特殊密码进入的区域。原版维尔丹斯克的 11 号地堡电话路线随之停用。",
+          "source": "Warzone_Mastery_Shipwreck_Missile_Silos_Zombies_Outbreak_Event"
+        }
+      ]
+    },
+    {
+      "id": "wz-metro-maintenance",
+      "name": "地铁维修站 · 市政厅画作与隐藏列车",
+      "original": "Maintenance Station · Firebrand",
+      "version": "verdansk-metro-maintenance",
+      "category": "chain",
+      "aliases": "地铁维修站彩蛋 地铁维修站彩蛋任务 秘密地铁站 地下铁 Subway Metro Downtown City Hall 布鲁恩 Bruen MK9 火印",
+      "trigger": "进入市中心 G6 格的圆顶市政厅，翻过一楼大厅接待台，在墙上键盘输入固定启动码 2179。警报响起、大门封锁后，画作谜题开始计时。",
+      "objective": "在市政厅把四幅画的线索换算成四位密码，取得地铁调度授权，再从机场搭维修专列去隐藏站领取 Firebrand。",
+      "interaction": "可以单人解谜。组队时一人留在终端读画面并输入答案，其余人到大厅与两侧走廊查铭牌，按报画顺序回报。",
+      "steps": [
+        {
+          "title": "市中心 G6 · 启动市政厅封锁",
+          "action": "找到银行旁有圆顶和石柱的市政厅。进门先认清大厅和两侧走廊的画位，再到前台后输入 2179。关门后室内开始灌入毒气，约两分钟后会致命。"
+        },
+        {
+          "title": "前台电脑 · 记四幅画的播放顺序",
+          "action": "操作前台后的电脑。屏幕依次闪出四张画作局部，有时随后出现带正负号的数字。按播放顺序把每幅画和它的加减数记成一组，没跟数字就保留原值。红叉是两组之间的分隔。"
+        },
+        {
+          "title": "大厅与走廊 · 找铭牌并算出四位数",
+          "action": "到对应画作下读取铜牌上的罗马数字，再做这一幅的加减。比如读到 VI、屏幕跟着 −2，这一位就是 4。把四个结果按电脑的播放顺序排列。",
+          "table": {
+            "caption": "画面线索与市政厅画位",
+            "columns": [
+              "屏幕上看到什么",
+              "去哪里读铜牌"
+            ],
+            "rows": [
+              [
+                "勋章",
+                "大厅里佩戴多枚勋章的军官肖像。"
+              ],
+              [
+                "绿色提包",
+                "大厅里的女士肖像，看她手里的绿包。"
+              ],
+              [
+                "蓝色肩章",
+                "从前台后向大厅看，进正前方走廊，找戴尖顶头盔的军人像。"
+              ],
+              [
+                "暗色房屋",
+                "同一条走廊里找夜色中的宅邸。重复悬挂的同一幅画共用数字。"
+              ],
+              [
+                "白色拱门",
+                "走到这条走廊远端，找骑手画像背景里的拱门。"
+              ],
+              [
+                "树丛",
+                "从前台后向大厅看，改走右后方走廊，在外门附近找乡村风景图。"
+              ],
+              [
+                "白色屋顶",
+                "同一侧走廊，查乡村风景图旁的白色大宅画。"
+              ],
+              [
+                "白胡须人脸",
+                "在白色大宅斜对面的空画位读铜牌。这一幅画已被取走，牌子还在。"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "前台电脑 · 先输四个上半字，再输四个下半字",
+          "action": "回到电脑的图形键盘，按顺序选出四个数字各自的上半截，再按相同顺序选出四个下半截，共按八次。出现「Subway Override Authorized」且大门解锁后，才可去机场调车。"
+        },
+        {
+          "title": "国际机场 D4 · 从站台操作室调车",
+          "action": "前往国际机场的地铁入口，下到站台，在站台侧面双扇门后的房间操作电脑，看到「A.E. Train Arriving Soon」提示后回到这侧站台。"
+        },
+        {
+          "title": "看列车目的地，乘 Maintenance 专列",
+          "action": "看车头或站台目的地牌，等标为「Maintenance」的车再上。先到的可能是正常环线列车。维修专列把玩家送到戈拉大坝附近、正常线路图上没有标出的维修站。"
+        },
+        {
+          "title": "隐藏维修站 · 拾取蓝图，再启动回程",
+          "action": "下车进入站台旁双扇门后的房间，拾取 Bruen Mk9 的 Firebrand 蓝图，搜完补给再到另一侧房间操作绿色终端，启动离站程序。回到列车即可返回机场。"
+        }
+      ],
+      "reward": "拾取 Firebrand 可解锁 Bruen Mk9 轻机枪蓝图，供后续自定义配置使用。站内的高级物资供当局使用，同期实录中可见专家加成（Specialist Bonus）、预见（Foresight）和重装甲兵空投等奖励。",
+      "sources": [
+        "metro-firebrand-video",
+        "metro-firebrand-paintings",
+        "metro-airport-room",
+        "metro-firebrand-route"
+      ],
+      "image": "verdansk-metro-2020",
+      "publicationStatus": "ready",
+      "status": "removed",
+      "history": [
+        {
+          "season": "cw-s2",
+          "version": "黑色行动 冷战 S2 · 2021-02-25",
+          "text": "官方确认维尔丹斯克地铁全线停运，机场维修专列与原版隐藏站随之无法抵达。",
+          "source": "Warzone_Mastery_Shipwreck_Missile_Silos_Zombies_Outbreak_Event"
+        }
+      ]
+    },
+    {
+      "id": "fn-infinite-hunt",
+      "version": "fn-infinite-s1",
+      "name": "终结一名 Infinite 的连胜",
+      "original": "End an Infinite’s Run",
+      "category": "hunt",
+      "objective": "在对局中淘汰正在挑战连胜的 Infinite，终结其连胜。",
+      "trigger": "自己没有发起连胜也可以完成。",
+      "interaction": "目标要在新的对局中继续获胜才能延续自己的连胜。",
+      "reward": "推进赛季奖励，可解锁装饰品和消耗道具 Gizmos。",
+      "sources": [
+        "fnInfinite"
+      ],
+      "image": "fnInfiniteArtwork",
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "fn-infinite-master-sprite",
+      "version": "fn-infinite-s1",
+      "name": "提取一只满级精灵",
+      "original": "Master Sprites, Earn Rewards",
+      "category": "chain",
+      "objective": "把装备的精灵升至 5 级，再将它提取。",
+      "trigger": "先装备要培养的精灵，再在对局中积累精灵经验。",
+      "interaction": "达到满级后仍须完成提取，才会推进精通奖励。",
+      "reward": "按精通进度解锁 Gizmos、战斗通行证经验、精灵粉尘和装饰品。",
+      "sources": [
+        "fnInfinite"
+      ],
+      "image": "fnInfiniteArtwork",
+      "publicationStatus": "ready"
+    },
+    {
+      "id": "pubg-442-squad-stage",
+      "version": "pubg-442-squad",
+      "name": "参观军事基地的首秀舞台",
+      "original": "RENEGADE",
+      "category": "deliver",
+      "objective": "在艾伦格造访 Military Base 的 THE SQUAD 首秀舞台一次。",
+      "trigger": "活动期间进入艾伦格，前往军事基地。",
+      "interaction": "这一项以抵达舞台计数，出生点表演和累计击中翻纸板另行计数。",
+      "reward": "整组任务奖励含补给物资箱、黑货票券、聚合物和 THE SQUAD 兑换券。公告未列此项的独立奖励。",
+      "sources": [
+        "pubgSquad"
+      ],
+      "image": "pubgStage",
+      "publicationStatus": "ready"
+    }
+  ],
+  "statuses": {
+    "ended": "活动已结束",
+    "disabled": "曾停用",
+    "legacy": "旧版已关闭",
+    "limited": "限时，结束日待核",
+    "documented": "历史版本有记录",
+    "removed": "对应版本已移除"
+  },
+  "seasons": {
+    "bf-s1": {
+      "game": "redsec",
+      "label": "禁区冲突 · S1（2025）",
+      "sources": [
+        "bfStart",
+        "season_1_california_resistance_mid_season_roadmap"
+      ],
+      "note": ""
+    },
+    "bf-s2": {
+      "game": "redsec",
+      "label": "禁区冲突 · S2（2026）",
+      "sources": [
+        "battlefield_6_game_update_1_2_2_0"
+      ],
+      "note": ""
+    },
+    "bf-s3": {
+      "game": "redsec",
+      "label": "禁区冲突 · S3（2026）",
+      "sources": [
+        "battle_royale_solos_guide_tips_and_tricks",
+        "battlefield_6_game_update_1_3_3_0"
+      ],
+      "note": "1.3.3.0 还移除了国防测试综合体 3 区的任务刷新点，变更针对这个地点。"
+    },
+    "bf-s4": {
+      "game": "redsec",
+      "label": "禁区冲突 · S4（2026）",
+      "sources": [
+        "battlefield_6_game_update_1_4_3_0",
+        "battlefield_season_4_update_event_guide"
+      ],
+      "note": "Deep Six 的公告确认《战地 6》和 REDSEC 共享收集进度，未细分 BR 队列。活动指南写 09-29 截止，1.4.3.0 补丁写 10-12；此处保留两份出处。"
+    },
+    "bf-s5": {
+      "game": "redsec",
+      "label": "禁区冲突 · S5（2026）",
+      "sources": [
+        "battlefield_6_game_update_2_1_2_0",
+        "battlefield_rapid_royale_mode_guide"
+      ],
+      "note": ""
+    },
+    "mw-s2": {
+      "game": "warzone",
+      "label": "现代战争 2019 · S2（2020）",
+      "sources": [
+        "Introducing_a_game_changing_FREE_TO_PLAY_experience_Call_of_Duty_Warzone"
+      ],
+      "note": ""
+    },
+    "mw-s3": {
+      "game": "warzone",
+      "label": "现代战争 2019 · S3（2020）",
+      "sources": [
+        "Call_of_Duty_Warzone_Contracts_Most_Wanted",
+        "bunker11-first"
+      ],
+      "note": "五月更新开放 11 号地堡，须按俄语报数接听三部编号电话。"
+    },
+    "mw-s4": {
+      "game": "warzone",
+      "label": "现代战争 2019 · S4（2020）",
+      "sources": [
+        "Season_Four_Reloaded",
+        "ghost-guide-fractured"
+      ],
+      "note": "维尔丹斯克在本季推出 Ghost 情报。前四章从《断裂》到《新视角》，和当季合约分项查阅。章名同时列出英文原名及说明性中译。"
+    },
+    "mw-s5": {
+      "game": "warzone",
+      "label": "现代战争 2019 · S5（2020）",
+      "sources": [
+        "Black_Ops_Cold_War_Warzone_Reveal_Operation_Know_Your_History_Live_in_Warzone",
+        "verdansk-stadium",
+        "stadium-guide"
+      ],
+      "note": "本季有《失踪小队》《旧伤》《父辈之罪》《新威胁》四章情报。体育场蓝卡解谜单列，《父辈之罪》需两次回到球场。另收录「了解历史」特别行动。"
+    },
+    "mw-s6": {
+      "game": "warzone",
+      "label": "现代战争 2019 · S6（2020）",
+      "sources": [
+        "The_Operators_Guide_to_Trick_or_Treating_in_Warzone",
+        "ghost-guide-secret-trails",
+        "metro-verdansk-official",
+        "metro-firebrand-video"
+      ],
+      "note": "本季有《秘密路线》《收紧绞索》两章情报、市政厅画作与地铁维修站彩蛋，以及万圣节限时活动。"
+    },
+    "cw-s1": {
+      "game": "warzone",
+      "label": "黑色行动 冷战 · S1（2020–21）",
+      "sources": [
+        "prestige_primer_5_warzone_season_one_rebirth_island_event_guide",
+        "ghost-guide-the-war-room"
+      ],
+      "note": "原版维尔丹斯克以《外部势力》和《作战室》收束十二章情报。同期重生岛活动有 16 项挑战，本页收录可在单局交付的首圈和敌车目标。"
+    },
+    "cw-s2": {
+      "game": "warzone",
+      "label": "黑色行动 冷战 · S2（2021）",
+      "sources": [
+        "Warzone_Mastery_Shipwreck_Missile_Silos_Zombies_Outbreak_Event",
+        "ghost-removal",
+        "stadium-removal"
+      ],
+      "note": "本季移除 Ghost 情报任务。体育场地下停车层封闭，另外两间地上机房开放直入。11 号地堡关闭，地铁全线停运，两条原版彩蛋路线随之下线。"
+    },
+    "cw-s3": {
+      "game": "warzone",
+      "label": "黑色行动 冷战 · S3（2021）",
+      "sources": [
+        "prestige_primer_21_hunt_for_adler_call_of_duty_league_midseason_pack",
+        "warzone_nakatomi_plaza_survival_camps_guide"
+      ],
+      "note": ""
+    },
+    "cw-s4": {
+      "game": "warzone",
+      "label": "黑色行动 冷战 · S4（2021）",
+      "sources": [
+        "Prestige_Primer_26_Ground_Fall_Event_Double_XP"
+      ],
+      "note": ""
+    },
+    "cw-s5": {
+      "game": "warzone",
+      "label": "黑色行动 冷战 · S5（2021）",
+      "sources": [
+        "The_Numbers_Are_Coming_in_Season_Five_Reloaded_Heres_What_They_Mean_html"
+      ],
+      "note": ""
+    },
+    "cw-s6": {
+      "game": "warzone",
+      "label": "黑色行动 冷战 · S6（2021）",
+      "sources": [
+        "vanguard_launch_pre_season_one_warzone_pacific_roadmap",
+        "call_of_duty_warzone_operation_flashback_mode_intel"
+      ],
+      "note": ""
+    },
+    "vg-s1": {
+      "game": "warzone",
+      "label": "先锋 · S1（2021–22）",
+      "sources": [
+        "call_of_duty_festive_fervor_2021_gifts_bundles_deals_events_html"
+      ],
+      "note": ""
+    },
+    "vg-s2": {
+      "game": "warzone",
+      "label": "先锋 · S2（2022）",
+      "sources": [
+        "call_of_duty_warzone_season_two_pois_caldera_nebula_v_tips"
+      ],
+      "note": ""
+    },
+    "vg-s3": {
+      "game": "warzone",
+      "label": "先锋 · S3（2022）",
+      "sources": [
+        "call_of_duty_warzone_operation_monarch_limited_time_mode_guide"
+      ],
+      "note": ""
+    },
+    "vg-s4": {
+      "game": "warzone",
+      "label": "先锋 · S4（2022）",
+      "sources": [
+        "call_of_duty_warzone_fortunes_keep_new_caldera_map_guide"
+      ],
+      "note": ""
+    },
+    "vg-s5": {
+      "game": "warzone",
+      "label": "先锋 · S5（2022）",
+      "sources": [
+        "call_of_duty_warzone_season_five_caldera_last_stand_map_intel"
+      ],
+      "note": ""
+    },
+    "mw2-s1": {
+      "game": "warzone",
+      "label": "现代战争 II · S1（2022–23）",
+      "sources": [
+        "call_of_duty_warzone_2_0_season_01_dmz_battle_royale_overview"
+      ],
+      "note": ""
+    },
+    "mw2-s2": {
+      "game": "warzone",
+      "label": "现代战争 II · S2（2023）",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_02_Patch_Notes"
+      ],
+      "note": ""
+    },
+    "mw2-s3": {
+      "game": "warzone",
+      "label": "现代战争 II · S3（2023）",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_03_Patch_Notes_html"
+      ],
+      "note": ""
+    },
+    "mw2-s4": {
+      "game": "warzone",
+      "label": "现代战争 II · S4（2023）",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_04_Patch_Notes"
+      ],
+      "note": ""
+    },
+    "mw2-s5": {
+      "game": "warzone",
+      "label": "现代战争 II · S5（2023）",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_2_Season_05_Patch_Notes"
+      ],
+      "note": ""
+    },
+    "mw2-s6": {
+      "game": "warzone",
+      "label": "现代战争 II · S6（2023）",
+      "sources": [
+        "Call_of_Duty_Modern_Warfare_II_Warzone_Season_06_Patch_Notes"
+      ],
+      "note": ""
+    },
+    "mw3-s1": {
+      "game": "warzone",
+      "label": "现代战争 III · S1（2023–24）",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_1_patch_notes"
+      ],
+      "note": ""
+    },
+    "mw3-s2": {
+      "game": "warzone",
+      "label": "现代战争 III · S2（2024）",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_2_patch_notes"
+      ],
+      "note": ""
+    },
+    "mw3-s3": {
+      "game": "warzone",
+      "label": "现代战争 III · S3（2024）",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_3_patch_notes"
+      ],
+      "note": ""
+    },
+    "mw3-s4": {
+      "game": "warzone",
+      "label": "现代战争 III · S4（2024）",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_4_patch_notes"
+      ],
+      "note": ""
+    },
+    "mw3-s5": {
+      "game": "warzone",
+      "label": "现代战争 III · S5（2024）",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_5_patch_notes"
+      ],
+      "note": ""
+    },
+    "mw3-s6": {
+      "game": "warzone",
+      "label": "现代战争 III · S6（2024）",
+      "sources": [
+        "call_of_duty_mwiii_warzone_season_6_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo6-s1": {
+      "game": "warzone",
+      "label": "黑色行动 6 · S1（2024–25）",
+      "sources": [
+        "call_of_duty_bo6_warzone_season_01_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo6-s2": {
+      "game": "warzone",
+      "label": "黑色行动 6 · S2（2025）",
+      "sources": [
+        "call_of_duty_bo6_warzone_season_01_patch_notes_turn167search3"
+      ],
+      "note": ""
+    },
+    "bo6-s3": {
+      "game": "warzone",
+      "label": "黑色行动 6 · S3（2025）",
+      "sources": [
+        "wzBack"
+      ],
+      "note": ""
+    },
+    "bo6-s4": {
+      "game": "warzone",
+      "label": "黑色行动 6 · S4（2025）",
+      "sources": [
+        "call_of_duty_bo6_warzone_season_04_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo6-s5": {
+      "game": "warzone",
+      "label": "黑色行动 6 · S5（2025）",
+      "sources": [
+        "call_of_duty_black_ops_6_warzone_zombies_season_5_announcement"
+      ],
+      "note": ""
+    },
+    "bo6-s6": {
+      "game": "warzone",
+      "label": "黑色行动 6 · S6（2025）",
+      "sources": [
+        "call_of_duty_bo6_warzone_season_06_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo7-s1": {
+      "game": "warzone",
+      "label": "黑色行动 7 · S1（2025–26）",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_01_reloaded_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo7-s2": {
+      "game": "warzone",
+      "label": "黑色行动 7 · S2（2026）",
+      "sources": [
+        "black_ops_7_black_ops_royale_battle_royale_deep_dive"
+      ],
+      "note": ""
+    },
+    "bo7-s3": {
+      "game": "warzone",
+      "label": "黑色行动 7 · S3（2026）",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_03_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo7-s4": {
+      "game": "warzone",
+      "label": "黑色行动 7 · S4（2026）",
+      "sources": [
+        "wzChamp26"
+      ],
+      "note": ""
+    },
+    "bo7-s5": {
+      "game": "warzone",
+      "label": "黑色行动 7 · S5（2026）",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_05_patch_notes"
+      ],
+      "note": ""
+    },
+    "bo7-s6": {
+      "game": "warzone",
+      "label": "黑色行动 7 · S6（2026）",
+      "sources": [
+        "call_of_duty_bo7_warzone_season_06_patch_notes"
+      ],
+      "note": ""
+    },
+    "mw4-s1": {
+      "game": "warzone",
+      "label": "现代战争 4 · S1（2026）",
+      "sources": [
+        "wzNew"
+      ],
+      "note": ""
+    }
+  }
+}

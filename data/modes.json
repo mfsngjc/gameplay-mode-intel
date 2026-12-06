@@ -1210,13 +1210,21 @@
     "imageSource": "EA 官方 Winter Express 场景图（2020 回归版本）（本地归档）",
     "launchDate": "2019-12-12",
     "launchLabel": "2019 年 12 月 12 日",
-    "launchNote": "模式于第 3 赛季的冬季节庆活动（Holo-Day Bash）首次推出，后续多次在冬季回归；具体回归版的重生、装备和计分规则可能调整。",
+    "launchNote": "模式于第 3 赛季的冬季节庆活动（Holo-Day Bash）首次推出，后续多次在冬季回归；具体回归版的重生、装备和计分规则可能调整。 EA 于 2026 年 12 月 3 日公布新一轮排期，12 月 8 日至 2027 年 1 月 5 日。三队争夺列车，五种预设配装可选，先赢三轮获胜。",
     "gameplayTypes": [
       "casual"
     ],
     "isLtm": true,
     "imageSourceUrl": "https://www.ea.com/games/battlefield/news/season-7-holoday-bash",
-    "imageOriginalUrl": "https://media.contentapi.ea.com/content/dam/apex-legends/common/s7-holo-day-bash/apex-legends-screenshot-season7-holoday-10-train-location-04-clean.png.adapt.1920w.png"
+    "imageOriginalUrl": "https://media.contentapi.ea.com/content/dam/apex-legends/common/s7-holo-day-bash/apex-legends-screenshot-season7-holoday-10-train-location-04-clean.png.adapt.1920w.png",
+    "reviewedAt": "2026-12-07",
+    "scheduledReturn": {
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-05",
+      "publishedDate": "2026-12-03",
+      "status": "scheduled",
+      "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event"
+    }
   },
   {
     "id": "apex-armed-dangerous-2019",
@@ -4148,13 +4156,10 @@
     "publicationStatus": "ready",
     "reviewedAt": "2026-11-20",
     "globalRules": {
-      "endDate": "2026-11-01",
-      "intro": "玩家选中的全场卡带同时影响自己、队友和所有对手，效果可持续至对局结束。8 月下旬热修后，一局更容易出现两至三次选择机会。",
+      "intro": "第 7 章第 4 赛季大逃杀的历史规则。地图上的 Override 主机激活后，第一名与它交互的玩家从随机出现的三个选项中选一个。全场卡带对争夺者、队友和所有对手一同生效，已选效果可延续到本局结束。8 月下旬热修后，一局更容易出现两至三次选择机会。",
       "groups": [
         {
           "title": "v42.00 · 8 月 20 日",
-          "version": "v42.00",
-          "date": "2026-08-20",
           "sourceUrl": "https://communities.epicgames.com/thread/v42-00-fortnite-override-battle-royale-update-notes/L5R3/",
           "rules": [
             {
@@ -4170,89 +4175,32 @@
             {
               "name": "额外生命",
               "english": "Extra Life",
-              "effect": "每名玩家各有一次机会，在即将被淘汰时重生。",
-              "updates": [
-                {
-                  "date": "2026-08-27",
-                  "detail": "全场版停用。当晚仅恢复小队版。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "每名玩家各有一次机会，在即将被淘汰时重生。全场版于 8 月 27 日停用，当晚重新开放的是小队版。"
             },
             {
               "name": "脱战恢复",
               "english": "Constant Heal",
-              "effect": "连续 5 秒没有受到伤害后开始回复，先恢复生命，再恢复护盾。",
-              "updates": [
-                {
-                  "date": "2026-10-01",
-                  "detail": "退出全场轮换。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "连续 5 秒没有受到伤害后开始回复，先恢复生命，再恢复护盾。10 月 1 日退出轮换。"
             },
             {
               "name": "额外护盾",
               "english": "Overshield",
-              "effect": "已有额外护盾的玩家获得更高上限，原本没有的玩家也会获得一层可再生的额外护盾。",
-              "updates": [
-                {
-                  "date": "2026-10-02",
-                  "detail": "建造模式的额外护盾上限从 100 调至 75。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "已有额外护盾的玩家获得更高上限，原本没有的玩家也会获得一层可再生的额外护盾。10 月 2 日，建造模式的额外护盾上限从 100 调至 75。"
             },
             {
               "name": "爆头增伤",
               "english": "Headshot",
-              "effect": "玩家命中头部时，原有爆头伤害乘以 1.5。",
-              "updates": [
-                {
-                  "date": "2026-08-27",
-                  "detail": "一度停用，当晚重新开放，出现几率下调 25%。",
-                  "source": "cartridges"
-                },
-                {
-                  "date": "2026-10-01",
-                  "detail": "退出全场轮换。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "玩家命中头部时，原有爆头伤害乘以 1.5。10 月 1 日退出轮换。"
             },
             {
               "name": "快速射手",
               "english": "Speed Shooter",
-              "effect": "武器射得更快，换弹也更快。首发射速加成是 50%。",
-              "updates": [
-                {
-                  "date": "2026-08-27",
-                  "detail": "一度停用，当晚重新开放，出现几率下调 25%。",
-                  "source": "cartridges"
-                },
-                {
-                  "date": "2026-10-01",
-                  "detail": "退出全场轮换。",
-                  "source": "cartridges"
-                },
-                {
-                  "date": "2026-10-02",
-                  "detail": "射速加成参数从 50% 调至 30%。此时全场版已退出轮换。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "武器射得更快，换弹也更快。首发射速加成是 50%。10 月 1 日全场版退出轮换。"
             },
             {
               "name": "强力镐",
               "english": "Power Pickaxe",
-              "effect": "镐的打击伤害提高。对玩家和非玩家角色为原来的 20 倍，对场景物体为 10 倍。",
-              "updates": [
-                {
-                  "date": "2026-10-01",
-                  "detail": "退出全场轮换。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "镐的打击伤害提高。对玩家和非玩家角色为原来的 20 倍，对场景物体为 10 倍。10 月 1 日退出轮换。"
             },
             {
               "name": "优质战利品",
@@ -4278,195 +4226,84 @@
         },
         {
           "title": "v42.10 · 9 月 3 日起",
-          "version": "v42.10",
-          "date": "2026-09-03",
           "sourceUrl": "https://communities.epicgames.com/thread/v42-10-fortnite-override-battle-royale-update-notes/y3Ub/",
           "rules": [
             {
               "name": "大头模式",
               "english": "Big Head Mode",
-              "effect": "所有玩家角色的头部同时变大。Epic 的公告只说明外观变化。",
-              "updates": [
-                {
-                  "date": "2026-10-15",
-                  "detail": "缩小索尼克、兔八哥等部分外观的头部，减少举枪瞄准时的视野遮挡。",
-                  "source": "v42.40"
-                }
-              ]
+              "effect": "所有玩家角色的头部同时变大。Epic 的公告只说明外观变化。"
             },
             {
               "name": "道具搜寻",
               "english": "Prop Hunt",
-              "effect": "玩家蹲下并静止数秒，就会变成场景道具，可以藏在环境中。",
-              "updates": [
-                {
-                  "date": "2026-10-02",
-                  "detail": "普通版退出轮换。",
-                  "source": "cartridges"
-                },
-                {
-                  "date": "2026-10-15",
-                  "detail": "修复首次使用时角色外观未变成道具的问题。",
-                  "source": "v42.40"
-                },
-                {
-                  "date": "2026-10-31",
-                  "detail": "收官日，Epic 将 Prop Hunt 列为控制台必出选项。",
-                  "source": "finale"
-                }
-              ]
+              "effect": "玩家蹲下并静止数秒，就会变成场景道具，可以藏在环境中。普通版于 10 月 2 日退出轮换。"
             },
             {
               "name": "动作英雄",
               "english": "Action Hero",
-              "effect": "身在空中时举枪瞄准会短暂滞空，同时提高空中伤害。武器记录的倍率为突击步枪、手枪及冲锋枪 1.2 倍，霰弹枪 1.15 倍，狙击枪 1.1 倍。",
-              "updates": [
-                {
-                  "date": "2026-10-02",
-                  "detail": "空中瞄准的散布减幅提高。突击步枪及冲锋枪从 55% 调至 65%，霰弹枪从 50% 调至 60%，手枪从 50% 调至 65%，其他类别从 40% 调至 60%。",
-                  "source": "cartridges"
-                },
-                {
-                  "date": "2026-10-15",
-                  "detail": "退出轮换。",
-                  "source": "v42.40"
-                }
-              ]
+              "effect": "身在空中时举枪瞄准会短暂滞空，同时提高空中伤害。武器记录的倍率为突击步枪、手枪及冲锋枪 1.2 倍，霰弹枪 1.15 倍，狙击枪 1.1 倍。10 月 15 日退出轮换。"
             },
             {
               "name": "神射手",
               "english": "Sharpshooter",
-              "effect": "武器后坐力和射击散布都减小，连续开火时弹着点更集中。",
-              "releaseDate": "2026-09-10"
+              "effect": "9 月 3 日预告，9 月 10 日开放。武器后坐力和射击散布都减小，连续开火时弹着点更集中。"
             }
           ]
         },
         {
           "title": "v42.20 · 9 月 17 日起",
-          "version": "v42.20",
-          "date": "2026-09-17",
           "sourceUrl": "https://communities.epicgames.com/thread/v42-20-fortnite-override-battle-royale-update-notes/g1Wm/",
           "rules": [
             {
               "name": "恢复",
               "english": "Recovery",
-              "effect": "任何玩家用任意武器淘汰对手，目标所在位置都会生成可拾取的治疗球。",
-              "updates": [
-                {
-                  "date": "2026-09-17",
-                  "detail": "上线当日，卡带从 Prize Plus 更名为 Recovery。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "任何玩家用任意武器淘汰对手，目标所在位置都会生成可拾取的治疗球。"
             },
             {
               "name": "动态风暴",
               "english": "Dynamic Storm",
-              "effect": "风暴按照场上剩余人数调整等待和收缩时间。",
-              "updates": [
-                {
-                  "date": "2026-09-18",
-                  "detail": "缩圈速度调慢。例如剩 20 人时，等待时间缩短 10%，收缩时长恢复常规值。",
-                  "source": "cartridges"
-                },
-                {
-                  "date": "2026-10-02",
-                  "detail": "缩圈再次加快。剩 20 人时，等待与收缩均缩短 50%。剩 10 人或 5 人时，等待缩短 40%，收缩缩短 60%。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "风暴按照场上剩余人数调整等待和收缩时间。以 10 月 2 日热修后的参数为例，剩 20 人时两段时间各缩短 50%，剩 10 人或 5 人时等待缩短 40%、收缩缩短 60%。"
             },
             {
               "name": "超级射击",
               "english": "Super Shot",
-              "effect": "持续开火并消耗弹药会周期性打出火箭，游戏参数记录为每消耗 15 发弹药触发一次。",
-              "updates": [
-                {
-                  "date": "2026-10-15",
-                  "detail": "退出轮换。",
-                  "source": "v42.40"
-                }
-              ]
+              "effect": "持续开火并消耗弹药会周期性打出火箭，游戏参数记录为每消耗 15 发弹药触发一次。10 月 15 日退出轮换。"
             },
             {
               "name": "落地爆炸",
               "english": "Big Boom",
-              "effect": "玩家从高处落下时免受坠落伤害，并在落点对周围敌人造成范围伤害。下落越久，爆炸越强，记录伤害为 120 至 150 点。",
-              "updates": [
-                {
-                  "date": "2026-10-15",
-                  "detail": "退出轮换。",
-                  "source": "v42.40"
-                }
-              ]
+              "effect": "玩家从高处落下时免受坠落伤害，并在落点对周围敌人造成范围伤害。下落越久，爆炸越强，记录伤害为 120 至 150 点。10 月 15 日退出轮换。"
             },
             {
               "name": "治疗过载",
               "english": "Healing Overdrive",
-              "effect": "玩家每次触发治疗时，还会获得持续 12 秒的过载状态。",
-              "updates": [
-                {
-                  "date": "2026-10-15",
-                  "detail": "退出轮换。",
-                  "source": "v42.40"
-                }
-              ]
+              "effect": "玩家每次触发治疗时，还会获得持续 12 秒的过载状态。10 月 15 日退出轮换。"
             },
             {
               "name": "猎手追踪",
               "english": "Hunter Scavenger",
-              "effect": "击伤敌人会给目标加上标记，敌人被淘汰后，其位置还会短暂显示在地图上。卡带记录为最多标记 3 人、持续 5 秒。",
-              "updates": [
-                {
-                  "date": "2026-10-15",
-                  "detail": "修复身处风暴中时敌人标记音效反复播放的问题。",
-                  "source": "v42.40"
-                },
-                {
-                  "date": "2026-10-31",
-                  "detail": "万圣节收官日，控制台必出此选项。",
-                  "source": "finale"
-                }
-              ]
+              "effect": "击伤敌人会给目标加上标记，敌人被淘汰后，其位置还会短暂显示在地图上。卡带记录为最多标记 3 人、持续 5 秒。"
             },
             {
               "name": "压制火力",
               "english": "Endless Shooter",
-              "effect": "远程武器弹匣容量翻倍，并获得无限备用弹药，仍需换弹。Epic 预告中使用的名称为 Suppressing Fire。",
-              "releaseDate": "2026-09-24"
+              "effect": "9 月 24 日开放。远程武器弹匣容量翻倍，并获得无限备用弹药，仍需换弹。Epic 的 9 月 17 日预告使用了 Suppressing Fire 这一名称。"
             },
             {
               "name": "伤害汲取",
               "english": "Health Siphon",
-              "effect": "命中造成伤害就会恢复攻击者的生命值，无需完成淘汰。",
-              "releaseDate": "2026-09-24",
-              "updates": [
-                {
-                  "date": "2026-10-02",
-                  "detail": "生命回复从所造成伤害的 10% 提高到 30%。",
-                  "source": "cartridges"
-                }
-              ]
+              "effect": "9 月 24 日开放。命中造成伤害就会恢复攻击者的生命值，无需完成淘汰。10 月 2 日，回复比例由所造成伤害的 10% 提高到 30%。"
             }
           ]
         },
         {
           "title": "v42.30 · 10 月 1 日万圣节更新",
-          "version": "v42.30",
-          "date": "2026-10-01",
           "sourceUrl": "https://communities.epicgames.com/thread/fortnitemares-2026-curses-battle-royale-reload-and-more/L4S8/",
           "rules": [
             {
               "name": "诡影疾奔",
               "english": "Spooky Sprinter",
-              "effect": "玩家冲刺时进入隐身状态。所有队伍都可以利用冲刺接近敌人或脱离视线。",
-              "updates": [
-                {
-                  "date": "2026-10-31",
-                  "detail": "万圣节收官日，控制台必出此选项。",
-                  "source": "finale"
-                }
-              ]
+              "effect": "玩家冲刺时进入隐身状态。所有队伍都可以利用冲刺接近敌人或脱离视线。"
             },
             {
               "name": "狂战",
@@ -4496,20 +4333,18 @@
           ]
         }
       ],
-      "note": "这些卡带属于第 7 章第 4 赛季。v42.30 的六项卡带随 10 月 1 日万圣节更新加入。11 月 1 日进入 v43.00「宝藏猎人」后，规则控制台退出大逃杀。控制台也曾提供小队专属卡带，例如「升级」（Level Up）会在每位队员脚下生成一把神话品质王国之钥，只惠及占领队。",
-      "evidenceNote": "版本号链接至 Epic 公告。表内热修沿用美东日期。精确数值、实际开放与停用日期，以及猎手追踪、糖果加速的完整效果，另据 Fortnite Wiki 收录的游戏内卡带和版本历史核对。",
+      "note": "11 月 1 日切换到 v43.00「宝藏猎人」后，规则控制台退出大逃杀。小队专属的「升级」（Level Up）会在每位队员脚下生成一把神话品质王国之钥，只惠及占领队。",
+      "evidenceNote": "各组的 Epic 补丁说明记录规则效果和更新安排。精确数值、实际开启与停用日期，以及猎手追踪、糖果加速的完整卡带说明，另据 Fortnite Wiki 收录的游戏内文字和版本记录核对。热修日期沿用美东日期。",
       "sources": [
         {
           "label": "Epic 简体中文赛季公告",
           "url": "https://www.fortnite.com/news/fortnite-override-break-the-rules-change-the-game?lang=zh-Hans"
         },
         {
-          "id": "v42.40",
-          "label": "Epic v42.40 轮换调整与修复",
+          "label": "Epic v42.40 移出轮换的四项规则",
           "url": "https://communities.epicgames.com/thread/v42-40-fortnite-override-battle-royale-update-notes/AKuW/"
         },
         {
-          "id": "cartridges",
           "label": "Fortnite Wiki · 已上线卡带与热修历史",
           "url": "https://fortnite.weirdgloop.org/w/Match_Overrides"
         },
@@ -4520,11 +4355,6 @@
         {
           "label": "Epic · 11 月 1 日新赛季",
           "url": "https://www.fortnite.com/news/fortnite-treasure-hunters-the-greatest-adventure-of-all-time"
-        },
-        {
-          "id": "finale",
-          "label": "Epic 万圣节收官日的控制台选项",
-          "url": "https://communities.epicgames.com/thread/the-final-spritemare-begins-october-27/yo7h"
         }
       ]
     },
@@ -18848,7 +18678,7 @@
     "game": "和平精英",
     "modeName": "地铁逃生：装甲对决",
     "year": "2026",
-    "date": "2026.11.10",
+    "date": "2026-11-15",
     "tags": [
       "casual",
       "ltm"
@@ -18866,19 +18696,22 @@
     "imageUrl": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
     "imageSource": "官方活动总览配图",
     "launchDate": null,
-    "launchLabel": "官方预定 2026-11-14",
-    "launchNote": "腾讯官网正式补丁列出此玩法与 11 月 14 日 CH.15 投放计划。官方 11 月 12 日发布预告，尚缺此入口首开记录。",
+    "launchLabel": "最迟 2026-11-15 已开放",
+    "launchNote": "11 月 14 日是 CH.15 预定开放日。11 月 15 日官方周末公告确认装甲对决已开放，首次可进入的确切时刻待核。",
     "gameplayTypes": [
       "casual"
     ],
     "isLtm": true,
     "imageAssetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
     "imageSourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-07",
     "publishedDate": "2026-11-10",
     "publicationStatus": "ready",
-    "launchDateStatus": "scheduled",
-    "scheduledLaunchDate": "2026-11-14"
+    "launchDateStatus": "confirmed",
+    "scheduledLaunchDate": "2026-11-14",
+    "releaseConfirmedBy": "2026-11-15",
+    "launchProofUrl": "https://www.sina.cn/news/detail/5365556173867361.html",
+    "followUpSourceUrl": "https://gp.qq.com/gicp/news/1134/18959424.html"
   },
   {
     "id": "hpjy-metro-deathmatch-practice-2026",
@@ -18922,7 +18755,7 @@
     "game": "三角洲行动",
     "modeName": "乘锋破浪（Flagship Frenzy）",
     "year": "2026",
-    "date": "2026-09-22",
+    "date": "2026-09-24",
     "publishedDate": "2026-09-22",
     "tags": [
       "objective",
@@ -18946,20 +18779,23 @@
       "warfare"
     ],
     "isLtm": true,
-    "launchDate": null,
-    "launchDateStatus": "scheduled",
+    "launchDate": "2026-09-24",
+    "launchDateStatus": "confirmed",
     "scheduledLaunchDate": "2026-09-24",
-    "launchLabel": "官方公布 2026 年 9 月 24 日至 10 月 15 日",
-    "launchNote": "Garena 中英文公告列 9 月 24 日至 10 月 15 日，中文名为「乘锋破浪」。官方两周年 Steam 后续公告也将该玩法列为已开放。准确首开时间仍待核实。",
-    "reviewedAt": "2026-11-16",
-    "publicationStatus": "ready"
+    "launchLabel": "2026 年 9 月 24 日开放",
+    "launchNote": "9 月 24 日发行方周年公告确认当天可进入。Garena 与发行方均列活动至 10 月 15 日。",
+    "reviewedAt": "2026-12-07",
+    "publicationStatus": "ready",
+    "launchProofUrl": "https://steamcommunity.com/games/2507950/announcements/detail/694271289525799608?l=english",
+    "eventStartDate": "2026-09-24",
+    "eventEndDate": "2026-10-15"
   },
   {
     "id": "delta-force-ultra-overload-2026",
     "game": "三角洲行动",
     "modeName": "无双超载（Ultra Overload）",
     "year": "2026",
-    "date": "2026-09-22",
+    "date": "2026-09-24",
     "publishedDate": "2026-09-22",
     "tags": [
       "combat"
@@ -18981,13 +18817,16 @@
       "warfare"
     ],
     "isLtm": true,
-    "launchDate": null,
-    "launchDateStatus": "scheduled",
+    "launchDate": "2026-09-24",
+    "launchDateStatus": "confirmed",
     "scheduledLaunchDate": "2026-09-24",
-    "launchLabel": "官方公布 2026 年 9 月 24 日至 10 月 15 日",
-    "launchNote": "Garena 中英文公告列 9 月 24 日至 10 月 15 日。官方两周年 Steam 后续公告将无双超载列为已开放，未给出准确首开时间。",
-    "reviewedAt": "2026-11-16",
-    "publicationStatus": "ready"
+    "launchLabel": "2026 年 9 月 24 日开放",
+    "launchNote": "9 月 24 日发行方周年公告确认当天可进入。Garena 与发行方均列活动至 10 月 15 日。",
+    "reviewedAt": "2026-12-07",
+    "publicationStatus": "ready",
+    "launchProofUrl": "https://steamcommunity.com/games/2507950/announcements/detail/694271289525799608?l=english",
+    "eventStartDate": "2026-09-24",
+    "eventEndDate": "2026-10-15"
   },
   {
     "id": "hpjy-ranked-harbor-annihilation-2026",
@@ -19154,135 +18993,894 @@
     "publicationStatus": "ready"
   },
   {
-    "id": "pubg-slb-dawnbreakers-nightmare-2026",
-    "game": "PUBG",
-    "modeName": "被遗留的幸存者：隆都破晓·噩梦（HLB: Dawnbreakers of Rondo — Nightmare）",
-    "year": "2026",
-    "date": "2026-11-04",
+    "id": "ow-flashpoint-2023",
+    "game": "守望先锋",
+    "modeName": "闪点作战（Flashpoint）",
+    "year": "2023",
+    "date": "2023-08-10",
+    "publishedDate": "2023-08-10",
     "tags": [
-      "pve",
-      "objective"
-    ],
-    "type": [
-      "4 人合作 PVE",
-      "单一高难度",
-      "据点防守与撤离"
-    ],
-    "oneLineRule": "最多 4 人只在燃烧的嘉德纳城挑战噩梦难度，以更多油桶启动发电机，并在强化饥饿者的围攻下守住蓄电器完成撤离。",
-    "mechanicChange": "本次回归取消新手、老兵难度与六个场景投票，只保留嘉德纳城的噩梦难度。特殊饥饿者种类更多、出现更早且刷新更频繁，全部敌人的攻击力与生命值提高；启动发电机需要更多油桶，最终蓄电器防守也更难。\n\n玩法按四人小队平衡，不会随实际队伍人数缩放；玩家可以单人匹配进入。官方另设按最快通关时间排序的排行榜。",
-    "tempoImpact": "场景与难度选择被取消后，准备阶段更短，但搜集油桶和最终守点的资源压力更高；单人或缺员队伍仍面对四人标准，队伍分工和装置布置更重要。",
-    "designObservation": "回归玩法可以通过收窄场景、固定最高难度和加入竞速榜形成明确的新挑战层，而不必重写原有搜集、制作与防守循环。",
-    "sourceUrl": "https://pubg.com/en-asia/news/11338",
-    "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261028/3bbcMwyT.jpg",
-    "imageSource": "KRAFTON 官方 Update 44.1 公告主视觉",
-    "launchDate": "2026-11-04",
-    "launchLabel": "电脑端：2026年11月4日维护后至11月25日 07:00 UTC；主机端：11月12日维护后至12月3日 07:00 UTC",
-    "launchNote": "官方在 Update 44.1 中把本次回归称为单一“Nightmare”难度，并公布了与10月版不同的场景、敌人、油桶数量和队伍缩放规则，因此单独记录。中文副标题为说明性译法。",
-    "gameplayTypes": [
-      "pve"
-    ],
-    "isLtm": true
-  },
-  {
-    "id": "pubg-xeno-point-hell-2026",
-    "game": "PUBG",
-    "modeName": "异种据点：地狱（Xeno Point: Hell）",
-    "year": "2026",
-    "date": "2026-11-18",
-    "tags": [
-      "pve",
       "objective",
-      "power"
+      "space"
     ],
     "type": [
-      "合作 PVE",
-      "动态人数平衡",
-      "死亡装备惩罚"
+      "5v5 对称大地图",
+      "多点轮换占领",
+      "三点决胜"
     ],
-    "oneLineRule": "预定开放后，1 至 4 人将挑战单一地狱难度；敌人按区域和当前人数动态调整，死亡会随机失去一件已装备武器或装备。",
-    "mechanicChange": "原来的普通、困难、不可能三档被合并为地狱难度：第一区沿用原普通强度，第二区对应原困难，第三区和母舰对应原不可能。敌人生命、攻击力和货币量会按当前 1 至 4 人队伍人数动态调整，成员加入或离开阶段时会重新平衡并提示。\n\n护甲原有的换弹无敌改为短时减伤；超级技能和治疗的无敌仍保留。玩家死亡或中途离开阶段时，随机失去一件已装备武器或装备，并清空背包；部分技能改为让下一次复活保留武器、保留装备或携带肾上腺素注射器。",
-    "tempoImpact": "动态人数平衡降低缺员带来的固定难度落差，但死亡会直接破坏构筑，队伍需要更早评估是否继续推进；越靠近母舰，敌人基准越高，保命技能和复活后的装备保留价值随之上升。",
-    "designObservation": "在合作副本中把难度曲线绑定区域、把敌人数值绑定实时人数，并让死亡损失构筑，可以同时维持小队规模弹性和高难度的长期代价。",
-    "sourceUrl": "https://pubg.com/en-asia/news/11338",
-    "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261028/3bbcMwyT.jpg",
-    "imageSource": "KRAFTON 官方 Update 44.1 公告主视觉",
-    "launchDate": "2026-11-18",
-    "launchLabel": "预定：电脑端2026年11月18日 07:00 UTC 至12月2日维护前；主机端11月26日 07:00 UTC 至12月10日维护前",
-    "launchNote": "公告日为2026年11月3日。电脑端在本轮执行日尚未开放，属于已公布且有明确排期的玩法；时间轴不得提前标为已上线。中文副标题为说明性译法。",
+    "oneLineRule": "5v5 对称大型地图核心模式：场内共设 5 个「闪点」，每次激活 1 个供双方争夺，率先占领 3 个闪点的队伍获胜。",
+    "mechanicChange": "开局首先解锁地图中央闪点；每当一方完成占领并拿到 1 分后，当前点位关闭，系统按规则在大型对称地图的其他区域解锁下一个待占领闪点，无需回合读条重置。\n\n首发包含苏拉瓦萨（Suravasa）与新渣客城（New Junk City）两张大尺寸地图，后续扩充阿特利斯（Aatlis）等场地。模式先进入快速比赛与专属街机入口，随后纳入竞技比赛核心图池。",
+    "tempoImpact": "点位切换不重置终极技能充能与站位，刚赢下上一点的队伍需立即规划转点路线，落败方则可借助出生点位置提前卡住通往下一闪点的要道。",
+    "designObservation": "把多回合占领控制（Control）合并到同一张连续大地图内，用动态刷点替代回合切换，使转点速度与大招留存管理成为胜负关键。",
+    "sourceUrl": "https://steamcommunity.com/games/2357570/announcements/detail/3682308174193069503",
+    "additionalSourceUrls": [
+      "https://overwatch.blizzard.com/en-us/news/patch-notes/"
+    ],
+    "imageUrl": "assets/mode-official/ow-flashpoint-2023.png",
+    "imageSource": "《守望先锋》「入侵（Invasion）」官方公告中的闪点作战专属配图（本地归档）",
+    "imageSourceUrl": "https://steamcommunity.com/games/2357570/announcements/detail/3682308174193069503",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/44392706/1dc36f3e02c1bdfe927ad9a87c11f9b33fbea389.png",
+    "launchDate": "2023-08-10",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2023 年 8 月 10 日上线",
+    "launchNote": "2023 年 8 月 10 日随《守望先锋》第 6 赛季「入侵」及 Steam 版同步上线，后常驻于快速与竞技比赛。",
+    "searchAliases": [
+      "Flashpoint",
+      "闪点作战",
+      "苏拉瓦萨",
+      "新渣客城"
+    ],
     "gameplayTypes": [
-      "pve"
+      "casual"
     ],
-    "isLtm": true
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
   },
   {
-    "id": "apex-godzilla-event-2026",
-    "game": "Apex Legends",
-    "modeName": "哥斯拉事件（Godzilla Event）",
-    "year": "2026",
-    "date": "2026-11-10",
+    "id": "ow-clash-2024",
+    "game": "守望先锋",
+    "modeName": "交锋（Clash）",
+    "year": "2024",
+    "date": "2024-08-20",
+    "publishedDate": "2024-08-14",
     "tags": [
-      "br-ltm",
-      "pve",
       "objective",
-      "power"
+      "space"
     ],
     "type": [
-      "风暴点 BR 事件覆盖",
-      "动态危险区",
-      "特殊武器争夺"
+      "5 点线性拉锯",
+      "动态重生点",
+      "角斗领域保留"
     ],
-    "oneLineRule": "在被哥斯拉袭击的风暴点继续与其他小队争夺生存，并冒险进入热射线轰击区抢夺补给舱中的追踪热射线专属武器。",
-    "mechanicChange": "哥斯拉会在风暴点上空活动并用热射线轰击地图。玩家可在轰击落下前进入危险区，等待该区域出现补给舱；其中的定制专注轻机枪可发射热射线，命中后会追踪敌人。\n\n地图同时出现受损建筑、烧毁树木、倒下标志等袭击痕迹。官方明确说明玩家无法击败哥斯拉，因此本玩法仍以小队之间的 BR 生存为目标，哥斯拉承担动态环境威胁与高价值装备投放者的作用。",
-    "tempoImpact": "热射线把高价值补给前置到可预判的危险窗口，小队必须决定是否在轰击前抢位；取得专属武器后又会提升追击能力，让事件热点从环境威胁转成玩家冲突。",
-    "designObservation": "不可击败的巨型首领不必成为独立 PVE 目标；将其攻击设计成危险区和装备投放信号，可以在保留 BR 胜负条件的同时集中路线与交战。",
-    "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event",
-    "imageUrl": "https://drop-assets.ea.com/images/7mU99o3QpfjKpuEfVYMPBm/3186332abfe9d3eab2c70c8cc1ac5aae/ApexS31_Hopscotch_3840x2160.jpg?im=AspectCrop=(16,9),xPosition=0.6229166666666667,yPosition=0.47453703703703703",
-    "imageSource": "EA 官方《Apex Legends》哥斯拉事件主视觉",
-    "launchDate": "2026-11-10",
-    "launchLabel": "2026年11月10日至12月1日",
-    "launchNote": "EA 于11月5日发布公告，活动于11月10日正式上线。它没有独立击败哥斯拉的胜利目标，本卡记录的是对风暴点 BR 的限时实质规则覆盖。",
+    "oneLineRule": "5 个目标点呈直线对称排列，双方从正中 C 点开始双向推进拉锯；率先推入敌方出生点前最后一点并完整占领，或先累计拿到 5 分的队伍获胜。",
+    "mechanicChange": "首发包含花冈（Hanaoka）与阿努比斯王座（Throne of Anubis）两张经典风貌重塑地图。每次只激活 1 个目标点，进攻方占领后会向敌方基地方向推进一格，防守方若反扑夺回则将战线推回，并配合动态出生点缩短跑图时间。\n\n2026 年 2 月 10 日（黑爪之治第 1 赛季补丁）官方宣布将交锋移出常规快速比赛队列，但花冈与阿努比斯王座继续保留在「角斗领域（Stadium）」模式中，并在 2026 年 7 月 14 日补丁中将角斗领域内的交锋占点加速上限从 200% 提高至 300%。",
+    "tempoImpact": "直线双向推进省去了漫长返场跑图，团战频率极高；但深入敌方腹地的最后一点紧邻防守方出生点，容易形成久攻不下与反复拉锯。",
+    "designObservation": "对称线性推点将攻防转换压缩到极致，但在常规队列中容易放大基地门口地形优势；将其转入多回合短局制的角斗领域并配合随时间加快占点速度，更契合快节奏对抗。",
+    "sourceUrl": "https://store.steampowered.com/news/app/2357570/view/4285824135214038256",
+    "additionalSourceUrls": [
+      "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/02",
+      "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/07"
+    ],
+    "imageUrl": "assets/mode-official/ow-clash-2024.png",
+    "imageSource": "《守望先锋》第 12 赛季官方公告中的交锋（Clash）模式专属配图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/2357570/view/4285824135214038256",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/44392706/637a8c1ec651df1297e1e5d58c4aff13db0b51a5.png",
+    "launchDate": "2024-08-20",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2024 年 8 月 20 日上线（2026 年 2 月移出快速比赛，保留于角斗领域）",
+    "launchNote": "2024 年 8 月 14 日第 12 赛季前瞻公布，随第 12 赛季正式上线；2026 年 2 月 10 日补丁确认移出快速比赛，保留于角斗领域。",
+    "searchAliases": [
+      "Clash",
+      "交锋",
+      "花冈",
+      "Hanaoka",
+      "阿努比斯王座"
+    ],
     "gameplayTypes": [
-      "br"
+      "casual"
     ],
-    "isLtm": true
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
   },
   {
-    "id": "free-fire-hidden-side-2026",
-    "game": "Free Fire",
-    "modeName": "隐秘侧世界",
-    "year": "2026",
-    "date": "2026-10-16",
+    "id": "ow-stadium-2025",
+    "game": "守望先锋",
+    "modeName": "角斗领域（Stadium）",
+    "year": "2025",
+    "date": "2025-04-22",
+    "publishedDate": "2025-04-14",
     "tags": [
-      "br-ltm",
-      "power",
-      "teamwork"
+      "economy",
+      "progression"
     ],
     "type": [
-      "BR／枪王对决规则覆盖",
-      "双层地图探索",
-      "淘汰后支援"
+      "七局四胜",
+      "军械库出装与异能",
+      "支持第三人称"
     ],
-    "oneLineRule": "拾取面具进入隐秘侧世界，以更快移动和更高跳跃寻找隐藏装备；交战会被送回常规地图，淘汰后仍可化为傀儡支援存活队友。",
-    "mechanicChange": "在大逃杀中，玩家拾取彼岸面具后可进入地图的隐秘侧世界：天空变暗，玩家移动更快、跳得更高，并能与常规地图不可见的物体互动来取得装备；主动攻击或受到伤害都会把玩家送回常规地图。\n\n只要小队仍有至少一名成员存活，被淘汰的玩家就会变成恐怖傀儡，继续进入隐秘侧世界、为存活队友提供强化并使用特殊表情。枪王对决也会出现面具和隐秘侧世界；官方只说明两种玩法内部分武器有新机制，未公开完整武器清单与数值。",
-    "tempoImpact": "队伍需要在隐秘侧世界的探索收益与被交战强制返回的风险之间选择时机；淘汰者继续提供支援后，小队减员不会立刻终止协作，存活者的拖延与傀儡强化会共同影响残局。",
-    "designObservation": "把同一张地图叠成可切换的探索层，可以在不更换基础胜负目标的前提下制造搜刮路线差异；让淘汰者保留有限支援能力，也能减少观战空档，但仍以至少一名队友存活作为参与条件。",
-    "sourceUrl": "https://ff.garena.com/en/article/1726/",
-    "imageUrl": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202610/de2549e5da06a23c418b9f7e105acabd.jpeg",
-    "imageSource": "Garena 官方万圣节活动主视觉",
-    "imageSourceUrl": "https://ff.garena.com/en/article/1726/",
-    "imageOriginalUrl": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202610/de2549e5da06a23c418b9f7e105acabd.jpeg",
-    "launchDate": "2026-10-16",
-    "launchLabel": "2026年10月16日至11月1日",
-    "launchNote": "Garena 泰国与越南地区官方公告均确认活动期和 BR／枪王对决规则；各地区活动名不同，本卡标题采用中文说明性译法，不宣称为官方统一名称。公告没有说明该规则是否在所有地区同步开放。",
+    "oneLineRule": "常驻 5v5 七局四胜（Bo7）多回合竞技场模式：整局锁定英雄，通过战斗赚取角斗资金在军械库购买装备与装置，并在特定回合免费解锁改变技能形态的异能（Powers）。",
+    "mechanicChange": "采用 1 重装、2 输出、2 支援固定阵容，玩家整场不可更换英雄，但可在第一人称与全新第三人称视角间自由切换。\n\n每回合前进入军械库（Armory）：第 1、3、5、7 回合可免费装备改变技能机制的专属异能（锁定后不可出售），其余回合用对局伤害、治疗与胜负获得的角斗资金（Stadium Cash）购买武器、技能、生存类强化物品及主动装置（Gadget，物品可按原价全额出售重配）。2026 年各赛季陆续扩充斩仇、拉玛刹、喷气猫及漓江夜市、绿洲城大学等控制子图。",
+    "tempoImpact": "禁止中途换英雄克制，把博弈重心从「针对性换人」转向「回合间卖装重配与异能流派构筑」；单回合时长紧凑，但整场随回合推进数值与机制跨度显著放大。",
+    "designObservation": "用全额退款的通用/专属物品处理回合针对，用不可逆的异能锚定核心流派，使英雄射击在不引入兵线的前提下具备了 MOBA 式的局内成长曲线。",
+    "sourceUrl": "https://store.steampowered.com/news/app/2357570/view/836088461785040100",
+    "additionalSourceUrls": [
+      "https://store.steampowered.com/news/app/2357570/view/519711143023870668",
+      "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/07"
+    ],
+    "imageUrl": "assets/mode-official/ow-stadium-2025.jpg",
+    "imageSource": "《守望先锋》「步入角斗领域」官方介绍正文配图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/2357570/view/836088461785040100",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/44392706/e625cfbadb31bb0dff65801d065e4c30ff3ddbe8.jpg",
+    "launchDate": "2025-04-22",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2025 年 4 月 22 日第 16 赛季常驻上线",
+    "launchNote": "2025 年 4 月 14 日发布玩法机制详解，4 月 22 日随第 16 赛季作为常驻模式正式上线，2025 年 8 月第 18 赛季追加快速模式。",
+    "searchAliases": [
+      "Stadium",
+      "角斗领域",
+      "竞技场",
+      "军械库",
+      "第三人称"
+    ],
     "gameplayTypes": [
-      "br",
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "ow-6v6-hacked-and-queues-2026",
+    "game": "守望先锋",
+    "modeName": "6v6 骇入测试与双赛制并行队列（6v6 Hacked & Open/Role Queues）",
+    "year": "2026",
+    "date": "2026-07-30",
+    "publishedDate": "2026-07-30",
+    "tags": [
+      "teamwork",
+      "combat"
+    ],
+    "type": [
+      "6v6 双重装适配",
+      "减疗与被动重调",
+      "开放与 2-2-2 测试"
+    ],
+    "oneLineRule": "围绕每队 6 人编制开展的常驻开放职责与限时职责测试体系：通过独立重装冷却、受击充能折减与全局减疗系数适配双重装环境。",
+    "mechanicChange": "《守望先锋》将开放职责模式常驻改为 6v6 编制，并持续维护部分技能在 5v5 与 6v6 下的独立生命值与冷却参数（如 D.Va、渣客女王、路霸、奥丽莎等）。\n\n2026 年 7 月 30 日「骇入快速比赛（Quick Play Hacked）」与开放职责周末专项测试中，全英雄交战受治疗减免从 30% 下调至 15%，重装职责被动受伤害/治疗提供终极技能充能折减从 20% 提高至 40%，同步下调斗士、先锋、游击、医护子职责被动数值，并缩短多玛娜、拉玛刹、骸灾、毛加的防御技能冷却与持续时间。2026 年 11 月 11 日国服总监视角进一步确认：6v6 开放职责在黑爪之治第 5 赛季已成为人数第二多的模式，并预定于第 6 赛季首日起同步开放为期四周的「2-2-2 预设职责 6v6 竞技迷你赛季」及独立平衡补丁。",
+    "tempoImpact": "双坦克分担前排压力与控制链，但也容易叠加护盾拖慢击杀节奏；缩短护盾持续时间并压缩受击大招充能可防止双方陷入纯资源消耗战。",
+    "designObservation": "当玩家群体对 5v5 与 6v6 偏好呈对半分布时，维护一套关键参数分叉（血量、护盾时长、交战减疗）的并行队列比强行二选一更能留住两类核心受众。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/07",
+    "additionalSourceUrls": [
+      "https://ow.blizzard.cn/news/24316733/",
+      "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11"
+    ],
+    "imageUrl": "assets/mode-official/ow-6v6-queues-2026.png",
+    "imageSource": "《守望先锋》国服官网「总监视角：5v5，6v6，鱼与熊掌可兼得」头图（本地归档）",
+    "imageSourceUrl": "https://ow.blizzard.cn/news/24316733/",
+    "imageOriginalUrl": "https://nie.res.netease.com/r/pic/20261111/d39e6296-7095-4eba-a271-bb9cfb1ae154.png",
+    "launchDate": "2026-07-30",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 7 月 30 日骇入测试上线（6v6 开放职责常驻，第 6 赛季预定开放 2-2-2 迷你赛季）",
+    "launchNote": "本卡以 2026 年 7 月 30 日正式补丁实装的 6v6 骇入快速比赛测试为基准节点；开放职责 6v6 为常驻队列（2026 年 11 月 16 日热修将其宗师以上组排宽度上限从 4 调为 3），第 6 赛季前四周的 2-2-2 预设职责 6v6 竞技迷你赛季截至 2026-12-06 仍属官方预告。",
+    "searchAliases": [
+      "6v6",
+      "Quick Play Hacked",
+      "开放职责",
+      "预设职责",
+      "2-2-2"
+    ],
+    "gameplayTypes": [
       "casual"
     ],
     "isLtm": true,
-    "ffPlaylists": [
-      "br",
-      "cs"
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "ow-mystery-madness-graveyard-2026",
+    "game": "守望先锋",
+    "modeName": "疯狂谜影：墓园游戏（Mystery Madness: Graveyard Games）",
+    "year": "2026",
+    "date": "2026-10-06",
+    "publishedDate": "2026-10-06",
+    "tags": [
+      "progression",
+      "random"
     ],
-    "ffPlaylistEvidence": "官方区域公告分别明确写到 Battle Royale 与 Clash Squad 均可通过面具进入隐秘侧世界。"
+    "type": [
+      "5v5 三局两胜控制",
+      "阵亡解锁异能",
+      "随机职责三选一"
+    ],
+    "oneLineRule": "万圣节限时 5v5 街机模式：开局随机分配 1-2-2 职责并提供三名英雄选择，每当阵亡或回合切换时按累积等级抽取普通、史诗或传说异能。",
+    "mechanicChange": "融合神秘英雄、弗兰狂斯鼠实验室与角斗领域机制，采用三局两胜（Bo3）占领要点赛制与强制 1-2-2 职责配比。开局系统随机分配职责并给出 3 名同职责英雄（也可选完全随机按钮换取小幅加成）。\n\n对局中随时间及淘汰/助攻获取经验升级；每次阵亡或回合切换时，按上次阵亡以来升高的等级数二选一抽取异能（普通级近似次级威能、史诗级近似主威能或角斗领域异能、传说级含脱战变身场景物件潜行的「惊吓跳跃」与投雷召唤机械僵尸的「智械召唤师」等万圣节专属异能）。每次阵亡还会返还 10% 终极技能充能，并以额外 40% 最大生命值的过量生命与 30% 脱战移速返场。社区挑战收集的祭品可投票决定下一批召唤入池的英雄。",
+    "tempoImpact": "阵亡不再只是纯惩罚，而是兑现累积等级、补齐异能组合并以高额护盾快速返场的节点，落后方更容易借助高阶异能打出翻盘团战。",
+    "designObservation": "把肉鸽词条抽取绑定在「阵亡与换边」窗口，既消除了战斗中途停下选天赋的割裂感，也自然构成了防滚雪球补偿机制。",
+    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10",
+    "additionalSourceUrls": [
+      "https://store.steampowered.com/news/app/2357570/view/676258159214461595",
+      "https://ow.blizzard.cn/news/24316733/"
+    ],
+    "imageUrl": "assets/mode-official/ow-season5-graveyard-2026.png",
+    "imageSource": "《守望先锋》黑爪之治第 5 赛季「暗红之律」官方公告头图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/2357570/view/676258159214461595",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/44392706/87b7da400020e264c7fb8afbbfa3532abd458ab3.png",
+    "launchDate": "2026-10-06",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 10 月 6 日上线（为期四周万圣节活动）",
+    "launchNote": "随 2026 年 10 月 6 日黑爪之治第 5 赛季「暗红之律」上线，持续四周；11 月 11 日总监视角另预告疯狂谜影将于 2027 年第 1 赛季携新主题与新异能返场。",
+    "searchAliases": [
+      "Mystery Madness",
+      "Graveyard Games",
+      "疯狂谜影",
+      "墓园游戏",
+      "万圣节"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": true,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "ow-4v4-evolved-all-emre-2026",
+    "game": "守望先锋",
+    "modeName": "4v4 进化：全员埃姆雷（4v4 Evolved: All Emre）",
+    "year": "2026",
+    "date": "2026-04-28",
+    "publishedDate": "2026-04-28",
+    "tags": [
+      "combat"
+    ],
+    "type": [
+      "4v4 镜像死斗",
+      "全员同英雄",
+      "致命性强化"
+    ],
+    "oneLineRule": "8 名玩家分成两支 4 人小队，全员锁定黑爪之治新输出英雄埃姆雷（Emre）进行强化伤害的镜像团队死斗。",
+    "mechanicChange": "活动于 2026 年 4 月 28 日至 5 月 11 日开放。场上 8 名玩家统一使用埃姆雷的三连发合成步枪、开镜瞄准、虹吸爆能手枪、赛博破片手雷与终极技能「覆写协议」，且模式专属参数提高了技能组的整体致命性，无重装护盾或支援持续抬血干预。",
+    "tempoImpact": "全员机动与爆发完全对称且缺少治疗兜底，架枪角度、手雷反弹封位与虹吸手枪吸血时机直接决定对枪交换比，交火与复活周转极快。",
+    "designObservation": "单一新英雄镜像 4v4 既能作为赛季新角色的高密度上手练习场，也用纯枪法与身法博弈提供了零阵容包袱的短局调剂。",
+    "sourceUrl": "https://store.steampowered.com/news/app/2357570/view/512988720771629400",
+    "imageUrl": "assets/mode-official/ow-4v4-all-emre-2026.png",
+    "imageSource": "《守望先锋》「4v4 Evolved: All Emre」Steam 官方活动配图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/2357570/view/512988720771629400",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/44392706/f49921e7de12e4113c3263ded460b16b4c198ea8.png",
+    "launchDate": "2026-04-28",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 4 月 28 日至 5 月 11 日限时开放",
+    "launchNote": "官方 Steam 活动公告明确标注开放时间为 2026 年 4 月 28 日至 5 月 11 日。",
+    "searchAliases": [
+      "4v4 Evolved",
+      "All Emre",
+      "埃姆雷",
+      "全员埃姆雷"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": true,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "deadlock-standard-three-lane-2025",
+    "game": "Deadlock",
+    "modeName": "核心三线灵魂推进战（Standard 6v6 Three-Lane Match）",
+    "year": "2025",
+    "date": "2025-02-25",
+    "publishedDate": "2025-02-25",
+    "tags": [
+      "economy",
+      "objective",
+      "space"
+    ],
+    "type": [
+      "6v6 三线滑索",
+      "灵魂球正反补",
+      "多层防御建筑"
+    ],
+    "oneLineRule": "6v6 第三人称英雄射击结合三线兵线推进：围绕灵魂经济、守护者与步行者推塔、中区头目复生石及裂隙争夺，最终摧毁敌方基地神主（Patron）。",
+    "mechanicChange": "2025 年 2 月 25 日地图重做将原四线布局重构为三线 6v6（2026 年 9 月「不夜城」定名为百老汇蓝线、格林威治绿线与约克黄线，并串联四大街区），士兵阵亡无需尾刀即可在附近产出灵魂，空中灵魂球按 50%/50% 比例支持射击确认与敌方反补。\n\n玩家利用顶部滑索返线，通过收集灵魂解锁恩赐（Boons）并在商店购买武器、活力与元灵三系装备；中后期围绕中区头目（掉落 3 份团队复生石）、每 7 分钟刷新的「不稳定裂隙（Unstable Rift）」与两端护送的「灵魂瓮（Urn）」扩大优势，依次击破守护者、步行者、基地守卫与两阶段神主（隐秘之王或元母）。",
+    "tempoImpact": "三线双人分路强化了对线期的射击压制与魂球争夺，中后期则由滑索机动、地下隧道、蒸汽喷口及中区头目/裂隙刷新节点驱动大规模 6v6 立体团战。",
+    "designObservation": "把 MOBA 的补刀确认做成空中移动靶射击，把回城传送做成可视可拦截的高空滑索，使宏观兵线运营自然落地为第三人称射击与立体身法操作。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/530965072572320687",
+    "additionalSourceUrls": [
+      "https://www.playdeadlock.com/cityneversleeps",
+      "https://store.steampowered.com/news/app/1422450/view/688635449342692003"
+    ],
+    "imageUrl": "assets/mode-official/deadlock-three-lane-rework-2025.jpg",
+    "imageSource": "《Deadlock》2025 年 2 月三线地图重做（Map Rework Update）官方头图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/1422450/view/530965072572320687",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/45164767/8b22eef56ea0534b4630004b9f7c30019b19280f.jpg",
+    "launchDate": "2025-02-25",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2025 年 2 月 25 日三线版上线（邀请测试常驻主模式）",
+    "launchNote": "《Deadlock》早期测试为四线制，2025 年 2 月 25 日正式重构为现行三线核心规则，并在 2026 年 1 月「旧神新血」与 9 月「不夜城」持续翻新基地神主与街区机制。",
+    "searchAliases": [
+      "Standard Mode",
+      "三线推进",
+      "The Cursed Apple",
+      "诅咒苹果"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "deadlock-street-brawl-2026",
+    "game": "Deadlock",
+    "modeName": "街头乱斗（Street Brawl）",
+    "year": "2026",
+    "date": "2026-01-22",
+    "publishedDate": "2026-01-22",
+    "tags": [
+      "economy",
+      "random"
+    ],
+    "type": [
+      "4v4 五局三胜",
+      "零刷钱对等经济",
+      "回合三选一抽装"
+    ],
+    "oneLineRule": "快节奏 4v4 五局三胜（Bo5）单线乱斗模式：移除补刀与野区刷钱，全员每回合资源对等，从随机生成的装备组中每回合挑选 3 件装备直接开团推塔。",
+    "mechanicChange": "随 2026 年 1 月 22 日「旧神新血（Old Gods, New Blood）」大更新上线。每回合仅持续数分钟，双方在单条街区兵线上正面交锋，士兵与击杀不掉落灵魂，所有人站在同一起跑线。\n\n每回合开局，系统结合当前英雄热门出装动态生成多组随机装备选项（含专属强化 Enhanced 与传说 Legendary 物品，如从天而降砸人的钢琴等），玩家每回合选入 3 件装备并拥有重随机会；2026 年 9 月「不夜城」起第 5 回合选装后额外发放一件腐化物品，11 月 26 日补丁将最终回合恩赐等级提升至满级 35 级，并对部分大范围技能设置街头乱斗独立半径与冷却。",
+    "tempoImpact": "剥离长达二三十分钟的对线发育与带线运营，玩家从第一秒起即围绕单线掩体与防御塔高密度团战，单局时长大幅压缩且每回合都有清晰的装备成型跃迁。",
+    "designObservation": "对于系统复杂度极高的 MOBA 射击游戏，去掉刷钱与分路负担、改为回合制随机抽装的 4v4 短局模式，能以最低学习成本承接英雄试玩与碎片化娱乐需求。",
+    "sourceUrl": "https://www.playdeadlock.com/oldgods",
+    "additionalSourceUrls": [
+      "https://store.steampowered.com/news/app/1422450/view/519736513892714181",
+      "https://store.steampowered.com/news/app/1422450/view/680768104678032838"
+    ],
+    "imageUrl": "assets/mode-official/deadlock-street-brawl-2026.png",
+    "imageSource": "《Deadlock》「Old Gods, New Blood」官网街头乱斗（Street Brawl）专属主视觉（本地归档）",
+    "imageSourceUrl": "https://www.playdeadlock.com/oldgods",
+    "imageOriginalUrl": "https://cdn.fastly.steamstatic.com/apps/deadlock/images/react/oldgods/brawl_primary.png",
+    "launchDate": "2026-01-22",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 1 月 22 日随「旧神新血」更新上线",
+    "launchNote": "2026 年 1 月 22 日 Steam 大更新公告与官网专题页同步发布，作为标准模式之外的常驻快节奏模式持续维护独立平衡参数。",
+    "searchAliases": [
+      "Street Brawl",
+      "街头乱斗",
+      "4v4",
+      "Old Gods New Blood"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "deadlock-ranked-mode-2026",
+    "game": "Deadlock",
+    "modeName": "排位竞技模式（Ranked Mode）",
+    "year": "2026",
+    "date": "2026-07-30",
+    "publishedDate": "2026-07-30",
+    "tags": [
+      "teamwork",
+      "objective"
+    ],
+    "type": [
+      "单双排竞技",
+      "赛前盲换人与分路",
+      "英雄熟练度准入"
+    ],
+    "oneLineRule": "独立高竞技三线匹配赛制：要求账号胜场与单英雄熟练度准入，引入对局英雄禁用及开局「赛前准备区」单次盲换英雄与初始分路分配机制。",
+    "mechanicChange": "2026 年 7 月 30 日「匹配更新（Matchmaking Update）」正式拆分标准模式与排位模式，设 Initiate 至 Eternus 共 11 个大段位（各含 I–VI 小段），仅允许单排或相近段位双排，且须完成 60 场标准模式胜利并解锁至少 3 名排位可用英雄。\n\n匹配入局后进入专属「赛前准备区（Pre-game Waiting Area）」：玩家可看到本局全体段位与双方初始阵容，并在已解锁英雄池内单次更换英雄以补齐本队阵容（不实时显示敌方换人动态，防止针对性后手克制），同时提前敲定初始分路，正式发车后禁止滑索换线且开局前 2 分钟禁止暂停。2026 年 11 月 5 日开启测试第 2 赛季（持续至 2027 年 3 月 11 日）：每局禁用英雄由 3 名增至 4 名，Phantom 及以上取消掉段保护盾，单英雄解锁改用胜 2 分/负 1 分积分制（11 月 29 日门槛由 35 分下调至 30 分）。",
+    "tempoImpact": "预选英雄匹配结合赛前准备区单次盲换，既保留了快速排进心仪英雄的体验，又大幅减少了排位中阵容严重畸形或开局抢线混乱的情况。",
+    "designObservation": "把传统冗长的轮流选人阶段简化为「后台预选匹配 + 赛前准备区一次盲换修正」，在不引入后手克制焦虑的前提下兼顾了阵容合理性与开局效率。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198854910",
+    "additionalSourceUrls": [
+      "https://store.steampowered.com/news/app/1422450/view/680766201707627248",
+      "https://store.steampowered.com/news/app/1422450/view/680768104678033485"
+    ],
+    "imageUrl": "assets/mode-official/deadlock-ranked-mode-2026.png",
+    "imageSource": "《Deadlock》2026 年 7 月 30 日排位模式上线公告段位徽章总览图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198854910",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/45164767/f6a6d5724077ee5ea7b3b3701f4af907c9517df4.png",
+    "launchDate": "2026-07-30",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 7 月 30 日开启第 1 赛季（11 月 5 日进入测试第 2 赛季）",
+    "launchNote": "2026 年 7 月 30 日随匹配重做公告即时上线第 1 赛季，11 月 5 日开启测试第 2 赛季并预订持续至 2027 年 3 月 11 日。",
+    "searchAliases": [
+      "Ranked Mode",
+      "排位模式",
+      "Beta Season 2",
+      "Eternus"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "deadlock-hero-labs-2024",
+    "game": "Deadlock",
+    "modeName": "英雄实验室（Hero Labs）",
+    "year": "2024",
+    "date": "2024-10-24",
+    "publishedDate": "2024-10-24",
+    "tags": [
+      "random",
+      "combat"
+    ],
+    "type": [
+      "实验性匹配队列",
+      "原型英雄实测",
+      "支持自定义房间"
+    ],
+    "oneLineRule": "面向开发期未定型英雄的实验匹配与自定义模式：玩家可在美术与技能尚处灰盒迭代阶段时提前实测新角色原型。",
+    "mechanicChange": "2024 年 10 月 24 日上线，首批放入 6 名研发中的实验英雄，11 月 7 日追加支持私人房间、机器人对局与沙盒随时调用。实验英雄往往复用临时模型与占位特效，技能机制随局内测试说明高频重做，验证成熟后再通过后续大版本（如「旧神新血」「不夜城」投票活动）正式完成美术包装并并入主英雄池。",
+    "tempoImpact": "对局环境不追求稳定平衡，围绕尚未定型的新机制快速试错，也不会影响标准与排位队列的竞技稳定性。",
+    "designObservation": "把尚处白盒阶段的英雄单独隔离在实验队列公开测试，既能低成本收集真实 PvP 交互数据，也避免了半成品角色破坏主队列体验。",
+    "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/4535780256628343049",
+    "additionalSourceUrls": [
+      "https://store.steampowered.com/news/app/1422450/view/4454716818605473961"
+    ],
+    "imageUrl": "assets/mode-official/deadlock-hero-labs-2024.png",
+    "imageSource": "《Deadlock》2024 年 10 月 24 日英雄实验室上线公告官方头图（本地归档）",
+    "imageSourceUrl": "https://store.steampowered.com/news/app/1422450/view/4535780256628343049",
+    "imageOriginalUrl": "https://clan.fastly.steamstatic.com/images/45164767/a734af54477d4e7ce6772e0045aaf4ff684bd37f.png",
+    "launchDate": "2024-10-24",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2024 年 10 月 24 日上线",
+    "launchNote": "随 2024 年 10 月 24 日官方更新加入游戏，并在 11 月 7 日扩展至私人房间与沙盒测试。",
+    "searchAliases": [
+      "Hero Labs",
+      "英雄实验室",
+      "Experimental Heroes"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "valorant-standard-competitive-spike-2020",
+    "game": "无畏契约",
+    "modeName": "标准与竞技爆破模式（Unrated & Competitive）",
+    "year": "2020",
+    "date": "2020-06-02",
+    "publishedDate": "2024-08-02",
+    "tags": [
+      "economy",
+      "objective"
+    ],
+    "type": [
+      "5v5 攻防爆破",
+      "24 回合换边制",
+      "信誉币经济与特工技能"
+    ],
+    "oneLineRule": "5v5 回合制战术射击核心模式：进攻方携带爆能器（Spike）突入包点部署引爆，防守方设防阻止或拆解，12 回合攻守互换，率先赢下 13 回合获胜。",
+    "mechanicChange": "每名玩家每回合只有一条命，开局购买阶段使用信誉币（Credits）采购枪械、护甲与特工技能充能（决斗、先锋、控场、哨卫四大职责）；通过回合胜负、连败补偿、击杀与安包/拆包累积经济及终极技能点数。\n\n竞技模式在 12:12 平局时进入攻守连打、需净胜两局的加时赛（并带平局投票），2026 年 9 月 22 日（13.06 版本）起以 0–500 分的综合「表现评分（Performance Score）」取代旧版平均战斗评分（ACS）决定记分板排序与全场 MVP。",
+    "tempoImpact": "跨回合武器留存与连败经济曲线迫使队伍在强起、半起与纯存钱局（Eco）之间做团队统筹，单回合信息博弈、道具交换与残局架枪容错极低。",
+    "designObservation": "将硬核低 TTK 步枪急停射击与清晰分类的技能道具经济深度绑定，使每一回合的信誉币与大招点都成为跨回合战略博弈筹码。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/announcements/beginners-guide/",
+    "additionalSourceUrls": [
+      "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/"
+    ],
+    "imageUrl": "assets/mode-official/val-standard-spike-guide.jpg",
+    "imageSource": "《无畏契约》官方新手指南（Beginner's Guide）头图（本地归档）",
+    "imageSourceUrl": "https://playvalorant.com/en-us/news/announcements/beginners-guide/",
+    "imageOriginalUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/308741607e81c8889a0e973958bc8ad60f32dec1-1920x1080.jpg",
+    "launchDate": "2020-06-02",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2020 年 6 月 2 日 PC 首发常驻",
+    "launchNote": "随 2020 年 6 月 2 日国际服正式公测常驻；规则总览引自官方指南页及 2026 年 13.06 版本表现评分更新。",
+    "searchAliases": [
+      "VALORANT",
+      "无畏契约",
+      "瓦罗兰特",
+      "爆破模式",
+      "排位",
+      "Competitive",
+      "Unrated"
+    ],
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "valorant-swiftplay-2022",
+    "game": "无畏契约",
+    "modeName": "极速模式（Swiftplay）",
+    "year": "2022",
+    "date": "2022-12-06",
+    "publishedDate": "2022-12-06",
+    "tags": [
+      "economy",
+      "objective"
+    ],
+    "type": [
+      "5v5 九局五胜",
+      "固定回合保底经济",
+      "15 分钟浓缩爆破"
+    ],
+    "oneLineRule": "浓缩版 5v5 标准爆破模式：半场 4 回合、率先赢下 5 回合获胜，通过固定上调的每回合保底信誉币与开局大招点数在约 15 分钟内还原完整枪械阶段。",
+    "mechanicChange": "完整保留标准爆破模式的单一持包人规则、武器跨回合继承、击杀奖励（+200）与安包奖励（+300），但半场前四回合按 800 / 2400（不含手枪局获胜额外 +600）/ 4250 / 4250 保底发放信誉币，且上下半场开局均为全体玩家直接发放 2 点终极技能点数；4:4 平局时采用一局定胜负的突然死亡加时赛。",
+    "tempoImpact": "跳过了标准局漫长的纯存钱过渡局，确保上下半场各自完整经历手枪局、次局强起/奖励局与长枪全起局，单局时长缩短至约 15 分钟。",
+    "designObservation": "不删改核心购买与保枪规则、仅压缩回合上限并拉陡经济保底曲线，是保留战术爆破原味同时降低单局时间门槛的最稳妥路径。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-5-12/",
+    "additionalSourceUrls": [
+      "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-6-03/"
+    ],
+    "imageUrl": "assets/mode-official/val-swiftplay-603.jpg",
+    "imageSource": "《无畏契约》6.03 版本极速模式转为常驻公告头图（本地归档）",
+    "imageSourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-6-03/",
+    "imageOriginalUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b2cd4fb4a8b4a7ec0f8f8acb4e2e2f9e7b19b793-1920x1080.jpg",
+    "launchDate": "2022-12-06",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2022 年 12 月 6 日开启公测（2023 年 2 月 6.03 版本转为常驻）",
+    "launchNote": "5.12 版本（2022-12-06）以测试模式上线，6.03 版本（2023-02-14）官方正式确认为常驻模式。",
+    "searchAliases": [
+      "Swiftplay",
+      "极速模式",
+      "快速爆破"
+    ],
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "valorant-team-deathmatch-2023",
+    "game": "无畏契约",
+    "modeName": "团队乱斗（Team Deathmatch）",
+    "year": "2023",
+    "date": "2023-06-27",
+    "publishedDate": "2023-06-15",
+    "tags": [
+      "combat",
+      "space"
+    ],
+    "type": [
+      "5v5 百杀竞速",
+      "四阶段自动升枪",
+      "1.5 秒极速返场"
+    ],
+    "oneLineRule": "专属小尺寸地图上的 5v5 团队死斗：全程无经济系统，9 分 30 秒分为四个自动升级配装阶段，阵亡 1.5 秒复活，率先达到 100 次击杀的队伍获胜。",
+    "mechanicChange": "玩家在开局或出生房内为四个阶段分别预设武器配装，随比赛时间推进自动切换至更高火力的阶段；特工技能改为按冷却自动充能，终极技能通过击杀与拾取地图能量球充能。\n\n地图固定位置周期性刷新限弹药的升级武器生成点（用尽或按丢弃键销毁后切回阶段配装）以及拾取后在地面生成队友共享光环区域的恢复球与终极技能球。",
+    "tempoImpact": "1.5 秒返场与无经济负担彻底消除保枪顾虑，而地图固定刷新的强力武器与共享回血/充能球又为纯粹刚枪提供了明确的控图焦点。",
+    "designObservation": "把恢复球和充能球做成拾取后惠及队友的地面共享圈，能在高频死斗中自然引导散人玩家抱团推进而无需强制沟通。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/",
+    "imageUrl": "assets/mode-official/val-team-deathmatch-2023.jpg",
+    "imageSource": "《无畏契约》「Team Deathmatch 101」官方规则介绍头图（本地归档）",
+    "imageSourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/",
+    "imageOriginalUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f88d50b191e4b28ec1402ab2248be4fab279f080-1920x1080.jpg",
+    "launchDate": "2023-06-27",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2023 年 6 月 27 日随 7.0 版本上线",
+    "launchNote": "2023 年 6 月 15 日发布规则详解，明确于 2023 年 6 月 27 日随第七幕第一季（7.0 版本）上线。",
+    "searchAliases": [
+      "Team Deathmatch",
+      "TDM",
+      "团队乱斗",
+      "团队死斗"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "valorant-escalation-2021",
+    "game": "无畏契约",
+    "modeName": "武装升级（Escalation）",
+    "year": "2021",
+    "date": "2021-02-17",
+    "publishedDate": "2021-02-16",
+    "tags": [
+      "progression",
+      "combat"
+    ],
+    "type": [
+      "5v5 团队枪械竞速",
+      "12 级武器与技能池",
+      "个人击杀解锁制"
+    ],
+    "oneLineRule": "5v5 团队军备竞赛：两队共同竞速推进 12 个武器与特殊技能等级，率先打通第 12 级或在 10 分钟时进度领先的队伍获胜。",
+    "mechanicChange": "每个等级对应一种指定武器或特工技能（如火箭筒、炸弹机器人等），全队在该等级共同累计满 7 分即可将团队等级推进至下一级。\n\n采用「团队共享进度 + 个人解锁门槛」双轨规则：每名玩家必须亲自用当前手中的武器完成至少 1 次击杀，才能换上更高一级的武器；若团队已升至更高等级而个人尚未完成当前级击杀，使用旧等级武器拿到的击杀仍为团队贡献 0.5 分（使用与团队同级武器击杀贡献 1 分）。",
+    "tempoImpact": "高水平队友可以快速帮全队推高总等级，但落后队员不会被强行跳过不熟悉的枪械，同时旧枪击杀计 0.5 分确保其不会沦为团队负累。",
+    "designObservation": "用「同级 1 分、滞后级 0.5 分」解决了传统团队军备竞赛中个人卡关与团队共享进度之间的矛盾，兼顾了个人成就感与团队节奏。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/new-valorant-mode-escalation/",
+    "imageUrl": "assets/mode-official/val-escalation-2021.jpg",
+    "imageSource": "《无畏契约》武装升级（Escalation）官方发布公告头图（本地归档）",
+    "imageSourceUrl": "https://playvalorant.com/en-us/news/game-updates/new-valorant-mode-escalation/",
+    "imageOriginalUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1e7645b754bd5e1f503846fe73a47311e446b019-1920x1080.jpg",
+    "launchDate": "2021-02-17",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2021 年 2 月 17 日上线",
+    "launchNote": "2021 年 2 月 16 日官方发布玩法说明，随 2.03 版本上线。",
+    "searchAliases": [
+      "Escalation",
+      "武装升级",
+      "军备竞赛"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": false,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "valorant-retake-2026",
+    "game": "无畏契约",
+    "modeName": "回防模式（Retake）",
+    "year": "2026",
+    "date": "2026-06-23",
+    "publishedDate": "2026-06-23",
+    "tags": [
+      "objective",
+      "economy"
+    ],
+    "type": [
+      "3v3 单包点残局",
+      "开局自动安包",
+      "每局换边五胜制"
+    ],
+    "oneLineRule": "3v3 快节奏单包点爆破限时模式：每回合开局爆能器即在预设随机位置自动部署，双方每回合攻守互换围绕守包与强拆对抗，率先赢下 5 回合获胜。",
+    "mechanicChange": "2026 年 6 月 23 日（13.00 版本）上线。每场对局随机抽取一张地图的单个包点进行 3v3 对抗，开局数秒后爆能器自动安装在包点预设随机位置；不设信誉币经济，玩家每回合从两张随回合逐级升阶的随机配装卡（含武器、护甲与技能充能）中二选一，每回合互换守包方与回防方。\n\n首发覆盖亚海悬城、源工重镇、隐世修所、巅峰（Summit）与日落之城；2026 年 7 月 28 日（13.02 版本）扩充霓虹町（Split）、盐蚀（Corrode）与莲华古城（Lotus）；9 月 22 日（13.06 版本）随新限时模式上线轮换下线。",
+    "tempoImpact": "直接切掉默认控图与转点摸排，把每一回合都浓缩为倒计时压力下的 3v3 道具协同清点与守包架枪练习。",
+    "designObservation": "把爆破模式最紧张的「安包后残局回防」单独切片为 3v3 每局换边短局，并用二选一阶梯配装卡替代经济，既消除了单边地形劣势也大幅提高了实战演练密度。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+    "additionalSourceUrls": [
+      "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+      "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/"
+    ],
+    "imageUrl": "assets/mode-official/val-retake-1300-2026.jpg",
+    "imageSource": "《无畏契约》13.00 版本（含回防模式与新图巅峰上线）官方公告头图（本地归档）",
+    "imageSourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+    "imageOriginalUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dff731d25c880d9910a192a105fcc45e038b8d5b-1920x1080.jpg",
+    "launchDate": "2026-06-23",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 6 月 23 日至 9 月 22 日限时开放（7 月 28 日扩充图池）",
+    "launchNote": "13.00 版本（2026-06-23）上线，13.02 版本（2026-07-28）新增三张地图，13.06 版本（2026-09-22）轮换离场。",
+    "searchAliases": [
+      "Retake",
+      "Retakes",
+      "回防模式",
+      "残局回防"
+    ],
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "isLtm": true,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "valorant-gauntlet-glitched-2026",
+    "game": "无畏契约",
+    "modeName": "乱斗擂台：故障超载（Gauntlet: Glitched）",
+    "year": "2026",
+    "date": "2026-09-22",
+    "publishedDate": "2026-09-22",
+    "tags": [
+      "progression",
+      "random",
+      "combat"
+    ],
+    "type": [
+      "8 队 2v2 车轮淘汰",
+      "跨特工技能轮抽",
+      "2 级概率故障魔改"
+    ],
+    "oneLineRule": "16 名玩家组成 8 支双人小队在拼接擂台进行多回合 2v2 车轮对决：回合间跨特工轮抽并升级技能，升至 2 级时概率触发突破常规限制的「故障」魔改效果。",
+    "mechanicChange": "2026 年 9 月 22 日（13.06 版本）上线。8 支双人小队拥有独立队伍生命值，每回合两两配对在四座由经典地图局部缝合而成的专属 2v2 擂台中交战；随阶段推进武器升级且战败扣血加重，队伍生命归零即淘汰出局并可立即退出重排，提前获胜的小队则升入擂台上方的胜者圈观战。\n\n玩家使用混合机器特工基底，回合间通过随机选秀与刷新（Reroll）跨特工组合不同角色技能并升至 1–3 级；升至 2 级时有稀有概率触发「故障（Glitched）」变异（如主动引爆炸弹机器人、巨型皮蛋、会开枪射击的夜露假身）。2026 年 11 月 10 日（13.10 版本）更新支持最多 5 人组队入场随机配对，并新增遐思技能以及「零的摄像头装备标配/正义手枪」「斯凯袋狼装备标配/狂怒手枪」等历代趣味 BUG 化身的故障词条。",
+    "tempoImpact": "双人小队既要观察大厅内其余 7 支队伍的技能组合，又要在凑高阶协同与赌稀有「故障」质变之间取舍，单局节奏近似自走棋选秀与 2v2 竞技场的结合。",
+    "designObservation": "把八队自走棋式的血量淘汰、侦察与词条构筑嫁接到 2v2 战术射击擂台上，并将社区津津乐道的历史恶性 BUG（如摄像头开枪）包装成稀有正反馈彩蛋，兼具重玩深度与话题性。",
+    "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+    "additionalSourceUrls": [
+      "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/"
+    ],
+    "imageUrl": "assets/mode-official/val-gauntlet-glitched-2026.png",
+    "imageSource": "《无畏契约》13.06 版本公告正文中的「Gauntlet: Glitched」官方模式横幅（本地归档）",
+    "imageSourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+    "imageOriginalUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1b58b5dd5fbb7d127cb57057437947c2693a860c-1920x1080.png",
+    "launchDate": "2026-09-22",
+    "launchDateStatus": "confirmed",
+    "launchLabel": "2026 年 9 月 22 日随 13.06 版本上线（11 月 10 日 13.10 扩充词条与五排）",
+    "launchNote": "13.06 版本（2026-09-22）首发上线，13.10 版本（2026-11-10）仍在线并追加五人组排、新特工遐思技能与持枪召唤物故障词条。",
+    "searchAliases": [
+      "Gauntlet: Glitched",
+      "Gauntlet",
+      "乱斗擂台",
+      "故障超载",
+      "2v2"
+    ],
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": true,
+    "reviewedAt": "2026-12-06",
+    "publicationStatus": "ready"
+  },
+  {
+    "id": "fortnite-first-person-zero-build-2026",
+    "game": "Fortnite",
+    "modeName": "第一人称零建造大逃杀",
+    "year": "2026",
+    "date": "2026-12-06",
+    "tags": [
+      "br-core",
+      "ltm"
+    ],
+    "type": [
+      "100 人",
+      "第一人称",
+      "零建造"
+    ],
+    "oneLineRule": "100 人以第一人称在零建造大逃杀中争胜。",
+    "mechanicChange": "保留滑铲、翻越、开镜瞄准和 Infinite 连胜规则。Epic 将其列为独立限时入口。",
+    "tempoImpact": "行为推断：绕掩体观察时，玩家需要把角色视线转向目标。",
+    "designObservation": "设计推断：相同的移动与存活规则可以放在独立视角队列内比较。",
+    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+    "imageUrl": "assets/modes/fortnite-first-person-2026.jpg",
+    "imageSource": "官方公告或官方频道的本期玩法配图",
+    "imageAssetSourceUrl": "https://i.ytimg.com/vi/u8wU9GTPek0/maxresdefault.jpg",
+    "imageSourcePageUrl": "https://www.youtube.com/watch?v=u8wU9GTPek0",
+    "launchDate": "2026-12-06",
+    "launchLabel": "2026-12-06",
+    "launchNote": "Epic 的美国官网于 12 月 5 日登载赛季公告。维护在 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
+    "launchDateStatus": "confirmed",
+    "publishedDate": "2026-12-05",
+    "launchProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "gameplayTypes": [
+      "br"
+    ],
+    "isLtm": true,
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "imageOriginalUrl": "https://i.ytimg.com/vi/u8wU9GTPek0/maxresdefault.jpg",
+    "imageSourceUrl": "https://www.youtube.com/watch?v=u8wU9GTPek0"
+  },
+  {
+    "id": "fortnite-out-of-time-2026",
+    "game": "Fortnite",
+    "modeName": "第七章终幕：Out of Time",
+    "year": "2026",
+    "date": "2026-12-05",
+    "tags": [
+      "ltm"
+    ],
+    "type": [
+      "章节终幕",
+      "独立入口",
+      "同步剧情"
+    ],
+    "oneLineRule": "玩家从终幕专用入口进入同一场定时剧情活动。",
+    "mechanicChange": "预演先行开放。正片展示霍普与琼斯对阵吉诺、巨型宝箱开启及 X 船长身份揭晓。",
+    "tempoImpact": "行为推断：到场时间影响能看到的剧情段落。",
+    "designObservation": "设计推断：预约式开场让不同对局的玩家在同一时刻经历章节转换。",
+    "sourceUrl": "https://communities.epicgames.com/thread/out-of-time-chapter-finale-plus-community-day-dec-5/Uyk7/",
+    "imageUrl": "assets/modes/fortnite-out-of-time.webp",
+    "imageSource": "官方公告或官方频道的本期玩法配图",
+    "imageAssetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/95db7497-adc7-449b-92fc-b85f758e1f6e/thread-thumbnail_832x468.webp",
+    "imageSourcePageUrl": "https://communities.epicgames.com/thread/out-of-time-chapter-finale-plus-community-day-dec-5/Uyk7/",
+    "launchDate": "2026-12-05",
+    "launchLabel": "2026-12-05",
+    "launchNote": "活动按 UTC 记录。12 月 5 日 18:20 开放预演入口，19:00 正式开始（北京时间 12 月 6 日 03:00）。官方随后发布完整活动录像。",
+    "launchDateStatus": "confirmed",
+    "publishedDate": "2026-12-04",
+    "launchProofUrl": "https://www.youtube.com/watch?v=fK9Yatl18Rk",
+    "gameplayTypes": [
+      "casual"
+    ],
+    "isLtm": true,
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "eventStartAt": "2026-12-05T19:00:00Z",
+    "imageOriginalUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/95db7497-adc7-449b-92fc-b85f758e1f6e/thread-thumbnail_832x468.webp",
+    "imageSourceUrl": "https://communities.epicgames.com/thread/out-of-time-chapter-finale-plus-community-day-dec-5/Uyk7/"
+  },
+  {
+    "id": "pubg-demolition-442-2026",
+    "game": "PUBG",
+    "modeName": "爆破模式（Demolition）",
+    "year": "2026",
+    "date": "2026-12-02",
+    "tags": [],
+    "type": [
+      "5 对 5",
+      "第一人称",
+      "街机与自定义"
+    ],
+    "oneLineRule": "攻方安装蓝圈反应堆，守方阻止安装或解除。最多 13 回合，先取 7 胜。",
+    "mechanicChange": "在 Hacienda 和 Paradise 两张专用地图交战。安装用时 5 秒，过载倒计时 45 秒，解除用时 7 秒。每回合可购买装备，阵亡不能在本回合重生。第 7 回合换边，双方的资金、战术点数和装备重置。",
+    "tempoImpact": "行为推断：双方需要为安装或解除留出完整时间。",
+    "designObservation": "设计推断：换边清空资源，使双方都要从初始经济开始进攻和防守。",
+    "sourceUrl": "https://pubg.com/zh-cn/news/11419",
+    "imageUrl": "assets/modes/pubg-demolition-442.png",
+    "imageSource": "官方公告或官方频道的本期玩法配图",
+    "imageAssetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/ncHANpfx.png",
+    "imageSourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+    "launchDate": "2026-12-02",
+    "launchLabel": "2026-12-02",
+    "launchNote": "KRAFTON 12 月 2 日确认 PC 已上线。主机排期为 12 月 10 日维护后。",
+    "launchDateStatus": "confirmed",
+    "publishedDate": "2026-12-01",
+    "launchProofUrl": "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "isLtm": false,
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "platformSchedule": {
+      "PC": {
+        "date": "2026-12-02",
+        "status": "confirmed"
+      },
+      "console": {
+        "date": "2026-12-10",
+        "status": "scheduled"
+      }
+    },
+    "imageOriginalUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/ncHANpfx.png",
+    "imageSourceUrl": "https://pubg.com/zh-cn/news/11419"
+  },
+  {
+    "id": "pubgm-erangel-subzero-2026",
+    "game": "PUBG Mobile",
+    "modeName": "海岛零度计划（Erangel Subzero）",
+    "year": "2026",
+    "date": "2026-12-03",
+    "tags": [
+      "br-core",
+      "ltm"
+    ],
+    "type": [
+      "海岛",
+      "限时主题",
+      "动态暴风雪"
+    ],
+    "oneLineRule": "在卫星坠落后冻结的海岛搜集补给，穿越风雪与蓝圈生存到最后。",
+    "mechanicChange": "卫星残骸提供特殊补给。结冰的门窗需要打碎，暴风雪改变能见度，玩家可用滑雪板转移。",
+    "tempoImpact": "行为推断：搜寻卫星时需要兼顾天气、路况和进圈时间。",
+    "designObservation": "设计推断：同一张海岛底图可在独立活动时段内提供不同的转点路线。",
+    "sourceUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
+    "imageUrl": "assets/modes/pubgm-erangel-subzero.png",
+    "imageSource": "官方公告或官方频道的本期玩法配图",
+    "imageAssetSourceUrl": "https://www.pubgmobile.com/images/event/Break-Its-Hold2/s2_pic.png?v=4.7.46",
+    "imageSourcePageUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
+    "launchDate": "2026-12-03",
+    "launchLabel": "2026-12-03",
+    "launchNote": "11 月 11 日全球 4.7 公告列出独立主题玩法窗口。12 月 3 日官方频道确认开放。活动页列出 UTC 起止。",
+    "launchDateStatus": "confirmed",
+    "publishedDate": "2026-11-11",
+    "launchProofUrl": "https://www.youtube.com/watch?v=TtQWu3z-56Y",
+    "gameplayTypes": [
+      "br"
+    ],
+    "isLtm": true,
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-07",
+    "eventStartAt": "2026-12-03T02:00:00Z",
+    "eventEndAt": "2027-01-13T20:59:00Z",
+    "announcementSourceUrl": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
+    "imageOriginalUrl": "https://www.pubgmobile.com/images/event/Break-Its-Hold2/s2_pic.png?v=4.7.46",
+    "imageSourceUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/"
   }
 ]

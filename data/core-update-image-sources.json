@@ -1,7 +1,7 @@
 {
-  "reviewedAt": "2026-11-16",
-  "recordCount": 256,
-  "assetCount": 82,
+  "reviewedAt": "2026-12-07",
+  "recordCount": 324,
+  "assetCount": 120,
   "notes": "全部为可追溯的官方原图；相同图片可关联多条记录。版本或通用章节图均在条目中明确说明其展示范围，不冒充具体机制实机图。2026-10-27新增3条基础更新，保留原有道具视频、截图与哈希证据。 2026-11-01新增记录沿用原图字节；Epic新CDN与Garena官网CDN均有公告直接引用证据。",
   "images": [
     {
@@ -1254,16 +1254,18 @@
     },
     {
       "recordId": "pubgm-update-47-subzero-storm",
-      "path": "assets/core-updates/pubgm-47-2026-11-15.png",
-      "sourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
-      "assetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
-      "scope": "version",
-      "caption": "官方版本配图，未展示本条具体机制",
+      "path": "assets/modes/pubgm-erangel-subzero.png",
+      "assetSourceUrl": "https://www.pubgmobile.com/images/event/Break-Its-Hold2/s2_pic.png?v=4.7.46",
+      "sourcePageUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
+      "sha256": "a9df702b8cd81d74d6b77a01e95c49ba99095e3f5377fe87658ea92027404791",
       "dimensions": [
-        900,
-        568
+        1061,
+        442
       ],
-      "sha256": "85011b9949bad76dd1ed0cf64a683f0ed64dd1a7a5f742cc002b1896f3ae1d4d"
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "PUBG MOBILE「海岛零度计划」活动页章节图。",
+      "reviewedAt": "2026-12-07"
     },
     {
       "recordId": "pubgm-update-47-classic-consumables",
@@ -3331,6 +3333,1026 @@
         630
       ],
       "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220"
+    },
+    {
+      "recordId": "ow-update-subrole-passives-2026-02-10",
+      "path": "assets/core-updates/ow-roles-refined-2026-02.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/533249315639919262",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/1ff92cb64bcb15857ec7c8a751b14660d79cf4de.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 Roles Refined 公告展示子职责被动体系",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "382ec8534f9661dd2bf3fe0d542a91223da1d16bffa33cf94041805e691530ce",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-antarctic-peninsula-rework-2026-04-14",
+      "path": "assets/core-updates/ow-antarctic-rework-2026-04.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/498351387739951642",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/1cfd70758e9d13c1aa7a3c6d1dca8a5c628f2b57.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方展示重做后的南极半岛地图场景",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "a10a5f37ed9725f52caab7c8c60fe2e946791b57774d8e85ee249123330a0fbd",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-tokyo-neon-junction-lobby-ban-2026-06-16",
+      "path": "assets/core-updates/ow-s3-neon-junction-2026-06.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/696514211055930220",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/fd42d62ef1c52996afc6c9d40b164698454a0219.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "黑爪之治第 3 赛季官方主视觉；版本配图，未展示本条禁用界面细节",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "51098e94c82d20e9ea9b56ac6d650541b6c5bff035e39c787296e90eef7ce3e5",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-july14-stadium-clash-and-gadgets-2026-07-14",
+      "path": "assets/core-updates/ow-stadium-armory-2025.jpg",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/836088461785040100",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/27f07677ec5fe3843107a254402723db723b3f75.jpg",
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "官方展示角斗领域军械库装备与装置购买界面",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "219f22ff64f711d769235ba20a6dcce2ecd6537d9ab7ccc5bdaa16e757cc35be",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-july-midseason-perks-and-6v6-sustain-2026-07-30",
+      "path": "assets/core-updates/ow-roles-refined-2026-02.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/533249315639919262",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/1ff92cb64bcb15857ec7c8a751b14660d79cf4de.png",
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "子职责被动官方机制配图，对应本条子职责与减疗调整",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "382ec8534f9661dd2bf3fe0d542a91223da1d16bffa33cf94041805e691530ce",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-s4-map-reworks-and-combat-hud-2026-08-11",
+      "path": "assets/core-updates/ow-s4-map-reworks-2026-08.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/670624854980953450",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/0d8331e9bfa5a664ec8e0c9b6e4de4164a1c879c.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方展示第 4 赛季翻新后的地图场景与新通路",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "475e00a2d1fa91d52140ee085201f3de552613f3fef667fcbd371878a88f7b81",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-s5-grimsvotn-sombra-roadhog-rework-2026-10-06",
+      "path": "assets/core-updates/ow-s5-grim-doctrine-2026-10.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/676258159214461595",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/87b7da400020e264c7fb8afbbfa3532abd458ab3.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "黑爪之治第 5 赛季官方主视觉；版本配图，未展示本条重做技能实机画面",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "9bbc3fbed89cdda8b3868cea9875aa1e9c4f72080a20ea3fe48fc9ff91e9e186",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-nov-midseason-aura-ui-and-grapple-2026-11-05",
+      "path": "assets/core-updates/ow-s5-taking-reign-2026-11.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/717919626870135444",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/4bfc4c75d850f187dbc2b7f5abd616595d11808d.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "第 5 赛季季中 Taking Reign 官方活动主视觉；版本配图，未展示本条局内 UI 与英雄改动",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "824d7b25ac0c898e468ae8d3612fc37773806e97f459346d6c19a49a1dd20478",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "ow-update-dec3-map-voting-variety-2026-12-03",
+      "path": "assets/core-updates/ow-s5-taking-reign-2026-11.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/2357570/view/717919626870135444",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/44392706/4bfc4c75d850f187dbc2b7f5abd616595d11808d.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "第 5 赛季后期官方主视觉；版本配图，未展示本条地图投票界面改动",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "824d7b25ac0c898e468ae8d3612fc37773806e97f459346d6c19a49a1dd20478",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-unstable-rift-and-urn-split-2026-06-30",
+      "path": "assets/core-updates/deadlock-boon-table-2026-06-30.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342692003",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/c98e8c06b34a4ab0beab34e06f9b8d7a06ed62b0.png",
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "官方 06-30 补丁内嵌的恩赐收益重做表",
+      "dimensions": [
+        1190,
+        1106
+      ],
+      "sha256": "94a3dc0b3ea82a34e9602665819e4521fb2be8325fc10178afb0f96aae4cc433",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-july9-urn-and-rift-tuning-2026-07-09",
+      "path": "assets/core-updates/deadlock-minor-update-cover.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/688635449342696590",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "Deadlock 官方常规补丁头图；版本配图，未展示本条灵魂瓮与裂隙实机画面",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "a637c1884ea27c6ce7e44d0ef1fe185d13d6ef669f775ba09e663df101a587ae",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-july28-echo-shard-spirit-burn-2026-07-28",
+      "path": "assets/core-updates/deadlock-minor-update-cover.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198855508",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "Deadlock 官方常规补丁头图；版本配图，未展示本条商店物品图标细节",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "a637c1884ea27c6ce7e44d0ef1fe185d13d6ef669f775ba09e663df101a587ae",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-july30-ranked-pregame-swap-2026-07-30",
+      "path": "assets/core-updates/deadlock-ranked-s1-2026-07-30.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680756685198854910",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/f6a6d5724077ee5ea7b3b3701f4af907c9517df4.png",
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "官方 Matchmaking Update 正文配图",
+      "dimensions": [
+        2000,
+        1650
+      ],
+      "sha256": "ef46d183209419554873317a917aa5d256ce566b398f9264e6103c7393600b4e",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-cns-cursed-apple-haunts-pois-2026-09-29",
+      "path": "assets/core-updates/deadlock-cns-chinatown-2026-09.jpg",
+      "sourcePageUrl": "https://www.playdeadlock.com/cityneversleeps",
+      "assetSourceUrl": "https://cdn.fastly.steamstatic.com/apps/deadlock/images/react/cityneversleeps/chinatown_01.jpg",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 City Never Sleeps 专题展示翻新后的唐人街街区实机画面",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "1da937e118ed06ba61c2c6bbb0c4eede2fe771651737df6d07fb218d2ec064e3",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-cns-broker-hud-and-shop-2026-09-29",
+      "path": "assets/core-updates/deadlock-cns-broker-shop-2026-09.webp",
+      "sourcePageUrl": "https://www.playdeadlock.com/cityneversleeps",
+      "assetSourceUrl": "https://cdn.fastly.steamstatic.com/apps/deadlock/images/react/cityneversleeps/broker_shop.webp",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 City Never Sleeps 专题展示掮客与腐化装备界面",
+      "dimensions": [
+        2133,
+        1200
+      ],
+      "sha256": "ca778514bf2fef96175bb27d26a68aad98c19dc338cfa8aff9974af616e8db7d",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-oct30-halloween-cauldrons-and-midboss-2026-10-30",
+      "path": "assets/core-updates/deadlock-halloween-cauldron-2026-10.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680765564125186045",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/74c75f698993f653082fa1bfed91b2f9f5ce25d4.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方公告内嵌的街头万圣节糖果坩埚实机图",
+      "dimensions": [
+        1330,
+        871
+      ],
+      "sha256": "5ac0b17449bd4843a0cf40c0bc49e5f0d38b67a6350d1542cd178db9faa0b33f",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-nov26-boon-health-comeback-damage-amp-2026-11-26",
+      "path": "assets/core-updates/deadlock-minor-update-cover.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678032838",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "Deadlock 官方 11-26 补丁头图；版本配图，未展示本条局内耐力指示器与数值细节",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "a637c1884ea27c6ce7e44d0ef1fe185d13d6ef669f775ba09e663df101a587ae",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "deadlock-update-nov29-30-midboss-roar-and-trooper-obj-2026-11-30",
+      "path": "assets/core-updates/deadlock-ranked-s2-2026-11-05.png",
+      "sourcePageUrl": "https://store.steampowered.com/news/app/1422450/view/680766201707627248",
+      "assetSourceUrl": "https://clan.fastly.steamstatic.com/images/45164767/128f6aad08d9391a99f7e91565ea3a4b8dbef37e.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "Deadlock 11 月官方版本配图；版本配图，未展示本条中区头目血条与复生石改动",
+      "dimensions": [
+        2000,
+        865
+      ],
+      "sha256": "958f3bb4691471b602a30bd606ccafdf46fef452b63b659c20384f0f0f77e7b9",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1300-summit-and-sentinel-initiator-pass-2026-06-23",
+      "path": "assets/core-updates/val-1300-summit-map-2026-06.jpg",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ff7f89ff681da27cfec24bf61986c23fb2aba543-1920x1080.jpg",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 13.00 补丁地图章节展示新地图 Summit",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "fdc731057aaab32cca9ca6aef8d6f8b49964333b21d018ede85426671e4a63f0",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1301-iso-yoru-and-outlaw-tuning-2026-07-14",
+      "path": "assets/core-updates/val-1301-cover-2026-07.jpg",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-01/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/04c6b3aab17969ae9a74294b0692dda88aade451-1920x1080.jpg",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "无畏契约 13.01 官方公告头图；版本配图，未展示本条莽侠后坐力与特工技能实机细节",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "f2bf977897e0e4a0ccd7018ed44d56af527aefb29b439eb3ffe95c5450aa2876",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1302-phoenix-ult-and-retake-maps-2026-07-28",
+      "path": "assets/core-updates/val-1302-cover-2026-07.jpg",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/eab3b72e56a8283926507e3b5e0de58084fc1086-1920x1080.jpg",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "无畏契约 13.02 官方公告头图；版本配图，未展示本条不死鸟充能与回防图池画面",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "fd15d1b70d8fbcb9c388beb07f6ac9c1c7d79132e7264f4055d989908a1a162b",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1306-warden-rifle-launch-2026-09-22",
+      "path": "assets/core-updates/val-1306-cover-warden-2026-09.png",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4854460e10c1dcdab319c6ab9e7136af7e0310d6-1920x1080.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 13.06 补丁头图直接展示新步枪 Warden 外观",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "400f7eb66457e0735d9673cb3d9868bbeed43ddd94c9f3bbe4555ecde5894150",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1308-corrode-defender-rotations-and-mid-rework-2026-10-13",
+      "path": "assets/core-updates/val-1308-corrode-rework-2026-10.png",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0cb6b26bd029bbb7431f332d3bf9a65f56da9549-3840x2160.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 13.08 补丁内嵌的盐蚀回防路径改造前后实机对比图",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "d0ba2c7e0e426ba8fcd04e545cdb8424c4419afa51dae0309fa0b2096b1942c2",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1309-hush-telekinesis-and-haste-buffs-2026-10-27",
+      "path": "assets/core-updates/val-1309-hush-cover-2026-10.png",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1309/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b8299cbf36d68d63a8d359d513ae1619a98b38c9-1920x1080.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 13.09 补丁头图展示新决斗特工遐思（Hush）",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "dc612ef9c7fd4a1cdedb22b98e1f6ecfde2b467832a1848063a3d2255d5e6cf6",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1310-sentinel-cooldowns-and-assist-rules-2026-11-10",
+      "path": "assets/core-updates/val-1310-cover-2026-11.png",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/296cff0d10e916f8a529ec9b60da134f0c80a448-1920x1080.png",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "无畏契约 13.10 官方公告头图；版本配图，未展示本条哨卫冷却与助攻结算界面",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "13c7f53efbd3d5cfe02dfc1e0c5914c5e47bf748dd510a0836d9ac877ebeac06",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1310-replay-bookmarks-2026-11-10",
+      "path": "assets/core-updates/val-1310-replay-bookmark-2026-11.png",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b82a949ebb16a143bbbf5e4b279eafeb0c697cf2-986x937.png",
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "官方 13.10 补丁展示局内回放书签操作入口",
+      "dimensions": [
+        986,
+        937
+      ],
+      "sha256": "5bf908c02ae22d426a479ac3f3ba99d0f5f1c7427e5f7d3db5a814e7c946c2af",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "val-update-1311-warden-penetration-firerate-and-vo-clarity-2026-12-01",
+      "path": "assets/core-updates/val-1311-cover-2026-12.jpg",
+      "sourcePageUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+      "assetSourceUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/251811e3a630dfc25ed619104f37d072fd18910f-1920x1080.jpg",
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "无畏契约 13.11 官方公告头图；版本配图，未展示本条典狱长射速与高穿透实机对比",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "fd3e14c5869abd479e20790a73384280beb548f0141aa020e7abd37d99e67af4",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "recordId": "fortnite-4400-infinite-run",
+      "path": "assets/core-updates/fn-infinite-4400.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "sha256": "b819512badd073aaa797af3a8f6593101b60ad30905e403cf6a4281e0152c2bf",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-barrier-bay-storm",
+      "path": "assets/maps/fortnite-barrier-bay.jpg",
+      "assetSourceUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmxamlj9m0cbe07oiazkga7mm",
+      "sourcePageUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "sha256": "a0078ad2a9950188e0bd80c3ad7d4c575405c17d877bb3c920b36961abe17f8b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "Epic 首发地图标出了屏障湾的命名地点。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-heals-crowns",
+      "path": "assets/core-updates/fn-infinite-4400.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "sha256": "b819512badd073aaa797af3a8f6593101b60ad30905e403cf6a4281e0152c2bf",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-wall-walkers",
+      "path": "assets/core-updates/fn-wall-walkers.jpg",
+      "assetSourceUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmx9gq83a9rws07mva2jg8tmi",
+      "sourcePageUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "sha256": "c155331ce4bb2bcf3013f07a4573933956b29cfa3e17c74af0d67697f296c80e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "Epic 赛季新装备章节原图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-infinite-arsenal",
+      "path": "assets/core-updates/fn-infinite-4400.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "sha256": "b819512badd073aaa797af3a8f6593101b60ad30905e403cf6a4281e0152c2bf",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-sprite-extraction",
+      "path": "assets/core-updates/fn-infinite-4400.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/93d75d5b-1b14-4203-af86-b986a113ef95/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "sha256": "b819512badd073aaa797af3a8f6593101b60ad30905e403cf6a4281e0152c2bf",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-blitz-cache",
+      "path": "assets/core-updates/fn-4400-blitz.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/9d16ec14-ec56-4a45-825e-792570aab583/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/v44-00-blitz-royale-update-notes/8Y4E",
+      "sha256": "aab8c1131e6af6281d3ca8331d0043ec42de5894c1199b678daa6c7d6e5e6070",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-4400-reload-loot",
+      "path": "assets/core-updates/fn-4400-reload.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/cddd6a47-f4f9-459e-b75a-f32a666479b3/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/fortnite-reload-44-00-update-notes/610p",
+      "sha256": "f061942484759cfbc78ea428e4a51821c29f517cc8865e080b802f0c2febbe67",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-repeating-crossbow",
+      "path": "assets/core-updates/pubg-442-crossbow.png",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0LrSFnPW.png",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+      "sha256": "13881214fab385e4d3c65c4d25b7160fe407bdee630d2d529074f77463743e16",
+      "dimensions": [
+        975,
+        549
+      ],
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "44.2 连射十字弩专图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-crossbow-loot",
+      "path": "assets/core-updates/pubg-442.jpg",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0VnqDiS0.jpeg",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+      "sha256": "b3bc421337ee1b0a53184622d52b6948f1c7006bef12de9e423ff342316b8a7b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-melee-execution",
+      "path": "assets/core-updates/pubg-442-pickaxe.png",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/Nk9aZLpr.png",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+      "sha256": "c22dea90c21fe66e8b8a73803df1f708efecc4e50e74e3115fb16d71c5b97c8d",
+      "dimensions": [
+        975,
+        549
+      ],
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "44.2 镐的处决章节配图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-map-info",
+      "path": "assets/core-updates/pubg-442.jpg",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0VnqDiS0.jpeg",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+      "sha256": "b3bc421337ee1b0a53184622d52b6948f1c7006bef12de9e423ff342316b8a7b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-match-fixes",
+      "path": "assets/core-updates/pubg-442.jpg",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/0VnqDiS0.jpeg",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11419",
+      "sha256": "b3bc421337ee1b0a53184622d52b6948f1c7006bef12de9e423ff342316b8a7b",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "apex-cipher-drain-gain-blur",
+      "path": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+      "assetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+      "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+      "sha256": "632a8fb6442ccb3c370b8dad02f9b0a1bbabfe22710ced6de337c7b2a2133689",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "apex-cipher-upgrade-trees-nov18",
+      "path": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+      "assetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+      "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+      "sha256": "632a8fb6442ccb3c370b8dad02f9b0a1bbabfe22710ced6de337c7b2a2133689",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "apex-cipher-edistrict-night-return",
+      "path": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+      "assetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+      "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+      "sha256": "632a8fb6442ccb3c370b8dad02f9b0a1bbabfe22710ced6de337c7b2a2133689",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "apex-cipher-crypto-pilot-battery",
+      "path": "assets/core-updates/apex-crypto-2026-11-01.jpg",
+      "assetSourceUrl": "https://drop-assets.ea.com/images/4JZSZYhNcauO6bysVQNEG7/e918ac130d826e30b96dbfc8295730e2/Apex_S31-Season_Crypto-Rewired-16x9.jpg",
+      "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-game-updates",
+      "sha256": "1130247452e62c982da1289bd8b7e4574b6da1abfe505dfe8a56536d6ce8d213",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "EA 第 31 赛季的密客无人机配图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "apex-cipher-nov25-match-info",
+      "path": "assets/core-updates/apex-cipher-2026-11-15.jpg",
+      "assetSourceUrl": "https://drop-assets.ea.com/images/3y7UvygiXzw9jlo05Mn3I5/3d6885fa12103d27c410646df999b979/Apex_S31-Season-Page-16x9.jpg",
+      "sourcePageUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+      "sha256": "632a8fb6442ccb3c370b8dad02f9b0a1bbabfe22710ced6de337c7b2a2133689",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "delta-aurora-mgs-containers",
+      "path": "assets/core-updates/delta-mgs-box.png",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261126_update/image5.png",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+      "sha256": "267443e0198c9e76f782758664c4d3932cd219160416d9ac8551e9902267e996",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "Garena 联动纸箱活动图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "delta-aurora-special-drink",
+      "path": "assets/core-updates/delta-nov-drink.jpg",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261126_update/image7.jpg",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
+      "sha256": "6956af39924144c98062a3c373a6cf80863836e4defb54b32e339a7a4c90fc1e",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "Garena 调饮活动专图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "delta-aurora-warfare-nov26",
+      "path": "assets/core-updates/delta-martelo-2026-11-15.png",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+      "sha256": "f15e575878cb8f058b253ea652451cc9e655123ff913aa066b6a8ac8226c27de",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "delta-aurora-detonation-nov26",
+      "path": "assets/core-updates/delta-martelo-2026-11-15.png",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+      "sha256": "f15e575878cb8f058b253ea652451cc9e655123ff913aa066b6a8ac8226c27de",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "delta-aurora-nov26-operations-map-fixes",
+      "path": "assets/core-updates/delta-martelo-2026-11-15.png",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+      "sha256": "f15e575878cb8f058b253ea652451cc9e655123ff913aa066b6a8ac8226c27de",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "delta-aurora-dec03-rope-traps",
+      "path": "assets/core-updates/delta-martelo-2026-11-15.png",
+      "assetSourceUrl": "https://web.df.garena.com/03_news/news_banner/SMP/20261108_patchnotes/image1.png",
+      "sourcePageUrl": "https://deltaforce.garena.com/en/news/announcement/GWPGVY",
+      "sha256": "f15e575878cb8f058b253ea652451cc9e655123ff913aa066b6a8ac8226c27de",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubgm-47-jp-gyro-markers",
+      "path": "assets/core-updates/pubgm-47-2026-11-15.png",
+      "assetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
+      "sourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+      "sha256": "85011b9949bad76dd1ed0cf64a683f0ed64dd1a7a5f742cc002b1896f3ae1d4d",
+      "dimensions": [
+        900,
+        568
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubgm-47-jp-beast-portal",
+      "path": "assets/core-updates/pubgm-47-2026-11-15.png",
+      "assetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
+      "sourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+      "sha256": "85011b9949bad76dd1ed0cf64a683f0ed64dd1a7a5f742cc002b1896f3ae1d4d",
+      "dimensions": [
+        900,
+        568
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubgm-47-jp-seal-city-enemies",
+      "path": "assets/core-updates/pubgm-47-2026-11-15.png",
+      "assetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
+      "sourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
+      "sha256": "85011b9949bad76dd1ed0cf64a683f0ed64dd1a7a5f742cc002b1896f3ae1d4d",
+      "dimensions": [
+        900,
+        568
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-altay-nov18",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-metro-nov18",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-mutation-key",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-tomb-vendor",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-snowboard-cooldown",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-island-traversal",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-metro-nov30",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-phantom-decoy",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-gunslinger-dodge",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "hpjy-13913-footstep-markers",
+      "path": "assets/core-updates/hpjy-winter-2026-11-15.jpg",
+      "assetSourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/aOif_X-GnCeeP3elQeT8uA/1200x630fo.jpg",
+      "sourcePageUrl": "https://apps.apple.com/cn/app/id1321803705?eventid=6831071121",
+      "sha256": "d9686a77c47b36e7e509bc3b8bf5372b1eb645adf78fc2facaea42be5b148220",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "scope": "version",
+      "imageScope": "version",
+      "caption": "官方版本配图，未展示本条具体机制。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-the-squad-locations",
+      "path": "assets/core-updates/pubg-442-military-base-stage.png",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/lbPq053h.png",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11404",
+      "sha256": "779e83a122e81ab8e89abe0a0c7545229e231cdff8be887b4bf24c6e65820916",
+      "dimensions": [
+        975,
+        549
+      ],
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "KRAFTON 公告的军事基地首秀舞台原图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "pubg-442-the-squad-boards",
+      "path": "assets/core-updates/pubg-442-flip-boards.png",
+      "assetSourceUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261201/f8x306iz.png",
+      "sourcePageUrl": "https://pubg.com/zh-cn/news/11404",
+      "sha256": "3494a0d90f656d2ea10e36b18657469b7a40a68a314707fa63a3de35a9d34378",
+      "dimensions": [
+        975,
+        549
+      ],
+      "scope": "specific",
+      "imageScope": "specific",
+      "caption": "KRAFTON 官方鸡仔玩偶和翻纸板章节图。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-treasure-captain-oscar",
+      "path": "assets/core-updates/fortnite-captain-day-oscar.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/4376b2cd-e331-4eb2-add5-6eaeda239cf0/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
+      "sha256": "c12ea525c4163126f110916dd5be9b8e8375ded6c7be671b81c6cbc893c1779d",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "Epic 官方船长日活动卡面。",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "recordId": "fortnite-treasure-captain-week5",
+      "path": "assets/core-updates/fortnite-captain-day-week5.webp",
+      "assetSourceUrl": "https://fn-creator-community-cdn.qstv.on.epicgames.com/9e208843-3fc4-4681-ba21-3e6091096f83/thread-thumbnail_832x468.webp",
+      "sourcePageUrl": "https://communities.epicgames.com/thread/captains-day-november-29/hL2S",
+      "sha256": "99872779d721104e9e6357c3fb1a3cdeee5103d89695a8f4df62d274abd8e34e",
+      "dimensions": [
+        832,
+        468
+      ],
+      "scope": "section",
+      "imageScope": "section",
+      "caption": "Epic 官方船长日活动卡面。",
+      "reviewedAt": "2026-12-07"
     }
   ]
 }

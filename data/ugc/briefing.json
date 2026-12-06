@@ -1,58 +1,53 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-12",
-  "note": "以下案例介绍和设计推断基于 2026-11-12 榜单快照；排名变化仅指该期与 2026-11-05 同口径快照的比较。作品仍须出现在当前榜单中。",
+  "date": "2026-12-07",
+  "note": "12月7日与11月27日的完整同口径快照相隔10天。11月30日没有快照，7日涨跌留空。",
   "entries": [
     {
       "boardId": "cs2",
-      "id": "3835115004",
-      "title": "澳洲内陆俱乐部白天版新入第2名",
-      "observation": "对比2026-11-05同口径快照（间隔7天），本次新入第2名。地图设在澳大利亚中部的摩托车俱乐部，采用双人搭档对抗。作者说明守卫犬看见玩家会叫，也会被场内武器或投掷物惊扰。",
-      "designInference": "守卫犬的叫声给双方增加了判断动向的声音线索。惊扰它的互动也让玩家能主动改变这条线索。",
+      "id": "3849916302",
+      "title": "巴格达住宅区十号楼新入热榜第1",
+      "observation": "对比11月27日与12月7日两次快照，相隔10天。上次未进前100，本次排第1。地图还原1999年巴格达的一栋五层住宅。中庭包点可从各层外廊俯瞰，另一个包点在东侧小店旁。",
       "sources": [
-        "https://steamcommunity.com/sharedfiles/filedetails/?id=3835115004"
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3849916302"
       ]
     },
     {
       "boardId": "roblox",
-      "id": "10769671316",
-      "title": "词语成真生存挑战新入第16名",
-      "observation": "对比2026-11-05同口径快照（间隔7天），本次新入第16名。官方说明每轮随机选一人输入词语，让对应事物出现在场上。效果逐轮叠加，最后存活者获胜。",
-      "designInference": "玩家输入会改变接下来的障碍组合，逐轮叠加让较早出现的事物也能影响后面的应对。",
+      "id": "9469309118",
+      "title": "面包店建造从第93升至第45",
+      "observation": "对比11月27日与12月7日两次快照，相隔10天。由第93名升至第45名，上升48名。玩家买原料、和面、烘烤，再把成品摆入展柜出售。收入可用于升级设备和雇用动物帮手。",
       "sources": [
-        "https://games.roblox.com/v1/games?universeIds=10769671316"
+        "https://statroblox.com/games/9469309118/build-a-bakery",
+        "https://www.roblox.com/games/113450637321433",
+        "https://games.roblox.com/v1/games?universeIds=9469309118"
       ]
     },
     {
-      "boardId": "roblox",
-      "id": "10740316645",
-      "title": "动漫角色矿场升至第53名",
-      "observation": "对比2026-11-05同口径快照（间隔7天），由第96名升至第53名，上升43名。官方说明让动漫角色砸石取矿，通过升级、变异和附魔提高队伍伤害，研究解锁新区，交易在最后一个区域开放。",
-      "designInference": "研究负责推进区域，角色培养负责提高采矿能力。把交易安排在末区，可让前期进度由玩家自己的队伍和研究支撑。",
+      "boardId": "fortnite",
+      "id": "8068-9359-0183",
+      "title": "超级深坑续战从第94升至第60",
+      "observation": "对比11月27日与12月7日两次快照，相隔10天。由第94名升至第60名，上升34名。这是可即时重生的自由混战。每次淘汰获得7金，场上建筑每10分钟重置一次。",
       "sources": [
-        "https://games.roblox.com/v1/games?universeIds=10740316645"
-      ]
-    },
-    {
-      "boardId": "minecraft",
-      "id": "R8r1wiW4",
-      "title": "飞船甲板角色倾斜模组升至第26名",
-      "observation": "对比2026-11-05同口径快照（间隔7天），由第96名升至第26名，上升70名。模组让角色身体和判定范围随飞船甲板一起倾斜，并可选择按世界重力方向或甲板方向下落。",
-      "designInference": "身体姿态与碰撞判定一起旋转，可让画面和交互采用同一个甲板参照。两种下落方向会改变斜面上的移动与落点。",
-      "sources": [
-        "https://modrinth.com/mod/aero-player-tilt",
-        "https://api.modrinth.com/v2/project/R8r1wiW4"
+        "https://fortnite.gg/island/8068-9359-0183"
       ]
     },
     {
       "boardId": "minecraft",
-      "id": "hbSfT032",
-      "title": "波利画面优化模组新入第8名",
-      "observation": "对比2026-11-05同口径快照（间隔7天），本次新入第8名。作者说明此客户端模组把新版图形渲染方式带到部分较早版本，还会合并粒子绘制、缓存光照及载入数据。",
-      "designInference": "渲染切换与减少重复处理是两类改动，分别影响版本适配和每帧开销。",
+      "id": "9hBcHk2a",
+      "title": "掉落物光柱新入近30天模组榜第4",
+      "observation": "对比11月27日与12月7日两次快照，相隔10天。上次未进前100，本次排第4。模组在掉落物上方显示光柱和名称，玩家可在客户端调整外观。",
       "sources": [
-        "https://modrinth.com/mod/polydium",
-        "https://api.modrinth.com/v2/project/hbSfT032"
+        "https://modrinth.com/mod/lootbeams-manorrahamim"
+      ]
+    },
+    {
+      "boardId": "minecraft",
+      "id": "XAsoD2HO",
+      "title": "波利画面低延迟支持从第99升至第41",
+      "observation": "对比11月27日与12月7日两次快照，相隔10天。由第99名升至第41名，上升58名。作者说明模组根据显卡状态调整渲染时机，目标是缩短输入到画面显示的延迟。",
+      "sources": [
+        "https://modrinth.com/mod/polyreflex"
       ]
     }
   ]
