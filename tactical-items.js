@@ -900,7 +900,7 @@ function bindTacticalItemEvents() {
       if (!d || !viewport) return;
       const frame = document.createElement('iframe');
       frame.title = entry.name + ' · ' + d.channel + ' 实机演示';
-      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(d.video) + '?start=' + Math.floor(d.start || 0) + '&autoplay=1&playsinline=1&rel=0';
+      frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(d.video) + '?start=' + Math.floor(d.start || 0) + '&autoplay=1&mute=1&playsinline=1&rel=0';
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
       frame.referrerPolicy = 'strict-origin-when-cross-origin';

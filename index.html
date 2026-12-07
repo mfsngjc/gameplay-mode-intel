@@ -10,16 +10,16 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css?v=core-updates-20260919-r9">
   <link rel="stylesheet" href="workspace.css?v=20261207-inline-map-ui">
-  <link rel="stylesheet" href="weapon-skins.css?v=20261115-catalogue-controls-r2">
   <link rel="stylesheet" href="ugc.css?v=20261116-ugc-spacing">
   <link rel="stylesheet" href="card-view.css?v=20261021-r3">
   <link rel="stylesheet" href="mode-library.css?v=20261207-motion">
-  <link rel="stylesheet" href="catalogue-theme.css?v=20261207-inline-items">
+  <link rel="stylesheet" href="catalogue-theme.css?v=20261207-inline-skins">
   <link rel="stylesheet" href="br-missions.css?v=verdansk-puzzles-2">
   <link rel="stylesheet" href="gun-catalog.css?v=20261116-mw4-motion-page">
   <link rel="stylesheet" href="minecraft-classics.css?v=20261201-video">
   <link rel="stylesheet" href="heroes.css?v=20261207-inline-drawer">
   <link rel="stylesheet" href="tactical-items.css?v=20261207-inline-drawer-v2">
+  <link rel="stylesheet" href="weapon-skins.css?v=20261207-inline-drawer-v4">
   <link rel="stylesheet" href="editorial-paper.css?v=20261207-ui-cleanup3">
   <script type="importmap">
     {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.179.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.179.1/examples/jsm/"}}
@@ -511,21 +511,36 @@
         </footer>
       </section>
 
-      <section id="skinsSection" aria-label="武器外观与检视资料" hidden>
-        <div class="weapon-filter-panel">
-          <div class="weapon-controls">
-            <div class="select-field"><label for="skinGameSelect">游戏</label><select id="skinGameSelect"><option value="all">全部游戏</option></select></div>
-            <div class="select-field"><label for="skinTypeSelect">武器类型</label><select id="skinTypeSelect"><option value="all">枪械与近战</option></select></div>
-            <div class="select-field"><label for="skinWeaponSelect">基础武器</label><select id="skinWeaponSelect"><option value="all">全部武器</option></select></div>
-            <div class="select-field"><label for="skinRaritySelect">品质</label><select id="skinRaritySelect"><option value="all">全部品质</option></select></div>
-            <button type="button" class="button subtle" id="resetSkins" data-skin-reset>清除筛选</button>
+      <section id="skinsSection" class="skins-catalog" aria-label="武器外观与检视资料" hidden>
+        <div id="skinDetailDrawer" class="skin-detail-drawer" hidden>
+          <div class="skin-detail-drawer-inner">
+            <article id="skinDetailView" class="skin-showcase-page" aria-label="武器外观演示与资料"></article>
           </div>
         </div>
-        <p id="skinLoadStatus" class="weapon-load-status" role="status" hidden></p>
-        <div class="results-heading weapon-results-heading"><div><h2>外观目录</h2><span id="skinResultCount" role="status"></span></div><div class="weapon-layout-controls"><label class="sr-only" for="skinSortSelect">外观排序</label><select id="skinSortSelect"><option value="featured">推荐浏览</option><option value="name">按名称排序</option><option value="weapon">按武器排序</option><option value="collected">收藏优先</option></select><div class="card-size-switch" role="group" aria-label="卡片大小"><button type="button" class="card-size-button" data-card-size="large" aria-pressed="false">大图</button><button type="button" class="card-size-button" data-card-size="small" aria-pressed="true">小图</button></div><button type="button" class="button subtle" id="downloadSkinsList">导出清单 <svg><use href="#ui-download"></use></svg></button></div></div>
-        <div id="skinGrid" class="weapon-grid" aria-busy="true"></div>
-        <div class="results-footer"><span id="skinShownCount"></span><button type="button" class="button" id="loadMoreSkins">加载更多 <svg><use href="#ui-arrow-right"></use></svg></button></div>
-        <details class="catalogue-notes" hidden><summary>外观收录范围</summary><p id="skinScopeNote"></p></details>
+        <div id="skinListView">
+          <div class="weapon-filter-panel">
+            <div class="skin-games" id="skinGameField">
+              <div class="catalogue-filter-row skin-game-row"><span id="skinGameLabel">游戏</span><div class="catalogue-filter-options skin-game-buttons" id="skinGameButtons" role="group" aria-labelledby="skinGameLabel"></div></div>
+              <div class="catalogue-filter-row skin-game-row"><span id="skinTypeLabel">类型</span><div class="catalogue-filter-options skin-game-buttons" id="skinTypeButtons" role="group" aria-labelledby="skinTypeLabel"></div></div>
+            </div>
+            <div class="weapon-controls">
+              <div class="select-field"><label for="skinWeaponSelect">武器</label><select id="skinWeaponSelect"><option value="all">全部武器</option></select></div>
+              <div class="select-field"><label for="skinRaritySelect">品质</label><select id="skinRaritySelect"><option value="all">全部品质</option></select></div>
+              <div class="select-field"><label for="skinMediaSelect">演示</label><select id="skinMediaSelect"><option value="all">全部外观</option><option value="media">仅看含演示</option><option value="inspect">仅看含检视</option></select></div>
+              <div class="select-field"><label for="skinSortSelect">排序</label><select id="skinSortSelect"><option value="featured">演示优先</option><option value="name">名称排序</option><option value="weapon">武器排序</option><option value="collected">收藏优先</option></select></div>
+              <button type="button" class="button subtle skin-reset-btn" id="resetSkins" data-skin-reset>清除筛选</button>
+              <div class="skins-toolbar-right">
+                <span id="skinResultCount" role="status"></span>
+                <div class="card-size-switch" role="group" aria-label="卡片大小"><button type="button" class="card-size-button" data-card-size="large" aria-pressed="false">大图</button><button type="button" class="card-size-button" data-card-size="small" aria-pressed="true">小图</button></div>
+                <button type="button" class="button subtle skin-export-btn" id="downloadSkinsList" title="导出当前筛选清单">导出 <svg><use href="#ui-download"></use></svg></button>
+              </div>
+            </div>
+          </div>
+          <p id="skinLoadStatus" class="weapon-load-status" role="status" hidden></p>
+          <div id="skinGrid" class="weapon-grid" aria-busy="true"></div>
+          <div class="results-footer skins-results-footer"><span id="skinShownCount"></span><button type="button" class="button" id="loadMoreSkins">加载更多 <svg><use href="#ui-arrow-right"></use></svg></button></div>
+          <details class="catalogue-notes" hidden><summary>外观收录范围</summary><p id="skinScopeNote"></p></details>
+        </div>
       </section>
 
       <section id="gamesSection" class="game-catalog" aria-label="游戏图鉴" hidden>
@@ -782,9 +797,9 @@
   <script src="card-view.js?v=20261021-r3"></script>
   <script src="item-demos.js?v=20261124-weapons"></script>
   <script src="core-updates.js?v=20261207-tabs-views"></script>
-  <script src="splatoon-weapons.js?v=20261124"></script>
-  <script src="tactical-items.js?v=20261207-inline-drawer"></script>
-  <script src="weapon-skins.js?v=20261207-ui-cleanup"></script>
+  <script src="splatoon-weapons.js?v=20261207-yt-embed"></script>
+  <script src="tactical-items.js?v=20261207-yt-embed"></script>
+  <script src="weapon-skins.js?v=20261207-yt-embed"></script>
   <script src="app.js?v=20261207-tabs-views"></script>
   <script src="timeline-players.js?v=20261117-update-timeline"></script>
   <script src="maps.js?v=20261207-zh-callouts"></script>
@@ -799,9 +814,9 @@
   <script src="gun-catalog.js?v=20261207-ui-cleanup"></script>
   <script src="mode-library.js?v=20261207-motion"></script>
   <script src="br-missions.js?v=verdansk-puzzles-2"></script>
-  <script src="minecraft-classics.js?v=20261201-video"></script>
-  <script src="heroes.js?v=20261207-inline-drawer"></script>
-  <script src="workspace.js?v=20261207-inline-items"></script>
-  <script src="editorial-paper.js?v=20261207-home-games"></script>
+  <script src="minecraft-classics.js?v=20261207-yt-embed"></script>
+  <script src="heroes.js?v=20261207-yt-embed"></script>
+  <script src="workspace.js?v=20261207-inline-skins"></script>
+  <script src="editorial-paper.js?v=20261207-yt-embed"></script>
 </body>
 </html>

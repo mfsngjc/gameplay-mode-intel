@@ -9,7 +9,7 @@
       "url": "data/weapon-skins/valorant.json",
       "count": 1401,
       "meleeCount": 178,
-      "withVideoCount": 590,
+      "withVideoCount": 661,
       "withAnimationCount": 0,
       "updatedAt": "2026-12-06T17:20:28Z",
       "coverage": {
@@ -104,7 +104,7 @@
       "url": "data/weapon-skins/call-of-duty.json",
       "count": 7,
       "meleeCount": 1,
-      "withVideoCount": 0,
+      "withVideoCount": 1,
       "withAnimationCount": 0,
       "updatedAt": "2026-12-07",
       "coverage": {
@@ -135,7 +135,7 @@
       "url": "data/weapon-skins/cod-mobile.json",
       "count": 3886,
       "meleeCount": 611,
-      "withVideoCount": 5,
+      "withVideoCount": 616,
       "withAnimationCount": 0,
       "updatedAt": "2026-12-07",
       "coverage": {
@@ -1038,7 +1038,7 @@
       "url": "data/weapon-skins/cf-mobile.json",
       "count": 271,
       "meleeCount": 66,
-      "withVideoCount": 3,
+      "withVideoCount": 66,
       "withAnimationCount": 17,
       "updatedAt": "2026-12-07",
       "coverage": {
@@ -4708,7 +4708,7 @@
       "url": "data/weapon-skins/cfhd.json",
       "count": 1552,
       "meleeCount": 183,
-      "withVideoCount": 11,
+      "withVideoCount": 190,
       "withAnimationCount": 1,
       "updatedAt": "2026-12-07",
       "coverage": {
@@ -5410,7 +5410,7 @@
       "url": "data/weapon-skins/cs2.json",
       "count": 2145,
       "meleeCount": 696,
-      "withVideoCount": 0,
+      "withVideoCount": 696,
       "withAnimationCount": 0,
       "updatedAt": "2026-12-06T17:20:29Z",
       "coverage": {
@@ -5456,7 +5456,7 @@
       "url": "data/weapon-skins/apex.json",
       "count": 2724,
       "meleeCount": 24,
-      "withVideoCount": 3,
+      "withVideoCount": 24,
       "withAnimationCount": 0,
       "updatedAt": "2026-12-07",
       "coverage": {

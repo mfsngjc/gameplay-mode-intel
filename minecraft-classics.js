@@ -79,9 +79,9 @@ const MinecraftClassics = (() => {
 
   function recordingPlayer(url) {
     const bili = /^https:\/\/www\.bilibili\.com\/video\/(BV[A-Za-z0-9]{10})\/$/.exec(url);
-    if (bili) return { platform: '哔哩哔哩', src: 'https://player.bilibili.com/player.html?bvid=' + bili[1] + '&page=1&autoplay=0' };
+    if (bili) return { platform: '哔哩哔哩', src: 'https://player.bilibili.com/player.html?bvid=' + bili[1] + '&page=1&autoplay=0&danmaku=0&muted=1' };
     const yt = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/.exec(url);
-    if (yt) return { platform: 'YouTube', src: 'https://www.youtube-nocookie.com/embed/' + yt[1] };
+    if (yt) return { platform: 'YouTube', src: 'https://www.youtube.com/embed/' + yt[1] + '?mute=1&playsinline=1&rel=0' };
   }
 
   function recordingSection(entry) {

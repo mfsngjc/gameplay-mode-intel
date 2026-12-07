@@ -435,6 +435,7 @@ function renderWorkspace({ pending = workspaceRoutePending, entryOnly = false } 
   if (state.view !== 'guns') GunCatalog.closeViewer();
   if (state.view !== 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.closeViewer();
   $('#skinsSection').hidden = pending || state.view !== 'skins';
+  if (state.view !== 'skins' && typeof WeaponSkins !== 'undefined') WeaponSkins.closeViewer?.();
   $('#ugcSection').hidden = pending || state.view !== 'ugc';
   $('#minecraftSection').hidden = pending || state.view !== 'minecraft';
   if ($('#heroesSection')) $('#heroesSection').hidden = pending || state.view !== 'heroes';
@@ -593,7 +594,7 @@ function applyRoute() {
   const requestedId = routeParams.get('entry');
   const hasItem = view === 'items' && itemArchive.entries.some(entry => entry.id === requestedId);
   const hasMap = view === 'maps' && mapArchive.entries.some(entry => entry.id === requestedId);
-  const detail = requestedId && view !== 'items' && (view === 'games' ? GameCatalog.find(requestedId) :
+  const detail = requestedId && view !== 'items' && view !== 'skins' && (view === 'games' ? GameCatalog.find(requestedId) :
     view === 'minecraft' ? MinecraftClassics.find(requestedId) :
     state.entries.find(entry => entry.id === requestedId && (entry.kind === view || view === 'collection')));
   renderWorkspace();
@@ -602,6 +603,7 @@ function applyRoute() {
   if (view === 'guns') GunCatalog.focusRoute();
   if (view === 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.focusRoute();
   if (view === 'items' && typeof focusItemRoute === 'function') focusItemRoute();
+  if (view === 'skins' && typeof WeaponSkins !== 'undefined') WeaponSkins.focusRoute?.();
   if (view === 'missions') BRMissions.focusRoute(routeParams.get('mission'));
   if (detail) showDetail(detail.id);
   else if (detailDialog.open) closeDetail(false);
@@ -802,9 +804,10 @@ function bindWorkspaceEvents() {
     if (['open-mode', 'open-item', 'open-skin'].includes(target.dataset.action)) openDetail(entry.id, target);
     if (target.dataset.action === 'collect') {
       const restoreId = entry.id;
-      const fromDetail = detailDialog.open || target.hasAttribute('data-item-inline-collect');
+      const fromDetail = detailDialog.open || target.hasAttribute('data-item-inline-collect') || target.hasAttribute('data-skin-inline-collect');
       toggleCollect(entry.id);
       if (typeof syncItemInlineCollect === 'function') syncItemInlineCollect(entry.id);
+      if (typeof WeaponSkins !== 'undefined') WeaponSkins.syncInlineCollect?.(entry.id);
       if (!fromDetail) {
         const button = [...document.querySelectorAll('#modeGrid [data-action="collect"], #itemGrid [data-action="collect"], #skinGrid [data-action="collect"]')].find((item) => item.dataset.id === restoreId);
         button?.focus({ preventScroll: true });
@@ -822,6 +825,7 @@ function bindWorkspaceEvents() {
     if (state.view === 'guns') GunCatalog.clearEntry();
     if (state.view === 'heroes' && typeof HeroesCatalog !== 'undefined') HeroesCatalog.clearEntry();
     if (state.view === 'items' && typeof clearItemEntry === 'function') clearItemEntry();
+    if (state.view === 'skins' && typeof WeaponSkins !== 'undefined') WeaponSkins.clearEntry?.();
     state.query = event.target.value; state.limit = 12; itemArchive.limit = 24; WeaponSkins.archive.limit = 24; syncFilterRoute();
     if (!['modes', 'heroes', 'mechanics', 'levels', 'collection', 'games', 'guns', 'maps', 'items', 'skins', 'ugc', 'minecraft', 'missions'].includes(state.view)) {
       state.view = 'modes'; state.gameFilter = 'all';

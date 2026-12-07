@@ -84189,7 +84189,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1AccbzuEaJ",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1AccbzuEaJ/",
+          "videoId": "BV1AccbzuEaJ",
+          "title": "[CFHD]飞球-炽日 三种不同检视（包括无限检视）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1AccbzuEaJ/",
+          "sourceName": "bil骚稽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（飞球，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ad2071191b327cd052ebd683.png",
@@ -84246,7 +84266,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1AccbzuEaJ",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1AccbzuEaJ/",
+          "videoId": "BV1AccbzuEaJ",
+          "title": "[CFHD]飞球-炽日 三种不同检视（包括无限检视）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1AccbzuEaJ/",
+          "sourceName": "bil骚稽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（飞球，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-91e588e7b7151c7d55d03a95.png",
@@ -84303,7 +84343,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1AccbzuEaJ",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1AccbzuEaJ/",
+          "videoId": "BV1AccbzuEaJ",
+          "title": "[CFHD]飞球-炽日 三种不同检视（包括无限检视）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1AccbzuEaJ/",
+          "sourceName": "bil骚稽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（飞球，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0599f6e70b85bea8df1445e7.png",
@@ -84385,7 +84445,25 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV129UBB6E5Z",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "videoId": "BV129UBB6E5Z",
+          "title": "全新近战武器！骷髅匕首！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "sourceName": "云之奏yyds",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。以基础挥击作为参考。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ac84bcc0eb2149b6db44de42.png",
@@ -84442,7 +84520,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV129UBB6E5Z",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "videoId": "BV129UBB6E5Z",
+          "title": "全新近战武器！骷髅匕首！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "sourceName": "云之奏yyds",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。以基础挥击作为参考。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-b0bc4cd84a9d493779ba7d64.png",
@@ -84499,7 +84595,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV129UBB6E5Z",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "videoId": "BV129UBB6E5Z",
+          "title": "全新近战武器！骷髅匕首！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "sourceName": "云之奏yyds",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。以基础挥击作为参考。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-40720dcf5fe746094d3edae3.png",
@@ -84556,7 +84670,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV129UBB6E5Z",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "videoId": "BV129UBB6E5Z",
+          "title": "全新近战武器！骷髅匕首！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV129UBB6E5Z/",
+          "sourceName": "云之奏yyds",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。以基础挥击作为参考。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-b572d65bae7ad62af0979456.png",
@@ -84638,7 +84770,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1ksEtzyEmB",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1ksEtzyEmB/",
+          "videoId": "BV1ksEtzyEmB",
+          "title": "CFHD：新近战武器-长刀全面测评！有史以来最长的攻击范围！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1ksEtzyEmB/",
+          "sourceName": "暴躁Afei",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（长刀，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-4c897526f7862b9b0bcc7676.png",
@@ -84720,7 +84872,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1ksEtzyEmB",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1ksEtzyEmB/",
+          "videoId": "BV1ksEtzyEmB",
+          "title": "CFHD：新近战武器-长刀全面测评！有史以来最长的攻击范围！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1ksEtzyEmB/",
+          "sourceName": "暴躁Afei",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（长刀，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0e7646d6741873a3eda66abd.png",
@@ -84777,7 +84949,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1ksEtzyEmB",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1ksEtzyEmB/",
+          "videoId": "BV1ksEtzyEmB",
+          "title": "CFHD：新近战武器-长刀全面测评！有史以来最长的攻击范围！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1ksEtzyEmB/",
+          "sourceName": "暴躁Afei",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（长刀，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7dde44e030e4cf2deb03295a.png",
@@ -84859,7 +85051,25 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12iNVeWE9D",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "videoId": "BV12iNVeWE9D",
+          "title": "【CFHD】新近战 军用铁锹 超级有打击感！！！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "sourceName": "繁星Z凡",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-34d1e5fedc18f25b4313adf5.png",
@@ -84916,7 +85126,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12iNVeWE9D",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "videoId": "BV12iNVeWE9D",
+          "title": "【CFHD】新近战 军用铁锹 超级有打击感！！！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "sourceName": "繁星Z凡",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-92496c32378e78545ac3f457.png",
@@ -84973,7 +85201,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12iNVeWE9D",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "videoId": "BV12iNVeWE9D",
+          "title": "【CFHD】新近战 军用铁锹 超级有打击感！！！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "sourceName": "繁星Z凡",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c461f59aec80ec1083e8a645.png",
@@ -85072,6 +85318,23 @@
             "inspect"
           ],
           "duration": 20.544
+        },
+        {
+          "id": "bilibili-BV12iNVeWE9D",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "videoId": "BV12iNVeWE9D",
+          "title": "【CFHD】新近战 军用铁锹 超级有打击感！！！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "sourceName": "繁星Z凡",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
         }
       ],
       "tags": [],
@@ -85130,7 +85393,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12iNVeWE9D",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "videoId": "BV12iNVeWE9D",
+          "title": "【CFHD】新近战 军用铁锹 超级有打击感！！！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "sourceName": "繁星Z凡",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-dedbfa77f9be4e39051f1d79.png",
@@ -85187,7 +85468,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12iNVeWE9D",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "videoId": "BV12iNVeWE9D",
+          "title": "【CFHD】新近战 军用铁锹 超级有打击感！！！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12iNVeWE9D/",
+          "sourceName": "繁星Z凡",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a02bbc2c4ec79c63d6fb7cb8.png",
@@ -85244,7 +85543,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a66c69f25c25d2e03151d04f.png",
@@ -85374,7 +85693,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d4609e1b294a6ab5d8295774.png",
@@ -85431,7 +85770,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-22716b483b524dd66163508c.png",
@@ -85488,7 +85847,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-847ac8c41b7b8340cd448878.png",
@@ -85570,7 +85949,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-89f2a574e559a3ec2c112be8.png",
@@ -85627,7 +86026,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7364524d07d505a3f7e1a1f2.png",
@@ -85684,7 +86103,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-5c3c622155c4442827f88bd3.png",
@@ -85741,7 +86180,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-3be4d7c6e34c9e6b61b8e8fd.png",
@@ -85798,7 +86257,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-866d892d6b680900de053cfb.png",
@@ -85855,7 +86334,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-9710466b5c5743f33f1d277f.png",
@@ -85912,7 +86411,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c9ab677418aeb9da56df41db.png",
@@ -85969,7 +86488,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-3031c9237419276cb23b2fed.png",
@@ -86026,7 +86565,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bevvecEyt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "videoId": "BV1bevvecEyt",
+          "title": "【CFHD】唐刀狗：怕你不知道这是重刀。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bevvecEyt/",
+          "sourceName": "爱花姐的零",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（唐刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-eaacef1f38825ac6d0a8d12c.png",
@@ -86108,7 +86667,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-08cff54b0573abcb972ba09f.png",
@@ -86165,7 +86744,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-31b513140878251fad2f3eb1.png",
@@ -86222,7 +86821,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-6a5bbea6dcb072eaf64cf5e4.png",
@@ -86279,7 +86898,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d409a0c13c3b5cbc5d167e2d.png",
@@ -86361,7 +87000,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-19e999e6cfe94598efcb0138.png",
@@ -86418,7 +87077,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-e0908659fc437cabe9e83807.png",
@@ -86475,7 +87154,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-e937b104ed631ea1e3c471d6.png",
@@ -86532,7 +87231,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-61f864fce9df33121eeccd23.png",
@@ -86589,7 +87308,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-3e6b6419749ce0d0ecc9f15b.png",
@@ -86695,7 +87434,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-362a3515bc45e5e390baf591.png",
@@ -86752,7 +87511,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-22b0f3e42abc958cff230b69.png",
@@ -86809,7 +87588,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d22e165736faa45dcd82800c.png",
@@ -86891,7 +87690,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-bee1f0a6049daf0bc40db403.png",
@@ -86948,7 +87767,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-00d02e53a3cf35cf5161e6a4.png",
@@ -87005,7 +87844,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-6191e6ac9a542c8bd453fdcb.png",
@@ -87087,7 +87946,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a72652353ddeab20c9d11774.png",
@@ -87144,7 +88023,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Um411r7Jv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "videoId": "BV1Um411r7Jv",
+          "title": "CFHD-两种特殊检视都能转的弹簧刀！这波直接转个爽！（弹簧刀能量过载实装演示）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Um411r7Jv/",
+          "sourceName": "夜猫籽",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（弹簧刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-92da5ffc7c097266b3c8f728.png",
@@ -87274,7 +88173,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-faf302bb98dde276ca487400.png",
@@ -87380,7 +88299,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-2ae374ff91056208a778440f.png",
@@ -87437,7 +88376,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-b182b366307d16fe8191d549.png",
@@ -87519,7 +88478,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-4314f55b759cb9824f1a9cc2.png",
@@ -87576,7 +88555,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7c339c10dc0fc806ca8e4d03.png",
@@ -87633,7 +88632,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-48bcbef8810dd95ac3aff6dd.png",
@@ -87715,7 +88734,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d490959357fc1fe13b9e72ee.png",
@@ -87797,7 +88836,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-96696fefdf5a723580189b52.png",
@@ -87854,7 +88913,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-e0156c17ff0bbd333b439b04.png",
@@ -87911,7 +88990,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-05b2d04aedc3b57b0edc7b1a.png",
@@ -88041,7 +89140,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-4f868b5d49a1c5296e3ecf14.png",
@@ -88123,7 +89242,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1H21cY8EqG",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "videoId": "BV1H21cY8EqG",
+          "title": "CFHD 新神话近战武器  蝴蝶刀-“圆规”（星际穿越）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1H21cY8EqG/",
+          "sourceName": "DDTKD",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（蝴蝶刀，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-5304322a62a0f4ec090e8876.png",
@@ -88180,7 +89319,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c213d0942789e4ecdbb8cf10.png",
@@ -88237,7 +89396,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7169073ff1f010a90122e929.png",
@@ -88319,7 +89498,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-43979b28e98e0d3713b2b611.png",
@@ -88376,7 +89575,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-fff93a554faf2f78e9a6772c.png",
@@ -88433,7 +89652,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-5eb425e6b1729c7381084b33.png",
@@ -88490,7 +89729,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-105db9dd2b52f973b4e73d03.png",
@@ -88547,7 +89806,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-1dfd9d505c92f0d071eab57d.png",
@@ -88604,7 +89883,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tWDiBgEU1",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "videoId": "BV1tWDiBgEU1",
+          "title": "CFHD：全新首发 超声波战刃 限定传奇级皮肤 虹蚀 系列",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tWDiBgEU1/",
+          "sourceName": "FPS西木SAMA",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（超声波战刃，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-9cb61a3074cdbcbb143bc424.png",
@@ -88661,7 +89960,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c03c4c2e791f197d52470cff.png",
@@ -88718,7 +90037,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d8773df1693ddad7a374aade.png",
@@ -88775,7 +90114,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c1a5a0a8a8eba7c4bf7dc9eb.png",
@@ -88832,7 +90191,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-25103a2847b3fac88cf50ce2.png",
@@ -88889,7 +90268,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-db4402f2ea97c9642d8c2ab1.png",
@@ -88946,7 +90345,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f59e0823c262611b7b6d95fc.png",
@@ -89003,7 +90422,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c85c2e2ce79659ab04a151e1.png",
@@ -89085,7 +90524,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-8b0e3ed345737b6f31a09f9f.png",
@@ -89142,7 +90601,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d724b5bed9b04e88c37d1512.png",
@@ -89199,7 +90678,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-3c21da01563e3be5e3d1eab9.png",
@@ -89256,7 +90755,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-4be51c9132cd597f82bf635e.png",
@@ -89313,7 +90832,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-8cc26650f1874394004c30a1.png",
@@ -89370,7 +90909,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-43b7705b7187e4f5e01f1c1f.png",
@@ -89427,7 +90986,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qoWQeFEDv",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "videoId": "BV1qoWQeFEDv",
+          "title": "CFHD新马来剑皮肤-始皇之剑",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qoWQeFEDv/",
+          "sourceName": "烤鸭很好吃",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（马来剑，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-8a7227d23f70ddd7ca673a9b.png",
@@ -89484,7 +91063,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ffe9786b328749ada3ccc09d.png",
@@ -89541,7 +91140,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f7d3eedf3529ccf94ed39023.png",
@@ -89598,7 +91217,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ad961703033685f5695c8a01.png",
@@ -89655,7 +91294,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f7248e9d9b96dd55465a5e88.png",
@@ -89712,7 +91371,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a9e0b0190bc92624db61a8ef.png",
@@ -89769,7 +91448,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-24fa4f4ccd7f45e063e81511.png",
@@ -89899,7 +91598,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-9fbbab4fbaa44f857d46ea9f.png",
@@ -89956,7 +91675,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-580dbb2f966d6780077d9052.png",
@@ -90013,7 +91752,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ad03c929e90861ca82ce0b7a.png",
@@ -90070,7 +91829,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d310a16ddfdbd9cb4c9bdddb.png",
@@ -90176,7 +91955,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-869f58d729db9c34ee9fa5a9.png",
@@ -90233,7 +92032,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-bcb7f23a86e7ce19ddf25b8a.png",
@@ -90290,7 +92109,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-2efc30c81989ae0c7863fe35.png",
@@ -90347,7 +92186,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-3e1774e32c313bc656277fe4.png",
@@ -90404,7 +92263,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a4d895061d084764798f20e6.png",
@@ -90461,7 +92340,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-650686a454270c440b43795b.png",
@@ -90543,7 +92442,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-be42f6726a9115bf3fa01775.png",
@@ -90649,7 +92568,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-4e33c32bd5ade06892a82a8c.png",
@@ -90706,7 +92645,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-59041d76b5b9def0b06fdd14.png",
@@ -90763,7 +92722,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-19a8dbcbf85ebfbd362d6c2f.png",
@@ -90820,7 +92799,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Lx4y1t7up",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "videoId": "BV1Lx4y1t7up",
+          "title": "CFHD 顶级切刀手感 7款传奇级鹰爪皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Lx4y1t7up/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（鹰爪，B站实机）：展示同基础刀型切刀、攻击与检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-6e6ac1513e90106f8c548c6d.png",
@@ -90877,7 +92876,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-cf43d2ca7a1971e5a7a2f85f.png",
@@ -90934,7 +92953,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a08a762172fbd989bf117837.png",
@@ -90991,7 +93030,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-2035f7cede23ae1ab4e83e39.png",
@@ -91048,7 +93107,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-bd97422ca330de009995b157.png",
@@ -91160,7 +93239,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-28b2920a9420b5fc0db57d42.png",
@@ -91217,7 +93316,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-04e820dafc1fb5b234c18aeb.png",
@@ -91299,7 +93418,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a5cb11194062396542bebcda.png",
@@ -91381,7 +93520,27 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-32463444ae1d8fc9610f4545.png",
@@ -91438,7 +93597,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c4037fdb681d8f0babeb79f5.png",
@@ -91495,7 +93674,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0db75d06bb7b54c9802f0742.png",
@@ -91552,7 +93751,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d017c66e22d4a23789a01875.png",
@@ -91609,7 +93828,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-380315b18887ad2a8268d1b5.png",
@@ -91666,7 +93905,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0b75ade6cb0491d2910447a6.png",
@@ -91723,7 +93982,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-e5667cbbb9912c163983af7c.png",
@@ -91780,7 +94059,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-c3a041481fa167976ec8e365.png",
@@ -91837,7 +94136,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f57b339546bf3fdddd54d11a.png",
@@ -91894,7 +94213,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-b0e71d6e40ff5f948be7d7af.png",
@@ -91951,7 +94290,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0e6e26daadb24b3c683e4595.png",
@@ -92008,7 +94367,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a5efc0eace1cc0ea1dcd65a3.png",
@@ -92065,7 +94444,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-264528feb1201387946c7cc0.png",
@@ -92122,7 +94521,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-de5631793dca32ab5cee31b2.png",
@@ -92179,7 +94598,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ba991d2c3a95a663f99674bd.png",
@@ -92236,7 +94675,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-d563efd0f885aba975fd4b5e.png",
@@ -92293,7 +94752,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-504b8370b49b504aded36486.png",
@@ -92350,7 +94829,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-26cd6d6180c5b2082efde31d.png",
@@ -92407,7 +94906,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-28e18e4c7b768246e3f6be98.png",
@@ -92464,7 +94983,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-29543679e43dfe4adaa942f5.png",
@@ -92521,7 +95060,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ad76cd3089d26b2c9c21b74c.png",
@@ -92578,7 +95137,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ebcc978540c1f643444d5c10.png",
@@ -92635,7 +95214,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-6f88eafaeda9568dc0b52104.png",
@@ -92693,6 +95292,25 @@
       "chromas": [],
       "levels": [],
       "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        },
         {
           "id": "cfhd-official-panel-15",
           "kind": "showcase",
@@ -92763,7 +95381,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-1c615a503312abfa89b3d06a.png",
@@ -92820,7 +95458,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV124421S7PM",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV124421S7PM/",
+          "videoId": "BV124421S7PM",
+          "title": "CFHD 金皮手斧专场 6款传奇级手斧皮肤鉴赏",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV124421S7PM/",
+          "sourceName": "forRE_",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（轻型军用手斧，B站优先）：展示同基础刀型切刀、轻重击与检视动作，画面涂装不代表本款皮肤。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a3b393819680f1f322ebae35.png",
@@ -92877,7 +95535,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-b06b215b31cb0a7f5b8c6da6.png",
@@ -92934,7 +95610,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-14758a0e8bf87937b286c93d.png",
@@ -92991,7 +95685,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-8e8660bfe1a5bdbdbc9e1201.png",
@@ -93048,7 +95760,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-911e79d11c7d66a732c4c2ce.png",
@@ -93105,7 +95835,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-928177d4cbbd511af6243df3.png",
@@ -93162,7 +95910,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-13ce8a1e511485f0addf700a.png",
@@ -93219,7 +95985,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-aa52bb073905763d628638d5.png",
@@ -93276,7 +96060,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-8dcba81acfb86f23ccf7ba17.png",
@@ -93333,7 +96135,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-84f4a5e6188e1f78ee5c0d25.png",
@@ -93390,7 +96210,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-116bdd889a3337c7b8d965d9.png",
@@ -93447,7 +96285,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-97d3c810647bd508cf5611bc.png",
@@ -93504,7 +96360,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7ac4f82b6cb452a30dfb3cd3.png",
@@ -93561,7 +96435,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-63b964444ee79bf358601398.png",
@@ -93618,7 +96510,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7bfed1553a6fa59123ee84a1.png",
@@ -93675,7 +96585,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-61b0df5b0bf01b39a6e22ebc.png",
@@ -93732,7 +96660,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-a4f5e7ad28aeda9879644fab.png",
@@ -93789,7 +96735,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-9983e0dad25578830918fd3a.png",
@@ -93846,7 +96810,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-4889d8c48c9c423db105bb8c.png",
@@ -93903,7 +96885,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-ae749425be42cacae1757e77.png",
@@ -93960,7 +96960,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-5f2d17dd58594777d5a29e96.png",
@@ -94017,7 +97035,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-82221539e637b8982bb9b57f.png",
@@ -94074,7 +97110,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-293e7877e8fca1f0e7723b28.png",
@@ -94131,7 +97185,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7cd6bca801eee94555441bba.png",
@@ -94188,7 +97260,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0cd48960f6d93006173428a9.png",
@@ -94245,7 +97335,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-79d0c9d10d121487f5d4c292.png",
@@ -94327,7 +97435,25 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-386e6554a2b66dba4c99b1eb.png",
@@ -94384,7 +97510,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-2a7b59f252023e97a84a7153.png",
@@ -94441,7 +97585,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-add6711f26a5d5a41ed2d5c5.png",
@@ -94547,7 +97709,25 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-cb771d0bae972a66bfc0a8fb.png",
@@ -94604,7 +97784,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7cccb7debbf13adab0199965.png",
@@ -94699,6 +97897,23 @@
           "reviewStatus": "source_confirmed",
           "reviewNote": "官网同一武器面板中的名称与展示链接已对应；尚未逐帧核对或标注检视片段。",
           "reviewedAt": "2026-11-15"
+        },
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
         }
       ],
       "tags": [],
@@ -94782,7 +97997,25 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-2b8f064bc2a1bd517be8f1c4.png",
@@ -94839,7 +98072,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7be8fe9b1ed1070a47171962.png",
@@ -94921,7 +98172,25 @@
         }
       ],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f05b3fcccbfc58b76e339aa1.png",
@@ -94978,7 +98247,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-e8f6c86ebbc5e4139f7268a9.png",
@@ -95035,7 +98322,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-6160c8fcd69fb5e3b6d2116e.png",
@@ -95092,7 +98397,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-3cde16dfb89547339c6dfac4.png",
@@ -95191,6 +98514,23 @@
             "inspect"
           ],
           "duration": 24.288005
+        },
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
         }
       ],
       "tags": [],
@@ -95249,7 +98589,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-7306dcaf08457b724f6b4379.png",
@@ -95306,7 +98664,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1FL4y1N7Ez",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "videoId": "BV1FL4y1N7Ez",
+          "title": "CFHD皮肤展示：尼泊尔军刀 贵族",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1FL4y1N7Ez/",
+          "sourceName": "穿越火线世界",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。已核对CFHD实机画面中的攻击动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f27a4cb09963ab2cd68c9d70.png",
@@ -95363,7 +98739,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-2eda59759c7f336d95443b8d.png",
@@ -95420,7 +98814,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-98697068b5ab51b7d4d9f710.png",
@@ -95477,7 +98889,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-f5951ff373f4069649243897.png",
@@ -95534,7 +98964,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-580cd0e754f9496b38a7851b.png",
@@ -95591,7 +99039,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-84fcaf239b7a766895527422.png",
@@ -95648,7 +99114,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-0d102ec3c03e7fc787369e3a.png",
@@ -95705,7 +99189,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-dcf26194d8b1e1f1a1195563.png",
@@ -95762,7 +99264,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-44b491e74424edc4b68b821c.png",
@@ -95819,7 +99339,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kw411F7MC",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "videoId": "BV1Kw411F7MC",
+          "title": "匕首 远古神鹰",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kw411F7MC/",
+          "sourceName": "FPS卡农",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "同刀型动作参考（B站实机），画面涂装不代表本款皮肤。画面涂装为远古神鹰。已核对CFHD实机画面中的检视动作。"
+        }
+      ],
       "tags": [],
       "image": {
         "url": "assets/weapon-skins/crossfire/cfhd-resource-36d47c523bb1c74eec6b77a0.png",

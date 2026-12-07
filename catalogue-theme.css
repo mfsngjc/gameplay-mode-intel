@@ -553,26 +553,23 @@ html:has(.workspace.archive-view) { scrollbar-gutter: stable; }
 
 @supports (grid-template-rows: subgrid) {
   /* Share the image, label, title, copy, tags, and action tracks across a row of cards. */
-  .archive-view :is(#mapArchiveGrid, #skinGrid) > article {
+  .archive-view #mapArchiveGrid > article {
     display: grid; grid-row: span 7; grid-template-rows: subgrid; row-gap: 0;
   }
-  .archive-view #skinGrid > article,
   .archive-view[data-card-size="small"] #mapArchiveGrid > article { grid-row: span 6; }
-  .archive-view[data-card-size="small"] #skinGrid > article { grid-row: span 5; }
-  .archive-view :is(#mapArchiveGrid, #skinGrid) > article > :is(.map-card-info, .weapon-card-body) {
+  .archive-view #mapArchiveGrid > article > .map-card-info {
     display: grid; grid-row: 2 / -1; grid-template-rows: subgrid;
   }
-  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #skinGrid) > article > button { grid-column: 1; grid-row: 1 / -1; }
-  .archive-view[data-card-size="small"] :is(#mapArchiveGrid, #skinGrid) > article > :is(.map-card-info, .weapon-card-body) {
+  .archive-view[data-card-size="small"] #mapArchiveGrid > article > button { grid-column: 1; grid-row: 1 / -1; }
+  .archive-view[data-card-size="small"] #mapArchiveGrid > article > .map-card-info {
     grid-column: 2; grid-row: 1 / -1;
   }
-  .archive-view :is(.map-card-info, .weapon-card-body) > :is(.map-card-game, .weapon-card-eyebrow) { grid-row: 1; }
-  .archive-view :is(.map-card-info, .weapon-card-body) > h3 { grid-row: 2; }
-  .archive-view :is(.map-card-variant, .weapon-card-english) { grid-row: 3; }
-  .archive-view :is(.map-card-description, .weapon-card-tags) { grid-row: 4; }
+  .archive-view .map-card-info > .map-card-game { grid-row: 1; }
+  .archive-view .map-card-info > h3 { grid-row: 2; }
+  .archive-view .map-card-variant { grid-row: 3; }
+  .archive-view .map-card-description { grid-row: 4; }
   .archive-view .map-card-facts { grid-row: 5; }
-  .archive-view :is(.map-card-actions, .weapon-card-bottom) { grid-row: -2 / -1; margin-top: 0; }
-  .archive-view #skinGrid .weapon-card-tags { margin-top: 0; }
+  .archive-view .map-card-actions { grid-row: -2 / -1; margin-top: 0; }
 }
 
 .archive-view .ugc-ranking-filters { margin-bottom: 16px; }

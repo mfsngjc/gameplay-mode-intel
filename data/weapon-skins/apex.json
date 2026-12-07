@@ -148152,7 +148152,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Kh41137wt",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Kh41137wt/",
+          "videoId": "BV1Kh41137wt",
+          "title": "【Apex】艾许传家宝最强连结收集及靶场演示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Kh41137wt/",
+          "sourceName": "Jejudo",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "开箱后进入靶场展示。已核对APEX实机画面中的检视动作。"
+        }
+      ],
       "tags": [
         "Ash 传家宝",
         "Ash 传家宝",
@@ -148203,7 +148221,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1CeYUeSE7b",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1CeYUeSE7b/",
+          "videoId": "BV1CeYUeSE7b",
+          "title": "班加罗尔 换色传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1CeYUeSE7b/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Bangalore 传家宝",
         "Bangalore 传家宝",
@@ -148442,7 +148480,26 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1sQDKYFES2",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1sQDKYFES2/",
+          "videoId": "BV1sQDKYFES2",
+          "title": "【APEX】狗子传家宝全部新加动作一览（渡鸦之咬）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1sQDKYFES2/",
+          "sourceName": "天剑韧心鬼切",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的切出、检视动作。"
+        }
+      ],
       "tags": [
         "Bloodhound 传家宝",
         "Bloodhound 传家宝",
@@ -148493,7 +148550,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1pqkyYyEDY",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1pqkyYyEDY/",
+          "videoId": "BV1pqkyYyEDY",
+          "title": "寻血猎犬 换色传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1pqkyYyEDY/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Bloodhound 传家宝",
         "Bloodhound 传家宝",
@@ -148581,7 +148658,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1d5411k7Vc",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1d5411k7Vc/",
+          "videoId": "BV1d5411k7Vc",
+          "title": "通用传家宝破坏剑的全动作演示！切刀动作多就是检视动作太少。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1d5411k7Vc/",
+          "sourceName": "饼干E去不复返",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Buster Sword R5 系列",
         "Buster Sword R5 系列",
@@ -148629,7 +148726,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Yr421b7iT",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Yr421b7iT/",
+          "videoId": "BV1Yr421b7iT",
+          "title": "侵蚀传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Yr421b7iT/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Caustic 传家宝",
         "Caustic 传家宝",
@@ -148680,7 +148797,26 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Mz421R7Ax",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Mz421R7Ax/",
+          "videoId": "BV1Mz421R7Ax",
+          "title": "密客传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Mz421R7Ax/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的攻击、检视动作。"
+        }
+      ],
       "tags": [
         "Crypto 传家宝",
         "Crypto 传家宝",
@@ -148996,7 +149132,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1zj421d76M",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1zj421d76M/",
+          "videoId": "BV1zj421d76M",
+          "title": "直布罗陀传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1zj421d76M/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的切出、攻击、检视动作。"
+        }
+      ],
       "tags": [
         "Gibraltar 传家宝",
         "Gibraltar 传家宝",
@@ -149273,7 +149429,26 @@
       "reviewedAt": "2026-11-02",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1tj42197iF",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1tj42197iF/",
+          "videoId": "BV1tj42197iF",
+          "title": "通用传家宝 钴蓝匕首 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1tj42197iF/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的攻击、检视动作。"
+        }
+      ],
       "tags": [
         "Apex Artifacts",
         "神话",
@@ -149324,7 +149499,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bBaV6iEQQ",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bBaV6iEQQ/",
+          "videoId": "BV1bBaV6iEQQ",
+          "title": "命脉传家宝-电棒",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bBaV6iEQQ/",
+          "sourceName": "晓笙儿xser",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Lifeline 传家宝",
         "Lifeline 传家宝",
@@ -149375,7 +149570,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Sv421k7Qs",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Sv421k7Qs/",
+          "videoId": "BV1Sv421k7Qs",
+          "title": "罗芭传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Sv421k7Qs/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Loba 传家宝",
         "Loba 传家宝",
@@ -149463,7 +149678,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV18p4y1U7UL",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV18p4y1U7UL/",
+          "videoId": "BV18p4y1U7UL",
+          "title": "Apex第五赛季限时活动《失落宝藏》 幻象传家宝物品全收集+靶场检视",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV18p4y1U7UL/",
+          "sourceName": "卡莉奥丝特萝-",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Mirage 传家宝",
         "Mirage 传家宝",
@@ -149516,22 +149751,23 @@
       "levels": [],
       "media": [
         {
-          "id": "youtube-PbAUemaZtv4",
-          "kind": "showcase",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=PbAUemaZtv4",
-          "videoId": "PbAUemaZtv4",
-          "title": "Octane Heirloom - All Secret Animations and Inspects / Apex Legends",
-          "sourcePageUrl": "https://www.youtube.com/watch?v=PbAUemaZtv4",
-          "sourceName": "XanthiumGUM",
+          "id": "bilibili-BV1hW421A7oi",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1hW421A7oi/",
+          "videoId": "BV1hW421A7oi",
+          "title": "动力小子传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1hW421A7oi/",
+          "sourceName": "破在没杰",
           "sourceType": "community",
           "contains": [
+            "equip",
+            "attack",
             "inspect"
           ],
           "reviewStatus": "source_confirmed",
-          "reviewedAt": "2026-11-02",
-          "publishedDate": "2021-04-26",
-          "reviewNote": "已核对原作者标题及视频说明中的检视说明；未逐帧复核，原稿年代的动作版本不代表最新客户端。"
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
         }
       ],
       "tags": [
@@ -149587,7 +149823,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1hW421A7oi",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1hW421A7oi/",
+          "videoId": "BV1hW421A7oi",
+          "title": "动力小子传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1hW421A7oi/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Octane 传家宝",
         "Octane 传家宝",
@@ -149641,7 +149897,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Me4y1671v",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Me4y1671v/",
+          "videoId": "BV1Me4y1671v",
+          "title": "APEX传家宝-探路者-全切刀/检视/跑步动作/近战动作/出传家宝碎片瞬间",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Me4y1671v/",
+          "sourceName": "猫谷米",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Pathfinder 传家宝",
         "Pathfinder 传家宝",
@@ -149840,7 +150116,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1SM411M7y5",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1SM411M7y5/",
+          "videoId": "BV1SM411M7y5",
+          "title": "Apex兰伯特传家宝 问题解决者 扳手局内视角",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1SM411M7y5/",
+          "sourceName": "清清lynn",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站优先），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Rampart 传家宝",
         "Rampart 传家宝",
@@ -150113,7 +150409,26 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1cK421873L",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1cK421873L/",
+          "videoId": "BV1cK421873L",
+          "title": "亡灵传家宝 全动作展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1cK421873L/",
+          "sourceName": "破在没杰",
+          "sourceType": "community",
+          "contains": [
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的攻击、检视动作。"
+        }
+      ],
       "tags": [
         "Revenant 传家宝",
         "Revenant 传家宝",
@@ -150164,7 +150479,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1s44y1A7xX",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1s44y1A7xX/",
+          "videoId": "BV1s44y1A7xX",
+          "title": "【APEX】亡灵传家宝换色动作一览，巨帅转镰刀",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1s44y1A7xX/",
+          "sourceName": "维斯卡Visca",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的检视动作。"
+        }
+      ],
       "tags": [
         "Revenant 传家宝",
         "Revenant 传家宝",
@@ -150217,60 +150550,21 @@
       "levels": [],
       "media": [
         {
-          "id": "youtube-jVi3ITV1sHs",
-          "kind": "showcase",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=jVi3ITV1sHs",
-          "videoId": "jVi3ITV1sHs",
-          "title": "Seer Heirloom Animations Showcase (Apex Legends Season 15 Collection Event)",
-          "sourcePageUrl": "https://www.youtube.com/watch?v=jVi3ITV1sHs",
-          "sourceName": "Dazs",
-          "sourceType": "community",
-          "reviewStatus": "metadata_only",
-          "reviewNote": "已核视频标题、作者及对象身份；尚未逐帧标注动作与时间段。",
-          "contains": [],
-          "reviewedAt": "2026-11-02"
-        },
-        {
-          "id": "youtube-IFrrZ3j8hw4",
-          "kind": "showcase",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=IFrrZ3j8hw4",
-          "videoId": "IFrrZ3j8hw4",
-          "title": "Apex Legends Spellbound Collection Event",
-          "sourcePageUrl": "https://www.youtube.com/watch?v=IFrrZ3j8hw4",
-          "sourceName": "Apex Legends",
-          "sourceType": "official",
-          "reviewStatus": "metadata_only",
-          "reviewNote": "官方活动总览视频；未作为 Showstoppers 独立检视录像。",
-          "contains": [],
-          "reviewedAt": "2026-11-02"
-        },
-        {
-          "id": "youtube-quqQRYvHAdI",
-          "kind": "showcase",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=quqQRYvHAdI",
-          "videoId": "quqQRYvHAdI",
-          "title": "Apex Legends New Seer Heirloom All Animations",
-          "sourcePageUrl": "https://www.youtube.com/watch?v=quqQRYvHAdI",
-          "sourceName": "MadLad",
+          "id": "bilibili-BV17s4y1K7wg",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV17s4y1K7wg/",
+          "videoId": "BV17s4y1K7wg",
+          "title": "【APEX】希尔传家宝双绝展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV17s4y1K7wg/",
+          "sourceName": "那么大一骚猪",
           "sourceType": "community",
           "contains": [
             "inspect"
           ],
           "reviewStatus": "source_confirmed",
-          "reviewedAt": "2026-11-02",
-          "publishedDate": "2023-01-10",
-          "reviewNote": "已核对原作者标题及视频说明中的检视说明；未逐帧复核，原稿年代的动作版本不代表最新客户端。 检视时间段依据原作者章节。",
-          "segments": [
-            {
-              "kind": "inspect",
-              "startSeconds": 74,
-              "endSeconds": 170,
-              "basis": "author_chapters"
-            }
-          ]
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对APEX实机画面中的检视动作。"
         }
       ],
       "tags": [
@@ -150659,7 +150953,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1VN4y137zb",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1VN4y137zb/",
+          "videoId": "BV1VN4y137zb",
+          "title": "瓦尔基里传家宝\"朱雀\"觉醒收集活动 Apex英雄ep.95",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1VN4y137zb/",
+          "sourceName": "PhieraKnock",
+          "sourceType": "community",
+          "contains": [
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "朱雀的动作位于收集活动后的靶场段落。已核对APEX实机画面中的检视动作。"
+        }
+      ],
       "tags": [
         "Valkyrie 传家宝",
         "Valkyrie 传家宝",
@@ -150710,7 +151022,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1dL41177wU",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1dL41177wU/",
+          "videoId": "BV1dL41177wU",
+          "title": "【APEX】电妹华森传家宝检视动作/转刀/第三人称动作一览",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1dL41177wU/",
+          "sourceName": "超高校级癔症",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Wattson 传家宝",
         "Wattson 传家宝",
@@ -150763,30 +151095,23 @@
       "levels": [],
       "media": [
         {
-          "id": "youtube-ao44wqdjSlo",
-          "kind": "showcase",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=ao44wqdjSlo",
-          "videoId": "ao44wqdjSlo",
-          "title": "Wraith Heirloom Hopes Dawn All Animations - Apex Legends",
-          "sourcePageUrl": "https://www.youtube.com/watch?v=ao44wqdjSlo",
-          "sourceName": "MadLad",
+          "id": "bilibili-BV1MY411Y769",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1MY411Y769/",
+          "videoId": "BV1MY411Y769",
+          "title": "[APEX]恶灵苦无全动作触发条件展示，切枪，检视，攻击，彩蛋",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1MY411Y769/",
+          "sourceName": "北方official",
           "sourceType": "community",
           "contains": [
+            "equip",
+            "attack",
             "inspect"
           ],
           "reviewStatus": "source_confirmed",
-          "reviewedAt": "2026-11-02",
-          "publishedDate": "2023-03-07",
-          "reviewNote": "已核对原作者标题及视频说明中的检视说明；未逐帧复核，原稿年代的动作版本不代表最新客户端。 检视时间段依据原作者章节。",
-          "segments": [
-            {
-              "kind": "inspect",
-              "startSeconds": 32,
-              "endSeconds": 114,
-              "basis": "author_chapters"
-            }
-          ]
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
         }
       ],
       "tags": [
@@ -150842,7 +151167,27 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1MY411Y769",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1MY411Y769/",
+          "videoId": "BV1MY411Y769",
+          "title": "[APEX]恶灵苦无全动作触发条件展示，切枪，检视，攻击，彩蛋",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1MY411Y769/",
+          "sourceName": "北方official",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "Wraith 传家宝",
         "Wraith 传家宝",
@@ -150898,7 +151243,27 @@
       "reviewedAt": "2026-11-15",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1yzWG6qEam",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1yzWG6qEam/",
+          "videoId": "BV1yzWG6qEam",
+          "title": "【APEX英雄】按R有特殊转刀！背鳍匕首-哥斯拉联动通用近战武器皮肤展示",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1yzWG6qEam/",
+          "sourceName": "StarLord星小爵",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对原作者标题与对应传家宝身份（B站实机），展示切出、检视与近战攻击全动作。"
+        }
+      ],
       "tags": [
         "哥斯拉",
         "通用近战"

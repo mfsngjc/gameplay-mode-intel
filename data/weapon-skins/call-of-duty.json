@@ -39,7 +39,7 @@
         "name": "",
         "color": "#a24a40"
       },
-      "description": "Modern Warfare II / Warzone 2 的 21 Savage 捆绑包近战蓝图。官方公告确认名称；目录图由 GamesAtlas 提供，专属检视录像尚待补齐。",
+      "description": "Modern Warfare II / Warzone 2 的 21 Savage 捆绑包近战蓝图。官方公告确认名称；目录图由 GamesAtlas 提供，组合包实机在约 02:26 展示此刀的切出与检视。",
       "sourceId": "cod-mwii-slaughter-king",
       "sourceUrl": "https://www.callofduty.com/blog/2023/08/call-of-duty-modern-warfare-II-season-05-reloaded-multiplayer-DMZ-content-drop",
       "sourceName": "Call of Duty 官方公告 / GamesAtlas",
@@ -53,7 +53,26 @@
       "reviewedAt": "2026-11-02",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Bu4y1C7Mr",
+          "kind": "inspect",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Bu4y1C7Mr/",
+          "videoId": "BV1Bu4y1C7Mr",
+          "title": "【第五赛季中组合包】21萨瓦奇特战曳光包",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Bu4y1C7Mr/",
+          "sourceName": "Khazix00",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "21 Savage 组合包实机约 02:26 切出战斗刀，随后翻转检视刀身。已核对使命召唤实机画面中的切出、检视动作。"
+        }
+      ],
       "tags": [
         "端游",
         "蓝图",

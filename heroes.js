@@ -376,8 +376,8 @@ const HeroesCatalog = (() => {
       return {
         kind: 'iframe',
         platform: 'YouTube',
-        src: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?rel=0',
-        autoplaySrc: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0',
+        src: 'https://www.youtube.com/embed/' + encodeURIComponent(ytId) + '?mute=1&playsinline=1&rel=0',
+        autoplaySrc: 'https://www.youtube.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&mute=1&playsinline=1&rel=0',
         watchUrl: rawUrl || ('https://www.youtube.com/watch?v=' + encodeURIComponent(ytId)),
         poster: safeUrl(video.poster) || ('https://i.ytimg.com/vi/' + encodeURIComponent(ytId) + '/hqdefault.jpg'),
         title: video.title || '实机参考视频'

@@ -4139,7 +4139,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Cb4y197QN",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Cb4y197QN/",
+          "videoId": "BV1Cb4y197QN",
+          "title": "CF手游：游戏要“啸”着玩！这款王者之啸会让玩家“啸”吗",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Cb4y197QN/",
+          "sourceName": "死胖子朱三",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -4531,7 +4549,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV14TaQzHEV3",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV14TaQzHEV3/",
+          "videoId": "BV14TaQzHEV3",
+          "title": "CF手游免费武器也能封神？尼泊尔-翡翠实战告诉你答案！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV14TaQzHEV3/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -4727,7 +4763,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1DpZJBHEfG",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1DpZJBHEfG/",
+          "videoId": "BV1DpZJBHEfG",
+          "title": "CF手游 - 龙啸魔神皮肤（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1DpZJBHEfG/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -4972,7 +5026,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1EmHve5Etd",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1EmHve5Etd/",
+          "videoId": "BV1EmHve5Etd",
+          "title": "cf手游 平民最强白嫖生化神器-无影战斧！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1EmHve5Etd/",
+          "sourceName": "玖熙TwTang",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -5119,7 +5191,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1EW411c7D5",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1EW411c7D5/",
+          "videoId": "BV1EW411c7D5",
+          "title": "CF手游鹏程-端午免费节日武器龙舟船桨-沧海",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1EW411c7D5/",
+          "sourceName": "鹏程实况解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6344,7 +6434,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1pW411n7Qc",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1pW411n7Qc/",
+          "videoId": "BV1pW411n7Qc",
+          "title": "CF手游花匠 英雄级王者之锋实测 也就1800元一把!",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1pW411n7Qc/",
+          "sourceName": "花匠QAQ",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6393,7 +6501,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Z4421c7uR",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Z4421c7uR/",
+          "videoId": "BV1Z4421c7uR",
+          "title": "【CFM】毫无排面的，星芒",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Z4421c7uR/",
+          "sourceName": "287号胖兄",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "视频中段可见星芒的第一人称投掷动作。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6442,7 +6568,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1CFwZzxEyg",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1CFwZzxEyg/",
+          "videoId": "BV1CFwZzxEyg",
+          "title": "CF手游 - 战锤獒世天下（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1CFwZzxEyg/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6491,7 +6635,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1R4411D7dM",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1R4411D7dM/",
+          "videoId": "BV1R4411D7dM",
+          "title": "岛主解说：白送的高能雷鞭，比普通小刀还难用！还能杀18个？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1R4411D7dM/",
+          "sourceName": "岛主游戏解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6540,7 +6702,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1fy4y1Z7wd",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1fy4y1Z7wd/",
+          "videoId": "BV1fy4y1Z7wd",
+          "title": "《CFM》教尺体验（上课不要玩游戏）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1fy4y1Z7wd/",
+          "sourceName": "blue梦辰",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "图鉴所称教学米尺在投稿中简称「教尺」。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6589,7 +6769,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV16W411K73R",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV16W411K73R/",
+          "videoId": "BV16W411K73R",
+          "title": "cf手游鹏程-不用花328元也能得到的黄金锅",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV16W411K73R/",
+          "sourceName": "鹏程实况解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "与 2018 年 S2 图鉴的金色圆锅外形对应。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6638,7 +6836,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1bMgQzNEbr",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1bMgQzNEbr/",
+          "videoId": "BV1bMgQzNEbr",
+          "title": "远古时期的气勇胆裂戟如今还能玩吗？【劳动铁锤】",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1bMgQzNEbr/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6687,7 +6903,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1oW411g7KC",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1oW411g7KC/",
+          "videoId": "BV1oW411g7KC",
+          "title": "CF手游鹏程-黄金大砖头-穷逼也可以买的起的土豪武器",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1oW411g7KC/",
+          "sourceName": "鹏程实况解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "约 01:35 起可见黄金砖的第一人称刀战。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6736,7 +6970,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1t4411J7Dg",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1t4411J7Dg/",
+          "videoId": "BV1t4411J7Dg",
+          "title": "CF手游：别被外观给骗了！墨清不是小刀皮肤！它比英雄级还强！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1t4411J7Dg/",
+          "sourceName": "岛主游戏解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6883,7 +7135,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Bea2ztEzG",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Bea2ztEzG/",
+          "videoId": "BV1Bea2ztEzG",
+          "title": "CF手游电竞开端，纪念武器尼泊尔-联赛S1冠军版",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Bea2ztEzG/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6932,7 +7202,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1kZ4y1V7HN",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1kZ4y1V7HN/",
+          "videoId": "BV1kZ4y1V7HN",
+          "title": "未宇吖：惨叫鸡竞技实战评测",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1kZ4y1V7HN/",
+          "sourceName": "账号已注销",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -6981,7 +7269,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV177411A77t",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV177411A77t/",
+          "videoId": "BV177411A77t",
+          "title": "CF手游：最早的绝版近战武器CF火炬试玩，这是老玩家的象征！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV177411A77t/",
+          "sourceName": "秋刀解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7030,7 +7336,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1nY4y1u7su",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1nY4y1u7su/",
+          "videoId": "BV1nY4y1u7su",
+          "title": "【CFM】甜筒匕首:吃甜筒啦",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1nY4y1u7su/",
+          "sourceName": "追漫的小年轻",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7079,7 +7403,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Cx411q7Ei",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Cx411q7Ei/",
+          "videoId": "BV1Cx411q7Ei",
+          "title": "【柿子大仙】CF穿越火线手游：双截棍-夏日限定武器评测",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Cx411q7Ei/",
+          "sourceName": "幽默老柿",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7177,7 +7519,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1F4pj6uEtm",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1F4pj6uEtm/",
+          "videoId": "BV1F4pj6uEtm",
+          "title": "【CF手游】手斧落雪20-4通关新年广场。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1F4pj6uEtm/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7373,7 +7733,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV19x41167ry",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV19x41167ry/",
+          "videoId": "BV19x41167ry",
+          "title": "【柿子大仙】CF穿越火线手游 神剑金刚降魔除妖 免费武器金刚评测",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV19x41167ry/",
+          "sourceName": "幽默老柿",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7422,7 +7800,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1dx411Y7Q6",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1dx411Y7Q6/",
+          "videoId": "BV1dx411Y7Q6",
+          "title": "【沉默先森】cf手游平民神器龙舟船桨评测",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1dx411Y7Q6/",
+          "sourceName": "达经理切片馆",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7471,7 +7867,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qBTv6UE1a",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qBTv6UE1a/",
+          "videoId": "BV1qBTv6UE1a",
+          "title": "CF手游 - 玩具苍蝇拍（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qBTv6UE1a/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7520,7 +7934,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1r24y1B7xN",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1r24y1B7xN/",
+          "videoId": "BV1r24y1B7xN",
+          "title": "《CFM》马来剑毁灭体验（顺便说清一些关于我的问题，免得误会，【怂】）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1r24y1B7xN/",
+          "sourceName": "blue梦辰",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7569,7 +8001,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1K2421u7cC",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1K2421u7cC/",
+          "videoId": "BV1K2421u7cC",
+          "title": "CF手游：龙鳞觉醒前后对比，差距到底有多大呢？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1K2421u7cC/",
+          "sourceName": "cf手游冥王",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "取觉醒前的龙鳞实战段落。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7618,7 +8068,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1iu411h79G",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1iu411h79G/",
+          "videoId": "BV1iu411h79G",
+          "title": "凤舞可以说是cf手游史上最有纪念意义的一把近战武器。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1iu411h79G/",
+          "sourceName": "cfm孤君",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7716,7 +8184,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV19zNHeWEBm",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV19zNHeWEBm/",
+          "videoId": "BV19zNHeWEBm",
+          "title": "CF手游 - 凝霜（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV19zNHeWEBm/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7765,7 +8251,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12r4y1F73h",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12r4y1F73h/",
+          "videoId": "BV12r4y1F73h",
+          "title": "CF手游：原价两千多的黄金凤舞说送就送？下次不会要送王者武器吧",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12r4y1F73h/",
+          "sourceName": "死胖子朱三",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7912,7 +8416,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1xs411w7Fu",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1xs411w7Fu/",
+          "videoId": "BV1xs411w7Fu",
+          "title": "CF手游：绝版武器圣诞拐杖 拥有永久的人不多",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1xs411w7Fu/",
+          "sourceName": "柿子大仙",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -7961,7 +8483,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1oK421v7cG",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1oK421v7cG/",
+          "videoId": "BV1oK421v7cG",
+          "title": "CF手游：黄金雷刃觉醒前后对比，差距到底有多大呢？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1oK421v7cG/",
+          "sourceName": "cf手游冥王",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "约 00:30 后为觉醒后的耀金雷刃。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8010,7 +8550,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1oK421v7cG",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1oK421v7cG/",
+          "videoId": "BV1oK421v7cG",
+          "title": "CF手游：黄金雷刃觉醒前后对比，差距到底有多大呢？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1oK421v7cG/",
+          "sourceName": "cf手游冥王",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "前半段为觉醒前的黄金雷刃。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8059,7 +8617,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1GRgv6UEEg",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1GRgv6UEEg/",
+          "videoId": "BV1GRgv6UEEg",
+          "title": "CF手游 - 狂沙战剑（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1GRgv6UEEg/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8108,7 +8684,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1ht41197L2",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1ht41197L2/",
+          "videoId": "BV1ht41197L2",
+          "title": "CF手游：我没想到连雷刃都白送了！可你们知道它的最佳玩法吗？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1ht41197L2/",
+          "sourceName": "岛主游戏解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8157,7 +8751,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1QyG3zNETs",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1QyG3zNETs/",
+          "videoId": "BV1QyG3zNETs",
+          "title": "CF手游 - 楼兰杖刀（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1QyG3zNETs/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8206,7 +8818,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1PoMtztEFY",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1PoMtztEFY/",
+          "videoId": "BV1PoMtztEFY",
+          "title": "cf手游春节鸡毛掸刀僵尸",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1PoMtztEFY/",
+          "sourceName": "CFM阑意",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8255,7 +8885,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1o54y197CG",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1o54y197CG/",
+          "videoId": "BV1o54y197CG",
+          "title": "【CF手游】斩魔剑-天使实战效果。",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1o54y197CG/",
+          "sourceName": "礼鍈不吃pocky",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -8304,7 +8952,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Z5PTenE2i",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Z5PTenE2i/",
+          "videoId": "BV1Z5PTenE2i",
+          "title": "CF手游 - 像素大锤（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Z5PTenE2i/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -11342,7 +12008,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1ov4y177om",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1ov4y177om/",
+          "videoId": "BV1ov4y177om",
+          "title": "《cfm》战队基石体验（有亿点点像鸭血）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1ov4y177om/",
+          "sourceName": "blue梦辰",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -12371,7 +13055,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1Er4y1C7JU",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Er4y1C7JU/",
+          "videoId": "BV1Er4y1C7JU",
+          "title": "充气大锤-职业联赛S2",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Er4y1C7JU/",
+          "sourceName": "吹啊追啊",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -12420,7 +13122,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1vx411V7Pi",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1vx411V7Pi/",
+          "videoId": "BV1vx411V7Pi",
+          "title": "【季末解说】cf手游-枪战王者-手拿军铲-S2冠军珍藏版刀战疯狂杀敌",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1vx411V7Pi/",
+          "sourceName": "账号已注销",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -12959,7 +13679,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1uX4y1D7dE",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1uX4y1D7dE/",
+          "videoId": "BV1uX4y1D7dE",
+          "title": "黄金拖鞋，谁小时候没被拖鞋打过？逮着打！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1uX4y1D7dE/",
+          "sourceName": "上书言降",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13400,7 +14138,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1eT411C7h7",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1eT411C7h7/",
+          "videoId": "BV1eT411C7h7",
+          "title": "天使智杖？实战真是刀如其名",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1eT411C7h7/",
+          "sourceName": "上书言降",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13449,7 +14205,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1YNvvBzE9H",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1YNvvBzE9H/",
+          "videoId": "BV1YNvvBzE9H",
+          "title": "【CF手游】黄金双截棍击杀秀！功夫再高也怕轮椅！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1YNvvBzE9H/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13498,7 +14272,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV12W411S7gb",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12W411S7gb/",
+          "videoId": "BV12W411S7gb",
+          "title": "CF手游大猫 不想用擎天了，求各位粉丝们推荐一款好用的刀给我",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV12W411S7gb/",
+          "sourceName": "大猫游戏解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13645,7 +14437,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1yqanz8EGT",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1yqanz8EGT/",
+          "videoId": "BV1yqanz8EGT",
+          "title": "军用铁锹金韵刷屏秀，很好玩下次不玩了........",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1yqanz8EGT/",
+          "sourceName": "小栏杆卌xi",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13792,7 +14602,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1G14y1D7FD",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1G14y1D7FD/",
+          "videoId": "BV1G14y1D7FD",
+          "title": "CF手游：手斧的巅峰神罚战斧！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1G14y1D7FD/",
+          "sourceName": "cf手游冥王",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13890,7 +14718,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1dp4y1H7pi",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1dp4y1H7pi/",
+          "videoId": "BV1dp4y1H7pi",
+          "title": "CF手游：麒麟刺与王者之刺之间的差距，到底有多大？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1dp4y1H7pi/",
+          "sourceName": "小兽游戏解说",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "取双刀对比中麒麟刺的实战段落。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -13988,7 +14834,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1sW411a7FB",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1sW411a7FB/",
+          "videoId": "BV1sW411a7FB",
+          "title": "CF手游 疾光双刃实测 免费的英雄级武器？全站首发",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1sW411a7FB/",
+          "sourceName": "花匠QAQ",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14086,7 +14950,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1As421u7UV",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1As421u7UV/",
+          "videoId": "BV1As421u7UV",
+          "title": "CF手游 - 十冷神杖实战",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1As421u7UV/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14282,7 +15164,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1U64y1U7bK",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1U64y1U7bK/",
+          "videoId": "BV1U64y1U7bK",
+          "title": "CF手游：唐悠悠同款激光剑?看似很长实战却离谱的一批",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1U64y1U7bK/",
+          "sourceName": "死胖子朱三",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14380,7 +15280,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1E1ycB2EkV",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1E1ycB2EkV/",
+          "videoId": "BV1E1ycB2EkV",
+          "title": "CF手游 - 甩棍 巅峰（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1E1ycB2EkV/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14429,7 +15347,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1TN1mz5Eha",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1TN1mz5Eha/",
+          "videoId": "BV1TN1mz5Eha",
+          "title": "CF手游 - 甩棍（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1TN1mz5Eha/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14723,7 +15659,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1KE411s7DE",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1KE411s7DE/",
+          "videoId": "BV1KE411s7DE",
+          "title": "CF手游：海螯-巨蟹座实战评测，二段攻击造型霸气！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1KE411s7DE/",
+          "sourceName": "晨夕说剧",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14772,7 +15726,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qC836BEv6",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qC836BEv6/",
+          "videoId": "BV1qC836BEv6",
+          "title": "CF手游成为全女游戏？女王利刃双子座在2026年怎么样呢？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qC836BEv6/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -14870,7 +15842,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1qA411g7by",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1qA411g7by/",
+          "videoId": "BV1qA411g7by",
+          "title": "这挥刀特效太帅了！尼泊尔火麒麟史诗级星空灰光效太顶了！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1qA411g7by/",
+          "sourceName": "팔로우금지_",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15017,7 +16007,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV14E421P7qn",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV14E421P7qn/",
+          "videoId": "BV14E421P7qn",
+          "title": "【cf手游】V0玩家六号自选卡选了手斧-御龙，值得选吗？",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV14E421P7qn/",
+          "sourceName": "初月大哥",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15213,7 +16221,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1S3411B7bE",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1S3411B7bE/",
+          "videoId": "BV1S3411B7bE",
+          "title": "铁锹-圣诞",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1S3411B7bE/",
+          "sourceName": "吹啊追啊",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15360,7 +16386,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1oWsbzdEqa",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1oWsbzdEqa/",
+          "videoId": "BV1oWsbzdEqa",
+          "title": "CF手游 - 蜂王刃鞭（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1oWsbzdEqa/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15703,7 +16747,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1rE411v7qa",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1rE411v7qa/",
+          "videoId": "BV1rE411v7qa",
+          "title": "CF手游：把光棍玩成金箍棒？这样的操作你绝对学不来！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1rE411v7qa/",
+          "sourceName": "是幻轩吖",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15752,7 +16814,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1QD4y1U7wk",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1QD4y1U7wk/",
+          "videoId": "BV1QD4y1U7wk",
+          "title": "CF手游柿子：绝版近四年的黄金拳套返场，就像我逝去的青春！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1QD4y1U7wk/",
+          "sourceName": "柿子大仙",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15801,7 +16881,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1GRgv6UEEg",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1GRgv6UEEg/",
+          "videoId": "BV1GRgv6UEEg",
+          "title": "CF手游 - 狂沙战剑（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1GRgv6UEEg/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "历史图鉴以「狂杀战剑」收录，刀身锯齿、橙红刃口与护手均与实机「狂沙战剑」相符。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15850,7 +16948,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1o741147zP",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1o741147zP/",
+          "videoId": "BV1o741147zP",
+          "title": "CF手游：狂杀战弓与风之子的区别，一个视频告诉你答案",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1o741147zP/",
+          "sourceName": "是幻轩吖",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "画面演示狂杀战弓的蓄力射击。已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",
@@ -15997,7 +17113,25 @@
       "publicationStatus": "ready",
       "chromas": [],
       "levels": [],
-      "media": [],
+      "media": [
+        {
+          "id": "bilibili-BV1vpFszyE7W",
+          "kind": "showcase",
+          "provider": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1vpFszyE7W/",
+          "videoId": "BV1vpFszyE7W",
+          "title": "CF手游 - 无影法杖（实战）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1vpFszyE7W/",
+          "sourceName": "剑魔JMO",
+          "sourceType": "community",
+          "contains": [
+            "attack"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "已核对CF手游实机画面中的攻击动作。"
+        }
+      ],
       "tags": [
         "历史图鉴",
         "枪战王者",

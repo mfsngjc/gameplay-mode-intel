@@ -480,8 +480,8 @@
       const stage = card.querySelector('.mission-video-stage');
       if (!stage) return;
       stage.innerHTML =
-        '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(video.yt) +
-        '?autoplay=1&rel=0" title="' + video.title +
+        '<iframe src="https://www.youtube.com/embed/' + encodeURIComponent(video.yt) +
+        '?autoplay=1&mute=1&playsinline=1&rel=0" title="' + video.title +
         '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
     });
     return card;
