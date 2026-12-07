@@ -11,8 +11,8 @@
     "status": "partial",
     "catalogScope": "curated_featured",
     "complete": false,
-    "entryCount": 16,
-    "entriesWithVideo": 8,
+    "entryCount": 22,
+    "entriesWithVideo": 14,
     "liveMetadataRefreshed": true,
     "note": "官方图片与有出处的动作媒体选集。逐件标注适用地区、活动及日期依据。",
     "remaining": [
@@ -21,7 +21,8 @@
       "精确首发日期与地区差异"
     ],
     "officialAdditions20261115": 1,
-    "officialAdditions20261207": 7
+    "officialAdditions20261207": 7,
+    "meleeCount": 12
   },
   "skins": [
     {
@@ -124,25 +125,23 @@
       "levels": [],
       "media": [
         {
-          "id": "bilibili-BV1gkgSzPEvX",
-          "kind": "showcase",
+          "id": "bilibili-BV1EC3azYEgS",
+          "kind": "inspect",
           "provider": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1gkgSzPEvX/",
-          "videoId": "BV1gkgSzPEvX",
-          "title": "“我，即是哈夫克的利刃！” | 传说近战武器【北极星】实录",
-          "sourcePageUrl": "https://www.bilibili.com/video/BV1gkgSzPEvX/",
-          "sourceName": "三角洲行动官方",
-          "sourceType": "official",
-          "reviewStatus": "source_confirmed",
-          "reviewNote": "已核官方账号及原稿动作说明；尚未逐帧标注片段起止与触发条件。",
+          "url": "https://www.bilibili.com/video/BV1EC3azYEgS/",
+          "videoId": "BV1EC3azYEgS",
+          "title": "三角洲行动北极星弹簧刀演示（切刀、检视、攻击）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1EC3azYEgS/",
+          "sourceName": "Nivyamezi",
+          "sourceType": "community",
           "contains": [
-            "inspect",
+            "equip",
             "attack",
-            "unequip"
+            "inspect"
           ],
-          "duration": 59,
-          "reviewedAt": "2026-11-02",
-          "rightsNote": "源稿标注未经作者授权禁止转载；通过原站播放器观看，保留作者与来源。"
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "纯局内第一人称实机录制（替代官方CG宣传片），完整演示北极星弹簧刀切刀、检视与攻击动作。"
         }
       ],
       "tags": [
@@ -197,25 +196,23 @@
       "levels": [],
       "media": [
         {
-          "id": "bilibili-BV1DNzZBkEiv",
-          "kind": "showcase",
+          "id": "bilibili-BV1jUA5zoEFB",
+          "kind": "inspect",
           "provider": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1DNzZBkEiv/",
-          "videoId": "BV1DNzZBkEiv",
-          "title": "【处刑者】全新近战武器实录",
-          "sourcePageUrl": "https://www.bilibili.com/video/BV1DNzZBkEiv/",
-          "sourceName": "三角洲行动官方",
-          "sourceType": "official",
-          "reviewStatus": "source_confirmed",
-          "reviewNote": "已核官方账号及原稿动作说明；尚未逐帧标注片段起止与触发条件。",
+          "url": "https://www.bilibili.com/video/BV1jUA5zoEFB/",
+          "videoId": "BV1jUA5zoEFB",
+          "title": "三角洲行动免费刀皮处刑者LV1-LV4演示（切刀、检视、攻击）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1jUA5zoEFB/",
+          "sourceName": "Nivyamezi",
+          "sourceType": "community",
           "contains": [
             "equip",
-            "inspect",
-            "attack"
+            "attack",
+            "inspect"
           ],
-          "duration": 35,
-          "reviewedAt": "2026-11-02",
-          "rightsNote": "源稿标注未经作者授权禁止转载；通过原站播放器观看，保留作者与来源。"
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "纯局内第一人称实机录制（替代官方CG宣传片），完整演示处刑者切刀、检视与攻击动作。"
         }
       ],
       "tags": [
@@ -269,23 +266,23 @@
       "levels": [],
       "media": [
         {
-          "id": "bilibili-BV1xV7K6zEZS",
-          "kind": "showcase",
+          "id": "bilibili-BV1yD7i6dEho",
+          "kind": "inspect",
           "provider": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1xV7K6zEZS/",
-          "videoId": "BV1xV7K6zEZS",
-          "title": "【挽歌】传说近战武器实录 | 属于野兽的咏叹调，献给猎物的安魂曲。",
-          "sourcePageUrl": "https://www.bilibili.com/video/BV1xV7K6zEZS/",
-          "sourceName": "三角洲行动官方",
-          "sourceType": "official",
-          "reviewStatus": "source_confirmed",
-          "reviewNote": "已核官方账号及原稿动作说明；尚未逐帧标注片段起止与触发条件。",
+          "url": "https://www.bilibili.com/video/BV1yD7i6dEho/",
+          "videoId": "BV1yD7i6dEho",
+          "title": "先看后买！挽歌捆绑包实机演示（检视+快速出刀+特殊切刀）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1yD7i6dEho/",
+          "sourceName": "X1ao凯",
+          "sourceType": "community",
           "contains": [
+            "equip",
+            "attack",
             "inspect"
           ],
-          "duration": 72,
-          "reviewedAt": "2026-11-02",
-          "rightsNote": "源稿标注未经作者授权禁止转载；通过原站播放器观看，保留作者与来源。"
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "纯局内第一人称实机录制（替代官方CG宣传片），展示挽歌检视、快速出刀与特殊切刀动作。"
         }
       ],
       "tags": [
@@ -338,25 +335,23 @@
       "levels": [],
       "media": [
         {
-          "id": "bilibili-BV15pojYHE6i",
-          "kind": "showcase",
+          "id": "bilibili-BV1Qu5jzHEaT",
+          "kind": "inspect",
           "provider": "bilibili",
-          "url": "https://www.bilibili.com/video/BV15pojYHE6i/",
-          "videoId": "BV15pojYHE6i",
-          "title": "【黑海】传说近战武器实录 | 直面深海，直面恐惧",
-          "sourcePageUrl": "https://www.bilibili.com/video/BV15pojYHE6i/",
-          "sourceName": "三角洲行动官方",
-          "sourceType": "official",
-          "reviewStatus": "source_confirmed",
-          "reviewNote": "已核官方账号及原稿动作说明；尚未逐帧标注片段起止与触发条件。",
+          "url": "https://www.bilibili.com/video/BV1Qu5jzHEaT/",
+          "videoId": "BV1Qu5jzHEaT",
+          "title": "首款手斧黑海深度测评，隐藏特殊切刀动作！",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1Qu5jzHEaT/",
+          "sourceName": "萌少在此",
+          "sourceType": "community",
           "contains": [
-            "inspect",
+            "equip",
             "attack",
-            "unequip"
+            "inspect"
           ],
-          "duration": 43,
-          "reviewedAt": "2026-11-02",
-          "rightsNote": "源稿标注未经作者授权禁止转载；通过原站播放器观看，保留作者与来源。"
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "纯局内第一人称实机录制（替代官方CG宣传片），展示黑海战斧切刀、隐藏特殊切刀与攻击/检视动作。"
         }
       ],
       "tags": [
@@ -411,21 +406,22 @@
       "levels": [],
       "media": [
         {
-          "id": "bilibili-BV1ywzSBkESs",
-          "kind": "showcase",
+          "id": "bilibili-BV1XEf5BkEaN",
+          "kind": "inspect",
           "provider": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1ywzSBkESs/",
-          "videoId": "BV1ywzSBkESs",
-          "title": "【暗星】传说近战武器实录 | 始于暗星 归于湮灭",
-          "sourcePageUrl": "https://www.bilibili.com/video/BV1ywzSBkESs/",
-          "sourceName": "三角洲行动官方",
-          "sourceType": "official",
-          "reviewStatus": "metadata_only",
-          "reviewNote": "已核官方账号及原稿动作说明；尚未逐帧标注片段起止与触发条件。",
-          "contains": [],
-          "duration": 55,
-          "reviewedAt": "2026-11-02",
-          "rightsNote": "源稿标注未经作者授权禁止转载；通过原站播放器观看，保留作者与来源。"
+          "url": "https://www.bilibili.com/video/BV1XEf5BkEaN/",
+          "videoId": "BV1XEf5BkEaN",
+          "title": "暗星检视教程",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1XEf5BkEaN/",
+          "sourceName": "Candy不爱说话",
+          "sourceType": "community",
+          "contains": [
+            "equip",
+            "inspect"
+          ],
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "纯局内第一人称实机录制（替代官方CG宣传片），展示暗星局内切刀与检视动作。"
         }
       ],
       "tags": [
@@ -477,23 +473,23 @@
       "levels": [],
       "media": [
         {
-          "id": "bilibili-BV1btQGBVEbT",
-          "kind": "showcase",
+          "id": "bilibili-BV15TQHBUE2R",
+          "kind": "inspect",
           "provider": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1btQGBVEbT/",
-          "videoId": "BV1btQGBVEbT",
-          "title": "「坠星者」传说近战武器实录 | 坠星铸刃 锐不可当",
-          "sourcePageUrl": "https://www.bilibili.com/video/BV1btQGBVEbT/",
-          "sourceName": "三角洲行动官方",
-          "sourceType": "official",
-          "reviewStatus": "source_confirmed",
-          "reviewNote": "已核官方账号及原稿动作说明；尚未逐帧标注片段起止与触发条件。",
+          "url": "https://www.bilibili.com/video/BV15TQHBUE2R/",
+          "videoId": "BV15TQHBUE2R",
+          "title": "新刀坠星者全动作演示（三角洲行动）",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV15TQHBUE2R/",
+          "sourceName": "blue三角洲行动",
+          "sourceType": "community",
           "contains": [
-            "attack"
+            "equip",
+            "attack",
+            "inspect"
           ],
-          "duration": 66,
-          "reviewedAt": "2026-11-02",
-          "rightsNote": "源稿标注未经作者授权禁止转载；通过原站播放器观看，保留作者与来源。"
+          "reviewStatus": "source_confirmed",
+          "reviewedAt": "2026-12-07",
+          "reviewNote": "纯局内第一人称实机录制（替代官方CG宣传片），完整展示坠星者切刀、攻击与检视动作。"
         }
       ],
       "tags": [
@@ -974,6 +970,404 @@
         "width": 3456,
         "height": 1920,
         "sha256": "3a101cbec3d18166308ab1f61311249f3b1594df9521c7530b4f031ab34a265d",
+        "retrievedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "delta-shadow-edge",
+      "game": "delta-force",
+      "name": "影锋",
+      "englishName": "",
+      "weaponId": "delta-蝴蝶刀",
+      "weaponName": "蝴蝶刀",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "影锋的局内近战外观与动作。",
+      "sourceId": "delta-shadow-edge",
+      "sourceUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/?t=54",
+      "sourceName": "全赛季刀皮实机与上线时间对照",
+      "region": "国服",
+      "gameTitle": "三角洲行动",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "合集在 54 秒标注国服上线日为 2025-01-18。单件演示用于交叉识别，精确首发日待官方公告复核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV15owFeQEFm-0",
+          "provider": "bilibili",
+          "kind": "inspect",
+          "videoId": "BV15owFeQEFm",
+          "url": "https://www.bilibili.com/video/BV15owFeQEFm/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV15owFeQEFm/",
+          "sourceName": "Reko丶0w0",
+          "sourceType": "community",
+          "title": "三角洲行动新蝴蝶刀“影锋”完整动作+检视展示与数据测试",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 0,
+          "duration": 106,
+          "reviewNote": "第一分 P 在训练场演示影锋；第二分 P 为枪械。",
+          "publishedDate": "2025-01-18"
+        }
+      ],
+      "tags": [
+        "三角洲行动",
+        "蝴蝶刀"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/delta-shadow-edge.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV15owFeQEFm/",
+        "assetSourceUrl": "https://i2.hdslb.com/bfs/archive/465de8f0b41f2fe5d68259d6330918821a129bbb.jpg",
+        "sourceType": "community",
+        "provider": "Reko丶0w0",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 1141,
+        "height": 642,
+        "sha256": "e1b518600bd4b3317de0950555ae58110c0aeb83a85158a8a2a37e75444795d7",
+        "retrievedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "delta-chainsaw",
+      "game": "delta-force",
+      "name": "电锯",
+      "englishName": "",
+      "weaponId": "delta-电锯",
+      "weaponName": "电锯",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "电锯的局内近战外观与动作。",
+      "sourceId": "delta-chainsaw",
+      "sourceUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/?t=162",
+      "sourceName": "全赛季刀皮实机与上线时间对照",
+      "region": "国服",
+      "gameTitle": "三角洲行动",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "合集在 162 秒标注国服上线日为 2025-09-17。单件演示用于交叉识别，精确首发日待官方公告复核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV11vWH6wEFY-162",
+          "provider": "bilibili",
+          "kind": "inspect",
+          "videoId": "BV11vWH6wEFY",
+          "url": "https://www.bilibili.com/video/BV11vWH6wEFY/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/",
+          "sourceName": "이서윤김",
+          "sourceType": "community",
+          "title": "「三角洲」全赛季17把刀皮展示！(至黑伤)",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "inspect"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 162,
+          "duration": 502,
+          "reviewNote": "02:42 处进入电锯联动外观的第一人称展示。",
+          "publishedDate": "2026-11-08"
+        }
+      ],
+      "tags": [
+        "三角洲行动",
+        "电锯"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/delta-chainsaw.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV1t1pUzxEka/",
+        "assetSourceUrl": "https://i0.hdslb.com/bfs/archive/6b30049e3ff2dca800352d88350bc3febe04970b.jpg",
+        "sourceType": "community",
+        "provider": "布盐",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "d0b1c475640ad8d2c9a3658f848ce84b1d6305600eda61150a24e02963885612",
+        "retrievedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "delta-creed",
+      "game": "delta-force",
+      "name": "信条",
+      "englishName": "",
+      "weaponId": "delta-近战武器",
+      "weaponName": "近战武器",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "信条的局内近战外观与动作。",
+      "sourceId": "delta-creed",
+      "sourceUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/?t=192",
+      "sourceName": "全赛季刀皮实机与上线时间对照",
+      "region": "国服",
+      "gameTitle": "三角洲行动",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "合集在 192 秒标注国服上线日为 2025-11-13。单件演示用于交叉识别，精确首发日待官方公告复核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV1h5CpBWEKG-0",
+          "provider": "bilibili",
+          "kind": "inspect",
+          "videoId": "BV1h5CpBWEKG",
+          "url": "https://www.bilibili.com/video/BV1h5CpBWEKG/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1h5CpBWEKG/",
+          "sourceName": "Nivyamezi",
+          "sourceType": "community",
+          "title": "三角洲行动信条演示（切刀、检视、攻击）",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 0,
+          "duration": 61,
+          "reviewNote": "逐段抽查训练场第一人称切出、攻击及检视。",
+          "publishedDate": "2025-11-13"
+        }
+      ],
+      "tags": [
+        "三角洲行动",
+        "近战武器"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/delta-creed.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV1h5CpBWEKG/",
+        "assetSourceUrl": "https://i2.hdslb.com/bfs/archive/49712b5157efa24fe8c52b7814b838143deee659.jpg",
+        "sourceType": "community",
+        "provider": "Nivyamezi",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 1560,
+        "height": 877,
+        "sha256": "a3ac87b6868c89e060f4bdaf42740cf8333190c88e52bbf7f280531fc4ef7fed",
+        "retrievedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "delta-dragon-fang",
+      "game": "delta-force",
+      "name": "龙牙",
+      "englishName": "",
+      "weaponId": "delta-战术匕首",
+      "weaponName": "战术匕首",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "龙牙的局内近战外观与动作。",
+      "sourceId": "delta-dragon-fang",
+      "sourceUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/?t=228",
+      "sourceName": "全赛季刀皮实机与上线时间对照",
+      "region": "国服",
+      "gameTitle": "三角洲行动",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "合集在 228 秒标注国服上线日为 2026-01-01。单件演示用于交叉识别，精确首发日待官方公告复核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV1RAqKBNEyB-0",
+          "provider": "bilibili",
+          "kind": "inspect",
+          "videoId": "BV1RAqKBNEyB",
+          "url": "https://www.bilibili.com/video/BV1RAqKBNEyB/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1RAqKBNEyB/",
+          "sourceName": "素世今天吃什么",
+          "sourceType": "community",
+          "title": "三角洲行动龙牙完整检视",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "equip",
+            "inspect",
+            "unequip"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 0,
+          "duration": 76,
+          "reviewNote": "第一人称展示切出、转刀检视与收刀。",
+          "publishedDate": "2026-01-07"
+        }
+      ],
+      "tags": [
+        "三角洲行动",
+        "战术匕首"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/delta-dragon-fang.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV1bJiVBCE9S/",
+        "assetSourceUrl": "https://i1.hdslb.com/bfs/archive/b7446dffca29399e69bc80f41aea13162e2e2623.jpg",
+        "sourceType": "community",
+        "provider": "Always聪聪",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 1600,
+        "height": 900,
+        "sha256": "0fdfad062e206fe00f593cf656164cbebb4a36e5d7fc46a8afff1f55bdea3b67",
+        "retrievedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "delta-reshape",
+      "game": "delta-force",
+      "name": "重塑",
+      "englishName": "",
+      "weaponId": "delta-近战武器",
+      "weaponName": "近战武器",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "重塑的局内近战外观与动作。",
+      "sourceId": "delta-reshape",
+      "sourceUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/?t=456",
+      "sourceName": "全赛季刀皮实机与上线时间对照",
+      "region": "国服",
+      "gameTitle": "三角洲行动",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "合集在 456 秒标注国服上线日为 2026-09-04。单件演示用于交叉识别，精确首发日待官方公告复核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV1sBbF6EEUr-0",
+          "provider": "bilibili",
+          "kind": "inspect",
+          "videoId": "BV1sBbF6EEUr",
+          "url": "https://www.bilibili.com/video/BV1sBbF6EEUr/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1sBbF6EEUr/",
+          "sourceName": "Nivyamezi",
+          "sourceType": "community",
+          "title": "三角洲行动[重塑]演示（切刀、攻击、检视）",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "equip",
+            "attack",
+            "inspect"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 0,
+          "duration": 56,
+          "reviewNote": "核对单件演示中的切出、挥击和检视。",
+          "publishedDate": "2026-09-04"
+        }
+      ],
+      "tags": [
+        "三角洲行动",
+        "近战武器"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/delta-reshape.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV1sBbF6EEUr/",
+        "assetSourceUrl": "https://i1.hdslb.com/bfs/archive/9b6cfaffb71f833fc57b5af162b7a2aafb4c7662.jpg",
+        "sourceType": "community",
+        "provider": "Nivyamezi",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 1610,
+        "height": 905,
+        "sha256": "99e45bd613457c3c4d3f23ce96a3c9ebc306df71e531af184d90900699fc300b",
+        "retrievedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "delta-black-scar",
+      "game": "delta-force",
+      "name": "黑伤",
+      "englishName": "",
+      "weaponId": "delta-近战武器",
+      "weaponName": "近战武器",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "黑伤的局内近战外观与动作。",
+      "sourceId": "delta-black-scar",
+      "sourceUrl": "https://www.bilibili.com/video/BV11vWH6wEFY/?t=480",
+      "sourceName": "全赛季刀皮实机与上线时间对照",
+      "region": "国服",
+      "gameTitle": "三角洲行动",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "合集在 480 秒标注国服上线日为 2026-11-05。单件演示用于交叉识别，精确首发日待官方公告复核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV1SW4b6YENz-0",
+          "provider": "bilibili",
+          "kind": "inspect",
+          "videoId": "BV1SW4b6YENz",
+          "url": "https://www.bilibili.com/video/BV1SW4b6YENz/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV1SW4b6YENz/",
+          "sourceName": "小小小小詩",
+          "sourceType": "community",
+          "title": "「三角洲」新刀黑伤纯享版",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "inspect"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 0,
+          "duration": 88,
+          "reviewNote": "训练场第一人称展示出鞘及持刀动作。",
+          "publishedDate": "2026-11-05"
+        }
+      ],
+      "tags": [
+        "三角洲行动",
+        "近战武器"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/delta-black-scar.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV1m6kszgEDj/",
+        "assetSourceUrl": "https://i1.hdslb.com/bfs/archive/51da7c3bf0548f8b92f65b6a9843e93a389c1ce9.jpg",
+        "sourceType": "community",
+        "provider": "森森不息lone",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 1184,
+        "height": 666,
+        "sha256": "7e315215e24c182c3da20202f3f41d4a76d9b2c04a46b5f2343e07e0f4c0ef43",
         "retrievedAt": "2026-12-07"
       }
     }

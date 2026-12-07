@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "game": "cs2",
-  "updatedAt": "2026-12-06T17:20:29Z",
+  "updatedAt": "2026-12-07",
   "source": {
     "name": "ByMykel/CSGO-API",
     "type": "community_catalogue",
@@ -30,9 +30,9 @@
     "gunCount": 1449,
     "meleeCount": 696,
     "weaponCount": 54,
-    "withVideoCount": 0,
-    "videoCount": 0,
-    "reviewedVideoCount": 0,
+    "withVideoCount": 696,
+    "videoCount": 696,
+    "reviewedVideoCount": 696,
     "scope": "本次上游按涂装聚合的枪械与刀皮目录，排除手套、装备与探员；不是每个磨损、模板和单件库存的枚举。",
     "mediaScope": "上游仅提供静态资源；第一人称检视录像另行关联，不将图片或游戏内检视链接称为动作视频。",
     "retainedHistoricalCount": 0,

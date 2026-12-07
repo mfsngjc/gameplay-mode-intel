@@ -3576,8 +3576,8 @@
     "catalogScope": "historical_community_catalogue",
     "sourceRecordCount": 300,
     "historicalCataloguedCount": 248,
-    "featuredRecordCount": 23,
-    "cataloguedCount": 271,
+    "featuredRecordCount": 24,
+    "cataloguedCount": 272,
     "excluded": {
       "prototype": 26,
       "throwable": 24,
@@ -3652,14 +3652,14 @@
       "官方全历史目录对账",
       "首发日期"
     ],
-    "readyCount": 271,
+    "readyCount": 272,
     "pendingImageCount": 0,
     "pendingChromaImageCount": 0,
     "gunCount": 205,
-    "meleeCount": 66,
-    "withVideoCount": 3,
+    "meleeCount": 67,
+    "withVideoCount": 67,
     "withAnimationCount": 17,
-    "withMediaCount": 17,
+    "withMediaCount": 81,
     "retainedHistoricalCount": 0
   },
   "skins": [
@@ -18571,6 +18571,71 @@
         "retrievedAt": "2026-12-07"
       },
       "dateEvidence": "https://www.taptap.cn/moment/876252397679151391"
+    },
+    {
+      "id": "cfm-sawblade-crimson-typhoon",
+      "game": "cf-mobile",
+      "name": "锯刃-暴风赤红",
+      "englishName": "",
+      "weaponId": "cfm-sawblade",
+      "weaponName": "锯刃",
+      "weaponEnglishName": "",
+      "weaponType": "melee",
+      "category": "近战武器",
+      "description": "两只手臂分别装备红色锯刃；视频展示刀战中的轻重击。",
+      "sourceId": "cfm-sawblade-crimson-typhoon",
+      "sourceUrl": "https://www.bilibili.com/video/BV1JF8P69E6X/",
+      "sourceName": "原作者单件武器测试",
+      "region": "国服",
+      "gameTitle": "穿越火线手游",
+      "firstSeenAt": "2026-12-07",
+      "releaseDate": null,
+      "releaseDateStatus": "unverified",
+      "timingNote": "2026 年 8 月的单件新刀评测与刀战实录均已可见，确切首发日待核。",
+      "publicationStatus": "ready",
+      "reviewedAt": "2026-12-07",
+      "chromas": [],
+      "levels": [],
+      "media": [
+        {
+          "id": "bilibili-BV16r8m6yE8z-0",
+          "provider": "bilibili",
+          "kind": "showcase",
+          "videoId": "BV16r8m6yE8z",
+          "url": "https://www.bilibili.com/video/BV16r8m6yE8z/",
+          "sourcePageUrl": "https://www.bilibili.com/video/BV16r8m6yE8z/",
+          "sourceName": "CFM痴白",
+          "sourceType": "community",
+          "title": "【CF手游】重击比麒麟刺还快的锯刃暴风赤红能有T1的强度吗？",
+          "reviewStatus": "sample_reviewed",
+          "reviewedAt": "2026-12-07",
+          "contains": [
+            "attack"
+          ],
+          "bilibiliPage": 1,
+          "startSeconds": 0,
+          "duration": 150,
+          "reviewNote": "已对照单件图与第一人称画面，从第 0 秒进入该武器的局内片段。",
+          "publishedDate": "2026-08-23"
+        }
+      ],
+      "tags": [
+        "穿越火线手游",
+        "锯刃"
+      ],
+      "image": {
+        "url": "assets/weapon-skins/curated/cfm-sawblade-crimson-typhoon.jpg",
+        "sourcePageUrl": "https://www.bilibili.com/video/BV1JF8P69E6X/",
+        "assetSourceUrl": "https://i0.hdslb.com/bfs/archive/70cc1a621bbe575a31c8ad4525fcae13bc42d70d.jpg",
+        "sourceType": "community",
+        "provider": "cfm小常",
+        "kind": "poster",
+        "caption": "原作者投稿封面，画面展示本件近战武器。",
+        "width": 2560,
+        "height": 1440,
+        "sha256": "cfe6c79fb07ddf9b892d03e0c3971a1485eff821e1f58fc992799dcc66610ee5",
+        "retrievedAt": "2026-12-07"
+      }
     }
   ],
   "historicalSkins": []
