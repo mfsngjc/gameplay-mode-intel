@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-12",
   "purpose": "记录官方来源回溯范围，防止定时同步遗漏已知档案；coverageStatus 为 ongoing_backfill 时不代表全历史完成。",
   "additionalCollectionScope": {
     "addedAt": "2026-09-16",
@@ -208,10 +208,12 @@
         "https://communities.epicgames.com/thread/v44-00-blitz-royale-update-notes/8Y4E",
         "https://communities.epicgames.com/thread/fortnite-reload-44-00-update-notes/610p",
         "https://communities.epicgames.com/thread/captains-day-oscar-november-22/eOQD",
-        "https://communities.epicgames.com/thread/captains-day-november-29/hL2S"
+        "https://communities.epicgames.com/thread/captains-day-november-29/hL2S",
+        "https://www.fortnite.com/news/",
+        "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
       ],
-      "notes": "已复核 Epic 官方 fortnite.com/news 与 patch-notes；本轮补入 Fall Guys Crown Jam 3v3 竞技玩法和 Fortnite: Delulu 临时组队 BR，后续继续回溯早期 LTM、Reload 变体与 Creative/UEFN 的独立规则玩法。 已复核 2026 Lantern Fest 8 人小队 Reload：只是 Reload 的临时组队规模变体，沿用父模式复活/胜负规则，不重复建独立模式卡。 已从 Epic v6.30 官方补丁补入 Scavenger Pop-Up Cup：单人弹窗杯明确改变材料上限、采集速度和击杀回血规则。 已从 Epic v8.20 官方补丁补入 2019 Arena Game Mode，和 2026 年连续回合竞技场分开记录。 已从 Epic v8.40 官方补丁补入 Food Fight: Deep Fried 熔岩变体，和基础 Food Fight 分开记录。 已复核 Epic v6.22、v6.31、v5.30、v4.3 官方补丁，补入 Blitz、Team Terror、Team Rumble、Score Royale 与 Teams of 20 v2。 来源台账已登记本轮复核的 v4.3、v5.30、v6.22、v6.31 官方补丁 URL。 已复核 Epic v3.4、v4.4、v5.20、v5.21、v9.10 与早期公告，补入高爆模式、狙击对决、翱翔 50 人战、持续风暴和复古武器小队。 补登记 v8.40 页面实际卡片 URL（?lang=en-US），与编码形式保持并存，避免来源匹配因 URL 编码差异漏扫。 补入 v3.5 官方 50v50 v2，单独记录其两辆巴士、前线和大队伍规则。 已从 v4.2 至 v4.4 官方补丁补入 Blitz! v2、50v50 v3、Solid Gold v2 和 Final Fight: Teams of 20，并单独记录各版本改变的节奏、资源或胜负条件。 2026-09-27 复核官方 News 索引及 9月17日《王国之心》公告，新增 9月19日两段开放的 Power Hours；恢复与升级规则归入 Override 父玩法，不重复拆卡。2026-10-11 复核 Fortnitemares 2026：Horde Rush 为原玩法回归，10月8日 Reload 的更新版 Nitemare Island 与 Stranger Things、Squid Grounds 属于父模式地图内容；诅咒卡带 Override、FNAF 首领附身、武器与 POI 属于基础体验更新，不新增模式卡。下一轮继续早期补丁分页。 2026-10-27 按旗舰入口反向检查，补齐经典建造 BR、Ballistic、Rocket Racing、Festival、LEGO 生存建造与 Brick Life；原图已下载解码，仍保持历史回填状态。 本轮历史核查再补7条：Impostors、Impossible Escape PvE/PvP、Sneaky Silencers、Operation: Payload/Infiltration、Battle Lab。Dropzone/Knockout已在Spy Games原卡逐项介绍，不重复计数；无确切上线依据者只记录公告或官方排期。",
-      "updatedAt": "2026-12-07",
+      "notes": "已复核 Epic 官方 fortnite.com/news 与 patch-notes；本轮补入 Fall Guys Crown Jam 3v3 竞技玩法和 Fortnite: Delulu 临时组队 BR，后续继续回溯早期 LTM、Reload 变体与 Creative/UEFN 的独立规则玩法。 已复核 2026 Lantern Fest 8 人小队 Reload：只是 Reload 的临时组队规模变体，沿用父模式复活/胜负规则，不重复建独立模式卡。 已从 Epic v6.30 官方补丁补入 Scavenger Pop-Up Cup：单人弹窗杯明确改变材料上限、采集速度和击杀回血规则。 已从 Epic v8.20 官方补丁补入 2019 Arena Game Mode，和 2026 年连续回合竞技场分开记录。 已从 Epic v8.40 官方补丁补入 Food Fight: Deep Fried 熔岩变体，和基础 Food Fight 分开记录。 已复核 Epic v6.22、v6.31、v5.30、v4.3 官方补丁，补入 Blitz、Team Terror、Team Rumble、Score Royale 与 Teams of 20 v2。 来源台账已登记本轮复核的 v4.3、v5.30、v6.22、v6.31 官方补丁 URL。 已复核 Epic v3.4、v4.4、v5.20、v5.21、v9.10 与早期公告，补入高爆模式、狙击对决、翱翔 50 人战、持续风暴和复古武器小队。 补登记 v8.40 页面实际卡片 URL（?lang=en-US），与编码形式保持并存，避免来源匹配因 URL 编码差异漏扫。 补入 v3.5 官方 50v50 v2，单独记录其两辆巴士、前线和大队伍规则。 已从 v4.2 至 v4.4 官方补丁补入 Blitz! v2、50v50 v3、Solid Gold v2 和 Final Fight: Teams of 20，并单独记录各版本改变的节奏、资源或胜负条件。 2026-09-27 复核官方 News 索引及 9月17日《王国之心》公告，新增 9月19日两段开放的 Power Hours；恢复与升级规则归入 Override 父玩法，不重复拆卡。2026-10-11 复核 Fortnitemares 2026：Horde Rush 为原玩法回归，10月8日 Reload 的更新版 Nitemare Island 与 Stranger Things、Squid Grounds 属于父模式地图内容；诅咒卡带 Override、FNAF 首领附身、武器与 POI 属于基础体验更新，不新增模式卡。下一轮继续早期补丁分页。 2026-10-27 按旗舰入口反向检查，补齐经典建造 BR、Ballistic、Rocket Racing、Festival、LEGO 生存建造与 Brick Life；原图已下载解码，仍保持历史回填状态。 本轮历史核查再补7条：Impostors、Impossible Escape PvE/PvP、Sneaky Silencers、Operation: Payload/Infiltration、Battle Lab。Dropzone/Knockout已在Spy Games原卡逐项介绍，不重复计数；无确切上线依据者只记录公告或官方排期。 2026-12-12 复核 12月5日 Fortnite Infinite 公告：新增第一人称零建造 LTM；连胜者携上一局配置进入进行中对局、无限稀有度武器与随机分裂安全区属于主 BR 基础体验候选，不重复拆成模式卡。",
+      "updatedAt": "2026-12-12",
       "lastCompletenessAudit": {
         "reviewedAt": "2026-10-27",
         "report": "docs/mode-completeness-audit-2026-10-27.md",
@@ -346,9 +348,9 @@
     },
     "PUBG": {
       "coverageStatus": "ongoing_backfill",
-      "modeCount": 37,
-      "coverCount": 37,
-      "readableDescriptionCount": 37,
+      "modeCount": 38,
+      "coverCount": 38,
+      "readableDescriptionCount": 38,
       "modeIds": [
         "pubg-classic-br-2017",
         "pubg-intense-br-2023",
@@ -386,7 +388,8 @@
         "pubg-faction-warmode-2020",
         "pubg-arena-mode-2020",
         "pubg-hardcore-br-2020",
-        "pubg-demolition-442-2026"
+        "pubg-demolition-442-2026",
+        "pubg-demolition-2026"
       ],
       "officialSourceUrls": [
         "https://pubg.ac/news/37554-fantasy-battle-royale",
@@ -437,10 +440,14 @@
         "https://press.krafton.com/en-GB/PUBG-BATTLEGROUNDS-UPDATE-442-INTRODUCES-5V5-DEMOLITION-MODE",
         "https://x.com/PUBG/status/2122978265967087671",
         "https://x.com/PUBG/status/2110297283367456910",
-        "https://pubg.com/zh-cn/news/11404"
+        "https://pubg.com/zh-cn/news/11404",
+        "https://pubg.com/en-asia/news/11338",
+        "https://pubg.com/en/news/",
+        "https://www.pubg.com/en/news/11419",
+        "https://pubg.com/en/news/11421"
       ],
-      "notes": "已复核 PUBG 官方历史街机/实验玩法与 2026 最新公告；本轮补入 34.1 公告明确的 1v1 竞技场、13.2 主机补丁明确的休闲模式，并登记 32.1 Hungers Left Behind 回归页，继续沿官方 Arcade/LABS 分页回溯。 已复核 41.2 官方补丁：Rumble 与 PAYDAY 已有卡片，未发现新的独立玩法。 2026-09-13 复核 43.1：用正式 Duo Rumble 的固定双人组、五阶段、最佳三局和计分规则更新既有卡；Solo Deathmatch 按原规则回归，Jujutsu Kaisen World 是普通 BR 主题世界，Intense BR 只更新结算页，其余为系统、平衡和榜单功能。2026-10-04 复核官方 News 索引，9月28日至10月4日仅见赛事奖励与封禁公告，没有新的独立玩法。2026-10-11 复核官方 News/Arcade 入口：Asia Stars 的 Playgrounds 赛事项目仍是赛事/UGC内容，官方仅称部分会在10月开放，未给公开服务页与上线日；本周不按已上线模式入库。2026-10-20 复核 43.2 完整补丁与《SLB: Dawnbreakers of Rondo》公告，新增隆都场景、蓄电器防守、制作与跨局装备的第四版合作 PVE；普通标记、载具刷新、地图轮换和 Playgrounds 编辑功能不拆模式卡。下一轮继续沿 Arcade/LABS 历史分页回溯。",
-      "updatedAt": "2026-12-07",
+      "notes": "已复核 PUBG 官方历史街机/实验玩法与 2026 最新公告；本轮补入 34.1 公告明确的 1v1 竞技场、13.2 主机补丁明确的休闲模式，并登记 32.1 Hungers Left Behind 回归页，继续沿官方 Arcade/LABS 分页回溯。 已复核 41.2 官方补丁：Rumble 与 PAYDAY 已有卡片，未发现新的独立玩法。 2026-09-13 复核 43.1：用正式 Duo Rumble 的固定双人组、五阶段、最佳三局和计分规则更新既有卡；Solo Deathmatch 按原规则回归，Jujutsu Kaisen World 是普通 BR 主题世界，Intense BR 只更新结算页，其余为系统、平衡和榜单功能。2026-10-04 复核官方 News 索引，9月28日至10月4日仅见赛事奖励与封禁公告，没有新的独立玩法。2026-10-11 复核官方 News/Arcade 入口：Asia Stars 的 Playgrounds 赛事项目仍是赛事/UGC内容，官方仅称部分会在10月开放，未给公开服务页与上线日；本周不按已上线模式入库。2026-10-20 复核 43.2 完整补丁与《SLB: Dawnbreakers of Rondo》公告，新增隆都场景、蓄电器防守、制作与跨局装备的第四版合作 PVE；普通标记、载具刷新、地图轮换和 Playgrounds 编辑功能不拆模式卡。下一轮继续沿 Arcade/LABS 历史分页回溯。 2026-12-12 通读 Update 44.2，新增常驻 5v5 爆破模式；重复弩、武器库挑战、地图轮换与商店内容不拆模式卡。",
+      "updatedAt": "2026-12-12",
       "lastCompletenessAudit": {
         "reviewedAt": "2026-10-27",
         "report": "docs/mode-completeness-audit-2026-10-27.md",
@@ -622,10 +629,12 @@
         "https://gp.qq.com/gicp/news/1134/18959424.html",
         "https://gp.qq.com/gicp/news/1134/18963780.html",
         "https://gp.qq.com/gicp/news/1134/18966451.html",
-        "https://www.sina.cn/news/detail/5365556173867361.html"
+        "https://www.sina.cn/news/detail/5365556173867361.html",
+        "https://www.taptap.cn/app/70056/topic?type=official",
+        "https://www.sina.cn/media/7095404909"
       ],
-      "notes": "已复核和平精英官方站与 App Store 版本历史；本轮继续补入 2020–2023 年极限追猎、电竞模式、重启未来、查证模式、光影冒险、和平之翼、度假岛、龙狮迎冰雪、空投行动、突变团竞 2.0、狙击团竞、冒险列车、天空赛场，继续回溯更早版本与创意工坊档案。 本轮补入官方运营团队 2020-11-17 版本 FAQ 明确列出的“经典模式-突变矿场玩法”：矿场低重力、突变乌鸦、强化战士、矩阵基地和 PVE 奖励均形成独立地图规则；与已有的“突变团竞”分开记录。 本轮继续反向核对 2019–2021 官方 TapTap 版本与玩法公告，补入占点竞技、战术团队竞技、圣诞模式、军备团竞、黄金岛夺宝战场、免耳麦模式，以及娱乐模式中的极速对决、鹰眼特训、空降奇兵、赛场行动、极限竞技。后五项官方页面只给出轮换身份和开放时段，已标记 needs_review，待后续玩法页补齐参数。 本轮继续核对 2026-06-30 与 2026-09-02 官方版本说明，补入冰河夺金·异变、少将的反攻、死斗竞技、苏尔南冲突·冰河禁区、怪物扮演·蝾螈小宝；其中死斗竞技与蝾螈小宝因开放时间或正式规则未完全公开标记 needs_review。 已复核 1.38.12（2026-09-02）版本说明：金秋龙狮城是主题海岛，团竞排位·图书馆沿用军备团竞规则，怪物扮演·蝾螈小宝已入库；没有发现另一张拥有独立胜负流程的新模式。",
-      "updatedAt": "2026-12-07",
+      "notes": "已复核和平精英官方站与 App Store 版本历史；本轮继续补入 2020–2023 年极限追猎、电竞模式、重启未来、查证模式、光影冒险、和平之翼、度假岛、龙狮迎冰雪、空投行动、突变团竞 2.0、狙击团竞、冒险列车、天空赛场，继续回溯更早版本与创意工坊档案。 本轮补入官方运营团队 2020-11-17 版本 FAQ 明确列出的“经典模式-突变矿场玩法”：矿场低重力、突变乌鸦、强化战士、矩阵基地和 PVE 奖励均形成独立地图规则；与已有的“突变团竞”分开记录。 本轮继续反向核对 2019–2021 官方 TapTap 版本与玩法公告，补入占点竞技、战术团队竞技、圣诞模式、军备团竞、黄金岛夺宝战场、免耳麦模式，以及娱乐模式中的极速对决、鹰眼特训、空降奇兵、赛场行动、极限竞技。后五项官方页面只给出轮换身份和开放时段，已标记 needs_review，待后续玩法页补齐参数。 本轮继续核对 2026-06-30 与 2026-09-02 官方版本说明，补入冰河夺金·异变、少将的反攻、死斗竞技、苏尔南冲突·冰河禁区、怪物扮演·蝾螈小宝；其中死斗竞技与蝾螈小宝因开放时间或正式规则未完全公开标记 needs_review。 已复核 1.38.12（2026-09-02）版本说明：金秋龙狮城是主题海岛，团竞排位·图书馆沿用军备团竞规则，怪物扮演·蝾螈小宝已入库；没有发现另一张拥有独立胜负流程的新模式。 2026-12-12 复核官方 TapTap：模拟经营玩法仅为12月中下旬先遣服测试招募，WorkBuddy 为创作工具，不按正式上线模式入库。",
+      "updatedAt": "2026-12-12",
       "lastCompletenessAudit": {
         "reviewedAt": "2026-10-27",
         "report": "docs/mode-completeness-audit-2026-10-27.md",
@@ -820,10 +829,12 @@
         "https://store.steampowered.com/news/app/1172470/view/708914425087657818",
         "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-18-11-2026/13885172",
         "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update---11-252026/13898085",
-        "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event"
+        "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/godzilla-event"
       ],
-      "notes": "已复核 EA 官方 Apex 模式公告与 2024–2025 活动补丁；本轮补入 Lockdown、Big TDM、Knockout、Power Sword Royale、Three Strikes: Mystery Legends、EPG Extreme、Straight Shot Revival Quads、竞技场两阶段 Duel、Solos 复活代币、Trios Revival、Straight Shot Revival、Quads、Akimbo 与 LMG 团队死斗、神话狂欢、救赎、遗物武器，并把官方点名但规则未完整公开的 April Fools 与 Straight Shot Rumble 标为 needs_review。 2026-09-27 复核 Marked 中期补丁和 Street Fighter 6 联动公告：补丁本身是英雄、战利品、地图与易用性更新；联动外卡新增战斗槽、第三人称格斗家形态及即时返场终局乱斗，因此单独建卡。2026-10-11 复核 Blood Pact 公告：Wildcard 内的阵营挑战与能力要到10月13日上线，当前仅登记预告，不提前发布卡片。2026-10-20 复核正式活动页：血契已于10月13日开放，确认野兽/恶魔阵营、逐回合伤害或击倒挑战、各三项能力与随机浓雾，新增实质外卡变体。下一轮继续回溯 EA 活动分页并补 April Fools、Straight Shot Rumble 的正式规则。 2026-11-16 通读 11 月 10 日及 12 日 EA 热修，涉及资源、干员与局内质量修复，计入基础体验更新。",
-      "updatedAt": "2026-12-07",
+      "notes": "已复核 EA 官方 Apex 模式公告与 2024–2025 活动补丁；本轮补入 Lockdown、Big TDM、Knockout、Power Sword Royale、Three Strikes: Mystery Legends、EPG Extreme、Straight Shot Revival Quads、竞技场两阶段 Duel、Solos 复活代币、Trios Revival、Straight Shot Revival、Quads、Akimbo 与 LMG 团队死斗、神话狂欢、救赎、遗物武器，并把官方点名但规则未完整公开的 April Fools 与 Straight Shot Rumble 标为 needs_review。 2026-09-27 复核 Marked 中期补丁和 Street Fighter 6 联动公告：补丁本身是英雄、战利品、地图与易用性更新；联动外卡新增战斗槽、第三人称格斗家形态及即时返场终局乱斗，因此单独建卡。2026-10-11 复核 Blood Pact 公告：Wildcard 内的阵营挑战与能力要到10月13日上线，当前仅登记预告，不提前发布卡片。2026-10-20 复核正式活动页：血契已于10月13日开放，确认野兽/恶魔阵营、逐回合伤害或击倒挑战、各三项能力与随机浓雾，新增实质外卡变体。下一轮继续回溯 EA 活动分页并补 April Fools、Straight Shot Rumble 的正式规则。 2026-11-16 通读 11 月 10 日及 12 日 EA 热修，涉及资源、干员与局内质量修复，计入基础体验更新。 2026-12-12 复核冬季特快 12月8日至1月5日回归公告；三队、五套配置、占领或清场、先赢三回合规则与既有卡一致，不重复建卡。",
+      "updatedAt": "2026-12-12",
       "lastCompletenessAudit": {
         "reviewedAt": "2026-10-27",
         "report": "docs/mode-completeness-audit-2026-10-27.md",
@@ -983,9 +994,13 @@
         "https://deltaforce.garena.com/en/news/announcement/JKATJ5",
         "https://deltaforce.garena.com/en/news/announcement/8QP3VB",
         "https://www.youtube.com/post/UgkxSYKD6OJbypivHZ1EHnAq0kh-yHvEOanO",
-        "https://steamcommunity.com/games/2507950/announcements/detail/676265139769442425?l=english"
+        "https://steamcommunity.com/games/2507950/announcements/detail/676265139769442425?l=english",
+        "https://www.playdeltaforce.com/zh-tw/detail/news-version-update-new-season-glimmer-massive-events-benefits-shop-updates-overview.html",
+        "https://www.playdeltaforce.com/zh-tw/detail/news-november-12-update-balance-adjustments-and-bug-fixes.html",
+        "https://deltaforce.garena.com/en/news/all/JKATJ5",
+        "https://deltaforce.garena.com/en/news/all/STZAUY"
       ],
-      "notes": "已复核三角洲行动官方中文站、Global 官方站和 Steam 公告；当前覆盖烽火地带、全面战场、黑鹰坠落及 2025–2026 的限时玩法。后续继续按官方赛季公告、地图更新和模式活动回溯，地区名称与国际服名称存在差异时保留原名并补中文说明。 已补登记第 11 赛季 Reorientation 官方补丁 PA6CZD，Fishing、Polaris Patrol 与 Operations 1v1 的规则逐项核对。 2026-09-13 复核 9月8日上线公告与 9月10日平衡修复：现有三张新玩法已覆盖，Layali Grove 2.0、活动、轮换、数值和修复不新增卡。2026-10-04 复核 9月30日不停机更新：黑潮爆破仅调整 FS-12 数值并修复包点、炸弹拾取和拆除问题，不新增模式。2026-10-20 复核10月15日正式更新页：极星守望于10月16日开放并明确持续至2027年1月27日，更新既有卡片来源与限时状态；同页周常奖励、皮肤和数值平衡不新增模式。下一轮继续按赛季公告与历史分页回溯。 2026-11-16 回查 10 月 9 日更新，确认国际服烽火地带“咱俩练练”在 2026-10-09 开放，赛季预告与实际上线分别登记。自由战场、胜利联合与钓鱼的变更继续按原文核对。 2026-11-16 复核两周年海上夺旗的 8 对 8 水域、潜水取旗和水上载具规则，按独立限时变体补卡。中英文公告对应乘锋破浪与无双超载。Steam 两周年后续公告确认两项限时玩法已开放。实际首开时刻未明，保留公告活动期。无双超载仅记录官方证实的局内增益，具体触发、队伍与计分规则待核。 2026-11-16 核对国服微光补丁、开服活动页和项目组攻略，新增 AZ3 超临界、纵横巅峰赛。保留不同地区的开放期。 2026-11-16 复核黑潮爆破原案例，保留国服首次招募测试，补证 9 月公开 Beta、支持平台与独立模式原图。",
+      "notes": "已复核三角洲行动官方中文站、Global 官方站和 Steam 公告；当前覆盖烽火地带、全面战场、黑鹰坠落及 2025–2026 的限时玩法。后续继续按官方赛季公告、地图更新和模式活动回溯，地区名称与国际服名称存在差异时保留原名并补中文说明。 已补登记第 11 赛季 Reorientation 官方补丁 PA6CZD，Fishing、Polaris Patrol 与 Operations 1v1 的规则逐项核对。 2026-09-13 复核 9月8日上线公告与 9月10日平衡修复：现有三张新玩法已覆盖，Layali Grove 2.0、活动、轮换、数值和修复不新增卡。2026-10-04 复核 9月30日不停机更新：黑潮爆破仅调整 FS-12 数值并修复包点、炸弹拾取和拆除问题，不新增模式。2026-10-20 复核10月15日正式更新页：极星守望于10月16日开放并明确持续至2027年1月27日，更新既有卡片来源与限时状态；同页周常奖励、皮肤和数值平衡不新增模式。下一轮继续按赛季公告与历史分页回溯。 2026-11-16 回查 10 月 9 日更新，确认国际服烽火地带“咱俩练练”在 2026-10-09 开放，赛季预告与实际上线分别登记。自由战场、胜利联合与钓鱼的变更继续按原文核对。 2026-11-16 复核两周年海上夺旗的 8 对 8 水域、潜水取旗和水上载具规则，按独立限时变体补卡。中英文公告对应乘锋破浪与无双超载。Steam 两周年后续公告确认两项限时玩法已开放。实际首开时刻未明，保留公告活动期。无双超载仅记录官方证实的局内增益，具体触发、队伍与计分规则待核。 2026-11-16 核对国服微光补丁、开服活动页和项目组攻略，新增 AZ3 超临界、纵横巅峰赛。保留不同地区的开放期。 2026-11-16 复核黑潮爆破原案例，保留国服首次招募测试，补证 9 月公开 Beta、支持平台与独立模式原图。 2026-12-12 复核 Aurora 赛季公开页；超临界 AZ3 仍按12月18日预告等待正式开放证据，本周未新增已上线独立模式。",
       "officialArchiveIndexUrls": [
         "https://deltaforce.garena.com/en/?redirect=0",
         "https://steamcommunity.com/app/2507950/announcements/"
@@ -1027,7 +1042,7 @@
         ],
         "addedModeIds": []
       },
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-12",
       "scanHistory": [
         {
           "attemptedAt": "2026-11-16",
@@ -1338,10 +1353,11 @@
         "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
         "https://www.youtube.com/watch?v=TtQWu3z-56Y",
         "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
-        "https://x.com/PUBGMOBILE/status/2127729072000110768"
+        "https://x.com/PUBGMOBILE/status/2127729072000110768",
+        "https://pubgmobile.jp/version-4-7-0-update-notice-20261105/"
       ],
-      "notes": "已复核日本官方新闻分页、版本页、主题页、Metro Royale、Payload、World of Wonder；本轮补入 2023 年独立竞速射击玩法 Off-road Racing（越野竞速），继续回溯未覆盖的地区专题和更早版本页。 已复核 4.0 全球官方页：Unfail 明确列为 Available Now，补正其“仅预告”措辞并改用官方 Unfail 配图；地区服务时间仍待后续公告。 已将 React Survival 的 YouTube 辅助来源替换为官方 1.8 关闭公告，保留模式历史与回归关系。 2026-09-13 复核日本官方 4.6.0 完整补丁：补全午夜猎手规则，并新增具有独立阵营与胜负目标的血之觉醒；Ocean Odyssey 为旧玩法部分元素回归，Arena Ranked 为排名层，Metro Royale Chapter 34 为父模式内容，CRAFTGROUND/Brainrot 为编辑器与创作地图内容。2026-10-11 复核4.7 Beta Test 2公告与全球/地区索引：仍是测试服预告，正文抓取未提供可核实的正式上线规则，不能标为已上线；Ocean Odyssey 为既有主题模式回归。下一轮继续检查4.7正式公告、Metro Royale/WOW独立公告和更早地区分页。",
-      "updatedAt": "2026-12-07",
+      "notes": "已复核日本官方新闻分页、版本页、主题页、Metro Royale、Payload、World of Wonder；本轮补入 2023 年独立竞速射击玩法 Off-road Racing（越野竞速），继续回溯未覆盖的地区专题和更早版本页。 已复核 4.0 全球官方页：Unfail 明确列为 Available Now，补正其“仅预告”措辞并改用官方 Unfail 配图；地区服务时间仍待后续公告。 已将 React Survival 的 YouTube 辅助来源替换为官方 1.8 关闭公告，保留模式历史与回归关系。 2026-09-13 复核日本官方 4.6.0 完整补丁：补全午夜猎手规则，并新增具有独立阵营与胜负目标的血之觉醒；Ocean Odyssey 为旧玩法部分元素回归，Arena Ranked 为排名层，Metro Royale Chapter 34 为父模式内容，CRAFTGROUND/Brainrot 为编辑器与创作地图内容。2026-10-11 复核4.7 Beta Test 2公告与全球/地区索引：仍是测试服预告，正文抓取未提供可核实的正式上线规则，不能标为已上线；Ocean Odyssey 为既有主题模式回归。下一轮继续检查4.7正式公告、Metro Royale/WOW独立公告和更早地区分页。 2026-12-12 复核全球 4.7 Arctic Chronicles 专题，更新既有极夜战纪卡的艾伦格范围和正式活动窗口；页面仍未公开完整人数与全部胜负规则。",
+      "updatedAt": "2026-12-12",
       "officialArchiveIndexUrls": [
         "https://pubgmobile.jp/news/",
         "https://pubgmobile.jp/",
@@ -1690,10 +1706,14 @@
         "https://ff.garena.com/en/faq/",
         "https://ff.garena.com/en/news/",
         "https://ff.garena.com/en/article/1743/",
-        "https://ff.garena.com/en/article/1736/"
+        "https://ff.garena.com/en/article/1736/",
+        "https://ff.garena.com/en/article/1726/",
+        "https://ff.garena.com/vn/article/1729/",
+        "https://ff.garena.com/pt/article/1731/",
+        "https://ff.garena.com/en/article/1756/"
       ],
-      "notes": "已复核 Garena 2017–2026 官方 API 索引与 OB 补丁档案；本轮补入 Operation Chrono 期间的 Cosmic Racer 与 The Chosen One，使用 Free Fire India Official 模式教程逐项补齐车辆、积分和单挑规则；历史与未来扫描保持 ongoing_backfill。已将全部 Free Fire 已入库卡片的官方来源 URL 与历史索引统一登记。 已复核 2026 年 9 周年区域语言镜像（1676、1681）：周年任务、竞技对决和马鞍乱斗均已在现有卡片覆盖，未发现新的独立匹配玩法。 2026-09-13 复核 OB55（文章 1712）：九尾回归新增可争夺的写轮眼控制权与区域尾兽玉轰炸，作为实质规则变化新增卡；木叶村、返场点、忍术与忍具属于同一联动规则集合。Lone Wolf: Duel of Honor 只增加表情、胜利展示和分享，不改变局内胜负流程；BR 随机事件、空投、武器与训练场改动作为系统项记录。下一轮继续检查 OB55 后续活动页及 API 新增分页。",
-      "updatedAt": "2026-12-07",
+      "notes": "已复核 Garena 2017–2026 官方 API 索引与 OB 补丁档案；本轮补入 Operation Chrono 期间的 Cosmic Racer 与 The Chosen One，使用 Free Fire India Official 模式教程逐项补齐车辆、积分和单挑规则；历史与未来扫描保持 ongoing_backfill。已将全部 Free Fire 已入库卡片的官方来源 URL 与历史索引统一登记。 已复核 2026 年 9 周年区域语言镜像（1676、1681）：周年任务、竞技对决和马鞍乱斗均已在现有卡片覆盖，未发现新的独立匹配玩法。 2026-09-13 复核 OB55（文章 1712）：九尾回归新增可争夺的写轮眼控制权与区域尾兽玉轰炸，作为实质规则变化新增卡；木叶村、返场点、忍术与忍具属于同一联动规则集合。Lone Wolf: Duel of Honor 只增加表情、胜利展示和分享，不改变局内胜负流程；BR 随机事件、空投、武器与训练场改动作为系统项记录。下一轮继续检查 OB55 后续活动页及 API 新增分页。 2026-12-12 通读 Winterlands 2026 / OB56（文章1756）：BR 冰雪覆盖、冰堡坍塌、雪鸮飞行、霜冻装置与武器、地图信息、双人骑马、超级空投和战争宝箱，CS Cyber Airdrop 与随机武器事件，以及角色和系统调整均归版本详录/基础体验，不新增独立匹配模式。",
+      "updatedAt": "2026-12-12",
       "officialArchiveIndexUrls": [
         "https://ff.garena.com/en/news/20/",
         "https://ff.garena.com/api/article/list?page=1&size=150&lang=en&category_id=1",
@@ -1778,7 +1798,8 @@
         "https://store.steampowered.com/news/app/2357570"
       ],
       "lastReviewedAt": "2026-12-06",
-      "notes": "首批建立闪点作战、交锋（含 2026 年移出快速保留角斗领域状态）、角斗领域、6v6 骇入与双队列体系、2026 万圣节疯狂谜影：墓园游戏及 4v4 全员埃姆雷共 6 个代表性模式；历年街机与节日变体仍属 ongoing_backfill。"
+      "notes": "首批建立闪点作战、交锋（含 2026 年移出快速保留角斗领域状态）、角斗领域、6v6 骇入与双队列体系、2026 万圣节疯狂谜影：墓园游戏及 4v4 全员埃姆雷共 6 个代表性模式；历年街机与节日变体仍属 ongoing_backfill。",
+      "updatedAt": "2026-12-12"
     },
     "Deadlock": {
       "coverageStatus": "ongoing_backfill",
@@ -1809,7 +1830,8 @@
         "https://forums.playdeadlock.com/forums/changelog.10/"
       ],
       "lastReviewedAt": "2026-12-06",
-      "notes": "覆盖邀请测试至今的核心三线灵魂推进战、2026 年 1 月上线的 4v4 街头乱斗（Street Brawl）、2026 年 7 月底拆分的排位竞技模式（含 11 月第 2 赛季更新）及英雄实验室共 4 个官方队列模式。"
+      "notes": "覆盖邀请测试至今的核心三线灵魂推进战、2026 年 1 月上线的 4v4 街头乱斗（Street Brawl）、2026 年 7 月底拆分的排位竞技模式（含 11 月第 2 赛季更新）及英雄实验室共 4 个官方队列模式。",
+      "updatedAt": "2026-12-12"
     },
     "无畏契约": {
       "coverageStatus": "ongoing_backfill",
@@ -1840,7 +1862,8 @@
         "https://playvalorant.com/en-us/news/"
       ],
       "lastReviewedAt": "2026-12-06",
-      "notes": "首批收录标准与竞技爆破、极速模式、团队乱斗、武装升级四大常驻模式，以及 2026 年夏季至年末两个重点限时模式回防模式（Retake）与乱斗擂台：故障超载（Gauntlet: Glitched）；早期复制乱战、雪球大战及 Skirmish: Ascension 等仍待后续回填。"
+      "notes": "首批收录标准与竞技爆破、极速模式、团队乱斗、武装升级四大常驻模式，以及 2026 年夏季至年末两个重点限时模式回防模式（Retake）与乱斗擂台：故障超载（Gauntlet: Glitched）；早期复制乱战、雪球大战及 Skirmish: Ascension 等仍待后续回填。",
+      "updatedAt": "2026-12-12"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-12",
   "purpose": "基础局内体验更新的独立覆盖账本。mode-source-coverage.json 的旧模式扫描结果不可视为此类更新已经收全。",
   "policyDocument": "docs/core-experience-updates.md",
   "dataFile": "data/core-updates.json",
@@ -8335,9 +8335,59 @@
             "status": "all_official_body_images_mapped",
             "note": "官网正文插图全部纳入：相关小节内展示，总览与其他章节原图直接展示；不含网站导航标志和通用下载横幅。"
           }
+        },
+        {
+          "sourceUrl": "https://ff.garena.com/en/article/1756/",
+          "publishedDate": "2026-12-08",
+          "versionLabel": "OB56 · Winterlands 2026",
+          "reviewedAt": "2026-12-12",
+          "reviewScope": "全文扫描 BR、CS、角色、其他玩法调整与系统；局外资料摘要单列。",
+          "checkedSections": [
+            "Battle Royale > Winterlands: Before Dawn",
+            "Battle Royale > Frost Fortress / Frost Weapon / Winterlands Arsenal",
+            "Battle Royale > BR Map and Announcements Update",
+            "Battle Royale > One Horse for Two Players / Rework Ultra Airdrop / Rework War Chest",
+            "Clash Squad > New Cyber Airdrop Gameplay / Other Adjustments",
+            "Characters",
+            "Other Gameplay Adjustments > Ping System Optimization / System > Custom Room Update"
+          ],
+          "recordIds": [],
+          "remainingCandidates": [
+            "Winterlands 活动结束日未在补丁页列出。"
+          ],
+          "routingNotes": "独立匹配模式逐项反查；本篇为 BR/CS 基础体验与活动覆盖，没有另建模式卡。",
+          "pageComplete": true,
+          "dossierId": "ff-patch-1756",
+          "dossierSectionIds": [
+            "ff-patch-1756-winterlands",
+            "ff-patch-1756-frost",
+            "ff-patch-1756-map-ui",
+            "ff-patch-1756-horse-airdrop-chest",
+            "ff-patch-1756-cs",
+            "ff-patch-1756-characters",
+            "ff-patch-1756-ping-system"
+          ],
+          "coreSectionsComplete": true,
+          "outsideCoreDisposition": [
+            {
+              "title": "档案与局外展示",
+              "disposition": "outside_core_scope_indexed",
+              "summary": "个人资料统计、EVO 枪展示、Pyro 升级奖励与好友排行榜属于档案或局外进度，不计新模式。",
+              "sourceHeading": "System > Profile Summary / EVO Gun / Daily Battle Report"
+            }
+          ],
+          "timingReview": "公告日为 2026-12-08；越南官方 OB56 版本页标注 2026-12-10，作为版本生效日期证据。Winterlands 活动结束日未在本页列出。",
+          "imageCoverage": {
+            "checkedAt": "2026-12-12",
+            "officialBodyImageCount": 5,
+            "archivedImageCount": 5,
+            "inlineImageCount": 5,
+            "status": "all_official_body_images_mapped",
+            "note": "正文五张官方图均已本地归档并关联到详录小节。"
+          }
         }
       ],
-      "nextRange": "本机缺 AGENTS.md 指定的 free-fire-patch-dossiers.md。现有 70 篇保持原样；Storm Arena 的 BR 与 CS 章节及历史补丁留待按双线规程复核。",
+      "nextRange": "继续核对 OB56 后续活动页、Winterlands 结束时间，以及 2017–2026 历史候选目录中的未逐篇整理版本。",
       "coverageNote": "已收录各篇详录中的局内内容经逐篇复核；独立玩法与局外内容另列处置。仍有历史缺口，不代表连续或完整历史覆盖。",
       "imageReviewedAt": "2026-09-18",
       "coverCount": 14,

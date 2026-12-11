@@ -18649,26 +18649,26 @@
       "返场"
     ],
     "oneLineRule": "经典大逃杀的限时主题玩法。玩家可进入古兽口中搜集物资，在古兽身上借助滑轨转点，并在极光领域获得返场机会。",
-    "mechanicChange": "击落封印塔后可启动石台，进入古兽口中领取奖励。古兽身上有移动平台、掉落物资的鳞片、受阻洞穴和传送点。极光领域开启时，已被淘汰的玩家有机会重回对局。",
+    "mechanicChange": "击落封印塔后可启动石台，进入古兽口中领取奖励。古兽身上有移动平台、掉落物资的鳞片、受阻洞穴和传送点。极光领域开启时，已被淘汰的玩家有机会重回对局。\n\n全球专题进一步确认玩法发生在艾伦格：提索尼克卫星坠落后释放低温气体，使坠落点冻结并触发剧烈天气变化。专题仍未公开完整人数和全部胜负细节。",
     "tempoImpact": "古兽和封印塔让队伍有新的落点和转点选择。返场条件则影响队友被淘汰后的行动安排。",
     "designObservation": "古兽同时承担地标、通路和物资点三种作用，各处机关会吸引队伍争夺不同部位。",
-    "sourceUrl": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
+    "sourceUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/",
     "imageUrl": "assets/core-updates/pubgm-47-2026-11-15.png",
     "imageSource": "日本服4.7问题公告所用通用配图，未展示主题实机",
-    "launchDate": "2026-11-11",
-    "launchLabel": "2026-11-11",
-    "launchNote": "全球公告列出的活动时间为北京时间 11 月 11 日 10:00 至 2027 年 1 月 13 日 04:59。日服的问题公告确认玩法已开放。客户端于 11 月 11 日至 12 日分批推送。",
+    "launchDate": "2026-12-03",
+    "launchLabel": "2026年12月3日 02:00（UTC）至2027年1月13日 20:59（UTC）",
+    "launchNote": "全球官方 4.7 专题页确认支持艾伦格，并给出正式活动窗口；11 月日服公告属于分批更新与问题通知，本卡现以全球玩法页为主来源。",
     "gameplayTypes": [
       "br"
     ],
     "isLtm": true,
     "imageAssetSourceUrl": "https://pubgmobile.jp/wp-content/uploads/web_mobile_KV_900x568.png",
     "imageSourcePageUrl": "https://pubgmobile.jp/https-pubgmobile-jp-version4-7-0-notice-20261112/",
-    "reviewedAt": "2026-11-15",
-    "publishedDate": "2026-11-11",
+    "reviewedAt": "2026-12-12",
+    "publishedDate": "2026-12-03",
     "publicationStatus": "ready",
-    "eventStartAt": "2026-11-11T02:00:00Z",
-    "eventEndAt": "2027-01-12T20:59:00Z",
+    "eventStartAt": "2026-12-03T02:00:00Z",
+    "eventEndAt": "2027-01-13T20:59:00Z",
     "searchAliases": [
       "Arctic Chronicles"
     ]
@@ -19720,41 +19720,39 @@
   {
     "id": "fortnite-first-person-zero-build-2026",
     "game": "Fortnite",
-    "modeName": "第一人称零建造大逃杀",
+    "modeName": "第一人称零建造大逃杀（Battle Royale First-Person）",
     "year": "2026",
-    "date": "2026-12-06",
+    "date": "2026-12-05",
     "tags": [
       "br-core",
-      "ltm"
+      "space"
     ],
     "type": [
-      "100 人",
       "第一人称",
-      "零建造"
+      "零建造",
+      "限时玩法"
     ],
-    "oneLineRule": "100 人以第一人称在零建造大逃杀中争胜。",
-    "mechanicChange": "保留滑铲、翻越、开镜瞄准和 Infinite 连胜规则。Epic 将其列为独立限时入口。",
-    "tempoImpact": "行为推断：绕掩体观察时，玩家需要把角色视线转向目标。",
-    "designObservation": "设计推断：相同的移动与存活规则可以放在独立视角队列内比较。",
-    "sourceUrl": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
-    "imageUrl": "assets/modes/fortnite-first-person-2026.jpg",
-    "imageSource": "官方公告或官方频道的本期玩法配图",
-    "imageAssetSourceUrl": "https://i.ytimg.com/vi/u8wU9GTPek0/maxresdefault.jpg",
-    "imageSourcePageUrl": "https://www.youtube.com/watch?v=u8wU9GTPek0",
-    "launchDate": "2026-12-06",
-    "launchLabel": "2026-12-06",
-    "launchNote": "Epic 的美国官网于 12 月 5 日登载赛季公告。维护在 12 月 6 日 00:55 UTC 完成，对应北京时间 08:55。",
-    "launchDateStatus": "confirmed",
-    "publishedDate": "2026-12-05",
-    "launchProofUrl": "https://status.epicgames.com/incidents/c3mr0g1h9m2z",
+    "oneLineRule": "用全程第一人称视角参加零建造大逃杀，在没有搭建掩体的条件下依靠瞄准、滑铲与攀爬争取最终胜利。",
+    "mechanicChange": "官方把它列为新的零建造限时模式。移动、瞄准、滑铲和攀爬仍沿用大逃杀动作体系，但视角全程置于角色视线位置；同篇没有公布独立人数、队伍规模或结束日期。",
+    "tempoImpact": "第一人称缩小周边视野并强化掩体角度，零建造又取消临时搭墙，转点前的观察和贴近地形会比第三人称 BR 更重要。",
+    "designObservation": "只改变视角也会重排信息优势：第三人称探头观察被取消后，地图高低差、声音和队友报点承担更多预警作用。",
+    "sourceUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US",
+    "launchDate": "2026-12-05",
+    "launchLabel": "2026年12月5日公告，实际开放时刻待确认",
+    "launchNote": "官方称其为新的 Zero Build LTM，但没有在网页正文给出结束日期；上线状态按公告“drop into”措辞记录，精确服务窗口待后续排期核对。",
     "gameplayTypes": [
       "br"
     ],
     "isLtm": true,
+    "imageUrl": "assets/modes/generated/fortnite-first-person-zero-build-2026.svg",
+    "imageSource": "本地整理封面（依据官方模式资料设计；官方原图待确认）",
     "publicationStatus": "ready",
-    "reviewedAt": "2026-12-07",
-    "imageOriginalUrl": "https://i.ytimg.com/vi/u8wU9GTPek0/maxresdefault.jpg",
-    "imageSourceUrl": "https://www.youtube.com/watch?v=u8wU9GTPek0"
+    "reviewedAt": "2026-12-12",
+    "publishedDate": "2026-12-05",
+    "searchAliases": [
+      "Battle Royale First-Person",
+      "First-Person Zero Build"
+    ]
   },
   {
     "id": "fortnite-out-of-time-2026",
@@ -19882,5 +19880,42 @@
     "announcementSourceUrl": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en",
     "imageOriginalUrl": "https://www.pubgmobile.com/images/event/Break-Its-Hold2/s2_pic.png?v=4.7.46",
     "imageSourceUrl": "https://www.pubgmobile.com/en/event/Break-Its-Hold/"
+  },
+  {
+    "id": "pubg-demolition-2026",
+    "game": "PUBG",
+    "modeName": "爆破模式（Demolition）",
+    "year": "2026",
+    "date": "2026-12-02",
+    "tags": [
+      "objective",
+      "core"
+    ],
+    "type": [
+      "5v5 爆破",
+      "攻防换边",
+      "经济购买"
+    ],
+    "oneLineRule": "五人进攻队要安放并守住蓝圈反应堆，防守队负责阻止安装或用能量发射器拆除；最多十三回合中先赢七回合的队伍获胜。",
+    "mechanicChange": "该模式固定使用第一人称视角，在 Hacienda 与 Paradise 两张地图进行 5v5 攻防。每回合开始前有 20 秒购买武器和道具，战斗阶段为 1 分 55 秒；进攻方随机一人携带蓝圈反应堆，安装需 5 秒，安装后 45 秒过载，防守方拆除需 7 秒。第 7 回合开始时双方换边，货币、战术点与装备全部重置。单回合内不能复活，阵亡会丢失携带物品。",
+    "tempoImpact": "短回合、无复活和中场清空经济把压力集中在报点、保枪线与协同进点；静步和举枪移动没有脚步声，使近距离信息判断更依赖视野与队友沟通。",
+    "designObservation": "它不是把 BR 枪械原样搬进爆破，而是单独调整伤害、后坐力、弹速和移动，并用专属段位分匹配，形成可长期维护的竞技规则线。",
+    "sourceUrl": "https://www.pubg.com/en/news/11419",
+    "launchDate": "2026-12-02",
+    "launchLabel": "PC：2026年12月2日；主机：2026年12月10日",
+    "launchNote": "官方 44.2 补丁确认这是 Arcade 与自定义比赛中的常驻模式；2027 年 1 月起计划每两个月更新。",
+    "gameplayTypes": [
+      "bomb"
+    ],
+    "isLtm": false,
+    "imageUrl": "assets/modes/generated/pubg-demolition-2026.svg",
+    "imageSource": "本地整理封面（依据官方模式资料设计；官方原图待确认）",
+    "publicationStatus": "ready",
+    "reviewedAt": "2026-12-12",
+    "publishedDate": "2026-12-01",
+    "searchAliases": [
+      "Demolition",
+      "蓝圈反应堆"
+    ]
   }
 ]
